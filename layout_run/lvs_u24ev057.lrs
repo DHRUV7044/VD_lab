@@ -1,22 +1,21 @@
 @(#)$CDS: nvn_64 version av4.1:Production:dfII20.1-64b:ICADVM20.1-64b.500.25 11/04/2022 00:36 (sjfhw885) $
 sub-version 4.1_USR6_EHF13, integ signature 2022-11-04-0002
-run on vlsilab-client47.eced.svnit.ac.in at Fri Nov 20 16:41:31 2026
+run on server3.eced.svnit.ac.in at Fri Dec  4 03:19:26 2026
 
-Schematic                                         | Layout                                         | Status
--------------------------------------------------------------------------------------------------------------
-static_inv schematic lab10_decoder_dyna           | static_inv layout lab10_decoder_dyna           | matched
-dyna_nand_decoder_3x8 schematic lab10_decoder_dyna| dyna_nand_decoder_3x8 layout lab10_decoder_dyna| matched
+Schematic                                          | Layout                                          | Status
+---------------------------------------------------------------------------------------------------------------
+static_inv schematic lab10_optimized_static_decoder| static_inv layout lab10_optimized_static_decoder| matched
 
 Schematic and Layout Match
 
 Schematic:
-  Library:lab10_decoder_dyna
-  Cell   :dyna_nand_decoder_3x8
+  Library:lab10_optimized_static_decoder
+  Cell   :static_inv
   View   :schematic
 
 Layout:
-  Library:lab10_decoder_dyna
-  Cell   :dyna_nand_decoder_3x8
+  Library:lab10_optimized_static_decoder
+  Cell   :static_inv
   View   :layout
 
 
