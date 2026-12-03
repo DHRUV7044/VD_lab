@@ -1,0 +1,10 @@
+N /vin1
+? Net does not cross-match. It has 2 connections.
+N /vin2
+? Net does not cross-match. It has 2 connections.
+N /net1
+? Net does not cross-match. It has 2 connections.
+N /net2
+? Net does not cross-match. It has 2 connections.
+N /vdd
+? Net does not cross-match. It has 5 connections.

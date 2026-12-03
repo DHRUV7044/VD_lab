@@ -1,0 +1,8 @@
+T -1  vdd /vdd
+? Terminal vdd in the layout failed to match any terminal in the schematic.
+T -1  vin1 /vin1
+? Terminal vin1 in the layout is not present in the schematic.
+T -1  vin2 /vin2
+? Terminal vin2 in the layout is not present in the schematic.
+T -1  vin3 /vin3
+? Terminal vin3 in the layout is not present in the schematic.

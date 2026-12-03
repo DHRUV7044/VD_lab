@@ -1,10 +1,8 @@
 @(#)$CDS: LVS version 6.1.8-64b 10/01/2018 19:50 (ip-172-18-22-57) $
 
-Command line: /home/dhruv/cadence/cadence_self_installed/IC618/tools.lnx86/dfII/bin/64bit/LVS -dir /home/dhruv/VD_lab/LVS -l -s -x/home/dhruv/VD_lab/LVS/xref.out -f -t /home/dhruv/VD_lab/LVS/layout /home/dhruv/VD_lab/LVS/schematic
+Command line: /home/dhruv/cadence/cadence_self_installed/IC618/tools.lnx86/dfII/bin/64bit/LVS -dir /home/dhruv/VD_lab/LVS -l -s -t /home/dhruv/VD_lab/LVS/layout /home/dhruv/VD_lab/LVS/schematic
 Like matching is enabled.
 Net swapping is enabled.
-Creating cross reference file /home/dhruv/VD_lab/LVS/xref.out.
-Fixed device checking is enabled.
 Using terminal names as correspondence points.
 
  GENERIC PDK LVS Rules
@@ -18,79 +16,136 @@ Using terminal names as correspondence points.
 
     Net-list summary for /home/dhruv/VD_lab/LVS/schematic/netlist
        count
-        8               nets
-        6               terminals
-        3               pmos
-        3               nmos
+        4               nets
+        4               terminals
+        1               pmos
+        1               nmos
 
 
     Terminal correspondence points
     N3        N3        gnd
-    N2        N2        vdd
-    N0        N0        vin1
-    N1        N1        vin2
-    N6        N6        vin3
-    N4        N4        vout
+    N2        N0        vdd
+    N4        N2        vout
 
 Devices in the rules but not in the netlist:
         nmoshv pmoshv nmosrf pmosrf nplusres pplusres polyres polyhres
         nwellres nmoscap pmoscap mimcap vpnp npn pnp ind ndio pdio xjvar_w40
         xjvar_nf36
 
-The net-lists match.
+    Ill-defined correspondence points.
+
+	N3	N3  Accepted because one is a subset of the other
+	N2	N0  Accepted because one is a subset of the other
+	N3	N3  Accepted because one is a subset of the other
+	N4	N2  Accepted because one is a subset of the other
+	N4	N2  Accepted because one is a subset of the other
+	N2	N0  Accepted because one is a subset of the other
+
+
+        Device summary for layout
+                   bad  total
+            pmos     3      3
+            nmos     2      3
+
+
+        Device summary for schematic
+                   bad  total
+            pmos     1      1
+
+The net-lists failed to match.
 
                              layout  schematic
                                 instances
-        un-matched              0       0      
+        un-matched              5       1      
         rewired                 0       0      
-        size errors             0       0      
+        size errors             1       1      
         pruned                  0       0      
-        active                  6       6      
-        total                   6       6      
+        active                  6       2      
+        total                   6       2      
 
                                   nets
-        un-matched              0       0      
+        un-matched              5       1      
         merged                  0       0      
         pruned                  0       0      
-        active                  8       8      
-        total                   8       8      
+        active                  8       4      
+        total                   8       4      
 
                                 terminals
-        un-matched              0       0      
+        un-matched              4       2      
         matched but
         different type          0       0      
-        total                   6       6      
+        total                   6       4      
 
 
 Probe files from /home/dhruv/VD_lab/LVS/schematic
 
 devbad.out:
+I /PM0
+? Device does not cross-match.
 
 netbad.out:
+N /vdd
+? Net does not cross-match. It has 3 connections.
 
 mergenet.out:
 
 termbad.out:
+T -1  vdd /vdd
+? Terminal vdd in the schematic failed to match any terminal in the layout.
+T -1  vin /vin
+? Terminal vin in the schematic is not present in the layout.
 
 prunenet.out:
 
 prunedev.out:
 
 audit.out:
+I /PM0
+? Gate w mismatch: total w:2.4e-06 (layout) w:8e-07 m:1 (schematic)
 
 
 Probe files from /home/dhruv/VD_lab/LVS/layout
 
 devbad.out:
+I /PM0
+? Device does not cross-match.
+I 4
+? Device does not cross-match.
+I /NM0
+? Device does not cross-match.
+I 1
+? Device does not cross-match.
+I 3
+? Device does not cross-match.
 
 netbad.out:
+N /vin1
+? Net does not cross-match. It has 2 connections.
+N /vin2
+? Net does not cross-match. It has 2 connections.
+N /net1
+? Net does not cross-match. It has 2 connections.
+N /net2
+? Net does not cross-match. It has 2 connections.
+N /vdd
+? Net does not cross-match. It has 5 connections.
 
 mergenet.out:
 
 termbad.out:
+T -1  vdd /vdd
+? Terminal vdd in the layout failed to match any terminal in the schematic.
+T -1  vin1 /vin1
+? Terminal vin1 in the layout is not present in the schematic.
+T -1  vin2 /vin2
+? Terminal vin2 in the layout is not present in the schematic.
+T -1  vin3 /vin3
+? Terminal vin3 in the layout is not present in the schematic.
 
 prunenet.out:
 
 prunedev.out:
 
 audit.out:
+I 3
+? Gate w mismatch: total w:2.4e-06 (layout) w:8e-07 m:1 (schematic)
