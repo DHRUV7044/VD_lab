@@ -46,6 +46,7 @@ DEFINE lab9_sram                   $CDS_WORK_PATH/VD_lab/lab9/library/lab9_sram
 # Lab 10 (Decoders)
 DEFINE lab10_decoder_static        $CDS_WORK_PATH/VD_lab/lab10/library/lab10_decoder_static
 DEFINE lab10_decoder_dyna          $CDS_WORK_PATH/VD_lab/lab10/library/lab10_decoder_dyna
+DEFINE lab10_optimized_static_decoder $CDS_WORK_PATH/VD_lab/lab10/library/lab10_optimized_static_decoder
 
 # Lab 11 (Adders)
 DEFINE lab11_adders                $CDS_WORK_PATH/VD_lab/lab11/library/lab11_adders
