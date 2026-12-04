@@ -1,2 +1,2 @@
-!<alc> v1 54
-0    3    0 static_inv_11.85 layout lab10_optimized_static_decoder
+!<alc> v1 61
+0   14    0 static_nand_decoder_3x8 layout lab10_optimized_static_decoder
