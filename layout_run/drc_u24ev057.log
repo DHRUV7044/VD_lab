@@ -6,14 +6,14 @@ Copyright (c) Cadence Design Systems. All rights reserved.
 @(#)$CDS: assura_64 version av4.1:Production:dfII20.1-64b:ICADVM20.1-64b.500.25 11/04/2022 00:28 (sjfhw885) $
 sub-version 4.1_USR6_EHF13, integ signature 2022-11-04-0002
 
-run on server3.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/assura on Fri Dec  4 03:16:44 2026
+run on vlsilab-client37.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/assura on Fri Dec  4 13:15:26 2026
 
 
 Starting /tools/cadence/ASSURA41//tools.lnx86/assura/bin/aveng /home/u24ev057/VD_lab/layout_run/drc_u24ev057.rsf -restart -cdslib /home/u24ev057/cds.lib
 @(#)$CDS: aveng_64 version av4.1:Production:dfII20.1-64b:ICADVM20.1-64b.500.25 11/04/2022 00:29 (sjfhw885) $
 sub-version 4.1_USR6_EHF13, integ signature 2022-11-04-0002
 
-run on server3.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/aveng on Fri Dec  4 03:16:45 2026
+run on vlsilab-client37.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/aveng on Fri Dec  4 13:15:27 2026
 
 
 Loading tech rule set file : /tools/cadence/FOUNDRY/analog/180nm/pv/assura/techRuleSets
@@ -29,7 +29,7 @@ Loading tech rule set file : /tools/cadence/FOUNDRY/analog/180nm/pv/assura/techR
  RSF           : /home/u24ev057/VD_lab/layout_run/drc_u24ev057.rsf
  Library Name  : lab10_optimized_static_decoder
  CDSLIB Path   : "/home/u24ev057/cds.lib"
- Cell Name     : static_inv
+ Cell Name     : static_inv_11.85
  View Name     : layout
  Rules File    : /tools/cadence/FOUNDRY/analog/180nm/pv/assura/drc.rul
  Options       : -restart -cdslib /home/u24ev057/cds.lib 
@@ -37,33 +37,33 @@ Loading tech rule set file : /tools/cadence/FOUNDRY/analog/180nm/pv/assura/techR
  Operating Mode: Legacy Mode is Off
 
 Checking out license for Assura_DRC
-2026/12/04 03:16:45 WARNING This OS does not appear to be a Cadence supported Linux configuration.
-2026/12/04 03:16:45 For more info, please run CheckSysConf in <cdsRoot/tools.lnx86/bin/checkSysConf <productId>
+2026/12/04 13:15:27 WARNING This OS does not appear to be a Cadence supported Linux configuration.
+2026/12/04 13:15:27 For more info, please run CheckSysConf in <cdsRoot/tools.lnx86/bin/checkSysConf <productId>
 *WARNING* Failed to obtain license for Assura_DRC
 No Assura license available.
 Checking out license for Phys_Ver_Sys_DRC_XL
 Restarting with VDB Build 2 
 
 Building the VDB part 2 in background mode.
+2026/12/04 13:15:42 WARNING This OS does not appear to be a Cadence supported Linux configuration.
+2026/12/04 13:15:42 For more info, please run CheckSysConf in <cdsRoot/tools.lnx86/bin/checkSysConf <productId>
 
 Executing: bulk = cellBoundary(root)
 
 Building the VDB part 3 in background mode.
-2026/12/04 03:16:49 WARNING This OS does not appear to be a Cadence supported Linux configuration.
-2026/12/04 03:16:49 For more info, please run CheckSysConf in <cdsRoot/tools.lnx86/bin/checkSysConf <productId>
-2026/12/04 03:16:49 WARNING This OS does not appear to be a Cadence supported Linux configuration.
-2026/12/04 03:16:49 For more info, please run CheckSysConf in <cdsRoot/tools.lnx86/bin/checkSysConf <productId>
+2026/12/04 13:15:44 WARNING This OS does not appear to be a Cadence supported Linux configuration.
+2026/12/04 13:15:44 For more info, please run CheckSysConf in <cdsRoot/tools.lnx86/bin/checkSysConf <productId>
 
 
 Running in restart mode.
 
 
 Finished building the VDB. VDB build times for main process:
-cpu: 0.07  elap: 4  pf: 0  in: 0  out: 40  virt: 160M  phys: 829M
+cpu: 0.05  elap: 17  pf: 10  in: 8384  out: 40  virt: 160M  phys: 837M
 
 Running the Task Processor, 1 cells, 1379 steps...
 
-Top Cell is 'static_inv layout lab10_optimized_static_decoder'
+Top Cell is 'static_inv_11.85 layout lab10_optimized_static_decoder'
 
 Executing: Metal1 = geomOr(Metal1_d Metal1_f)
 
@@ -912,17 +912,17 @@ Executing: L18376 = geomAndNot(L30836 L93119)
 	   errorLayer(L18376 "13A3: N+SD to PW tap spacing must be <= 10.0 um")
 
 Finished running rules. Task processor time in main process:
-cpu: 0.17  elap: 0  pf: 0  in: 0  out: 304  virt: 189M  phys: 935M
+cpu: 0.06  elap: 1  pf: 18  in: 3200  out: 312  virt: 189M  phys: 919M
 
 Started output post-processing ...
 
 Nothing to postprocess: No grid cells in the design
 
 Finished output post-processing
-cpu: 0.06  elap: 0  pf: 0  in: 0  out: 0  virt: 233M  phys: 1037M
+cpu: 0.04  elap: 0  pf: 0  in: 0  out: 0  virt: 233M  phys: 1016M
 
 Finished building the persistent database.
-cpu: 0.01  elap: 0  pf: 0  in: 0  out: 6416  virt: 238M  phys: 1055M
+cpu: 0.01  elap: 0  pf: 0  in: 0  out: 6416  virt: 238M  phys: 1028M
 
 
 *****  aveng terminated normally  *****
@@ -940,12 +940,14 @@ Loading tech rule set file : /tools/cadence/FOUNDRY/analog/180nm/pv/assura/techR
 @(#)$CDS: avrpt_64 version av4.1:Production:dfII20.1-64b:ICADVM20.1-64b.500.25 11/04/2022 00:29 (sjfhw885) $
 sub-version 4.1_USR6_EHF13, integ signature 2022-11-04-0002
 
-run on server3.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/avrpt on Fri Dec  4 03:16:51 2026
+run on vlsilab-client37.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/avrpt on Fri Dec  4 13:15:46 2026
 
 
    Creating Error Database 'drc_u24ev057'...
 
    Reading VDB ...
+2026/12/04 13:15:46 WARNING This OS does not appear to be a Cadence supported Linux configuration.
+2026/12/04 13:15:46 For more info, please run CheckSysConf in <cdsRoot/tools.lnx86/bin/checkSysConf <productId>
 --------------------------------------------------------------------------------
 Rule      Message                                    FlatCount     RealCount
 --------------------------------------------------------------------------------
@@ -1203,13 +1205,11 @@ Total  errors:                                               0            0
 
    Writing Report into /home/u24ev057/VD_lab/layout_run/drc_u24ev057.err ...
 
-avrpt cpu sec:    0.10  elapsed:     0  virtual:    93M
+avrpt cpu sec:    0.05  elapsed:     1  virtual:    93M
 
 Finished /tools/cadence/ASSURA41//tools.lnx86/assura/bin/avrpt
 
 Starting /tools/cadence/ASSURA41//tools.lnx86/assura/bin/avcallproc /home/u24ev057/VD_lab/layout_run/drc_u24ev057.rsf -restart -cdslib /home/u24ev057/cds.lib
-2026/12/04 03:16:51 WARNING This OS does not appear to be a Cadence supported Linux configuration.
-2026/12/04 03:16:51 For more info, please run CheckSysConf in <cdsRoot/tools.lnx86/bin/checkSysConf <productId>
 
 Loading tech rule set file : /tools/cadence/FOUNDRY/analog/180nm/pv/assura/techRuleSets
 
@@ -1220,7 +1220,7 @@ Loading tech rule set file : /tools/cadence/FOUNDRY/analog/180nm/pv/assura/techR
 Finished /tools/cadence/ASSURA41//tools.lnx86/assura/bin/avcallproc
 
 
-Run ended: Fri Dec  4 03:16:52 2026
+Run ended: Fri Dec  4 13:15:48 2026
 
 *****  Assura terminated normally  *****
 

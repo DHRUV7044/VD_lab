@@ -1,4 +1,4 @@
 "pmos(MOS)" "pmos(MOS)"
 "nmos(MOS)" "nmos(MOS)"
-"static_inv layout lab10_optimized_static_decoder" "static_inv schematic lab10_optimized_static_decoder" "nmos(MOS)" "pmos(MOS)"
+"static_inv_11.85 layout lab10_optimized_static_decoder" "static_inv_11.85 schematic lab10_optimized_static_decoder" "nmos(MOS)" "pmos(MOS)"
 Devices filtered from layout

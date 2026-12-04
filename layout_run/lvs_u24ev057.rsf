@@ -11,7 +11,7 @@
 
 avParameters(
   ?inputLayout ( "df2" "lab10_optimized_static_decoder" )
-  ?cellName "static_inv"
+  ?cellName "static_inv_11.85"
   ?viewName "layout"
   ?runName "lvs_u24ev057"
   ?workingDirectory "./VD_lab/layout_run"

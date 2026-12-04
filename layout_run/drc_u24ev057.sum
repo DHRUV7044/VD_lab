@@ -5,7 +5,7 @@
 @(#)$CDS: aveng_64 version av4.1:Production:dfII20.1-64b:ICADVM20.1-64b.500.25 11/04/2022 00:29 (sjfhw885) $
 sub-version 4.1_USR6_EHF13, integ signature 2022-11-04-0002
 
-run on server3.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/aveng on Fri Dec  4 03:16:45 2026
+run on vlsilab-client37.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/aveng on Fri Dec  4 13:15:27 2026
 
 Echoing run specific file...
     ;----------------------------------------------------------------------------
@@ -21,7 +21,7 @@ Echoing run specific file...
     
     avParameters(
       ?inputLayout ( "df2" "lab10_optimized_static_decoder" )
-      ?cellName "static_inv"
+      ?cellName "static_inv_11.85"
       ?viewName "layout"
       ?runName "drc_u24ev057"
       ?workingDirectory "./VD_lab/layout_run"
@@ -42,16 +42,16 @@ Echoing run specific file...
 
                   Time Summary - Database
 
-reading DFII data. . . .      0 cpu      0 elap 2441.8M virt       1 pf
-duplicate inst removal .      0 cpu      0 elap  159.7M virt       0 pf
-cell boundary layer. . .      0 cpu      0 elap  159.7M virt       0 pf
-small cell flattening. .      0 cpu      0 elap  159.7M virt       0 pf
-small cell flattening. .      0 cpu      0 elap  159.7M virt       0 pf
-duplicate inst removal .      0 cpu      0 elap  159.7M virt       0 pf
-cluster overlapped insts      0 cpu      0 elap  159.7M virt       0 pf
-expand thin cells. . . .      0 cpu      0 elap  159.7M virt       0 pf
-array analysis . . . . .      0 cpu      0 elap  159.7M virt       0 pf
-extended dup inst remove      0 cpu      0 elap  159.7M virt       0 pf
+reading DFII data. . . .      0 cpu      0 elap 2511.2M virt     127 pf
+duplicate inst removal .      0 cpu      0 elap  159.7M virt       5 pf
+cell boundary layer. . .      0 cpu      0 elap  159.7M virt       6 pf
+small cell flattening. .      0 cpu      0 elap  159.7M virt       6 pf
+small cell flattening. .      0 cpu      0 elap  159.7M virt       6 pf
+duplicate inst removal .      0 cpu      0 elap  159.7M virt       6 pf
+cluster overlapped insts      0 cpu      0 elap  159.7M virt       7 pf
+expand thin cells. . . .      0 cpu      0 elap  159.7M virt       7 pf
+array analysis . . . . .      0 cpu      0 elap  159.7M virt       9 pf
+extended dup inst remove      0 cpu      0 elap  159.7M virt       9 pf
 cell repetition analysis      0 cpu      0 elap  159.7M virt       0 pf
 enclosing polygon proc .      0 cpu      0 elap  159.7M virt       0 pf
 building avGrids . . . .      0 cpu      0 elap  159.7M virt       0 pf
@@ -59,13 +59,13 @@ array analysis . . . . .      0 cpu      0 elap  159.7M virt       0 pf
 overlapping array proc .      0 cpu      0 elap  162.1M virt       0 pf
 small cell flattening. .      0 cpu      0 elap  162.1M virt       0 pf
 small cell flattening. .      0 cpu      0 elap  162.1M virt       0 pf
-group shapes processing.      0 cpu      0 elap  162.1M virt       0 pf
-duplicate inst removal .      0 cpu      0 elap  162.1M virt       0 pf
-duplicate cell removal .      0 cpu      0 elap  162.1M virt       0 pf
-create background layer.      0 cpu      0 elap  162.1M virt       0 pf
-final VDB processing . .      0 cpu      0 elap  162.1M virt       0 pf
+group shapes processing.      0 cpu      0 elap  162.1M virt       1 pf
+duplicate inst removal .      0 cpu      0 elap  162.1M virt       1 pf
+duplicate cell removal .      0 cpu      0 elap  162.1M virt       1 pf
+create background layer.      0 cpu      0 elap  162.1M virt       4 pf
+final VDB processing . .      0 cpu      0 elap  162.1M virt       6 pf
 -----------------------------------------------------------------------
-TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
+TOTALS (secs). . . . . .      0 cpu      0 elap 2511.2M virt     201 pf
 
 
 ************************************************************************
@@ -73,7 +73,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
                   Time Summary - Rules
  ;# 1
     Metal1_d = geomOr( Metal1_d ) 
-    cpu: 0.0   elapsed: 0   virtual: 182M   task sum: 4
+    cpu: 0.0   elapsed: 0   virtual: 182M   task sum: 8
 
  ;# 2
     dataReduction( Metal1_d ) 
@@ -89,7 +89,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 5
     Metal1 = geomOr( Metal1_d Metal1_f ) 
-    cpu: 0.0   elapsed: 0   virtual: 182M   task sum: 4
+    cpu: 0.0   elapsed: 0   virtual: 182M   task sum: 8
 
  ;# 6
     dataReduction( Metal1 ) 
@@ -97,11 +97,11 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 7
  ;  region( Metal1 )
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 4
+    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 8
 
  ;# 8
     Metal2_d = geomOr( Metal2_d ) 
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 2
 
  ;# 9
     dataReduction( Metal2_d ) 
@@ -117,7 +117,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 12
     Metal2 = geomOr( Metal2_d Metal2_f ) 
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 2
 
  ;# 13
     dataReduction( Metal2 ) 
@@ -125,7 +125,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 14
  ;  region( Metal2 )
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 2
 
  ;# 15
     Metal3_d = geomOr( Metal3_d ) 
@@ -277,7 +277,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 52
     T?82 = geomMerge( Cont ) 
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 10
+    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 62
 
  ;# 53
     dataReduction( T?82 ) 
@@ -289,7 +289,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 55
     T?85 = geomMerge( IND2dummy ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 0
 
  ;# 56
     dataReduction( T?85 ) 
@@ -433,7 +433,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 91
     T?121 = geomMerge( Metal1 ) 
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 4
+    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 8
 
  ;# 92
     dataReduction( T?121 ) 
@@ -445,7 +445,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 94
     T?124 = geomMerge( Metal2 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 2
 
  ;# 95
     dataReduction( T?124 ) 
@@ -541,7 +541,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 118
     T?148 = geomMerge( Nwell ) 
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 1
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 119
     dataReduction( T?148 ) 
@@ -601,7 +601,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 133
     T?163 = geomMerge( Pwell ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 0
 
  ;# 134
     dataReduction( T?163 ) 
@@ -649,7 +649,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 145
     T?175 = geomMerge( Via1 ) 
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 4
 
  ;# 146
     dataReduction( T?175 ) 
@@ -757,7 +757,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 172
     Cont = geomOr( Cont ) 
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 10
+    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 62
 
  ;# 173
     dataReduction( Cont ) 
@@ -765,7 +765,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 174
  ;  region( Cont )
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 10
+    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 62
 
  ;# 175
     errorLayer( geomGetNon45( Cont ) "non45 degree polygon on layer Cont" ) 
@@ -1181,7 +1181,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 278
     Via1 = geomOr( Via1 ) 
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 4
 
  ;# 279
     dataReduction( Via1 ) 
@@ -1189,7 +1189,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 280
  ;  region( Via1 )
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 4
 
  ;# 281
     errorLayer( geomGetNon45( Via1 ) "non45 degree polygon on layer Via1" ) 
@@ -1353,7 +1353,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 321
     M1term = geomAndNot( Metal1 M1dummy ) 
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 4
+    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 8
 
  ;# 322
     dataReduction( M1term ) 
@@ -1361,11 +1361,11 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 323
  ;  region( M1term )
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 4
+    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 8
 
  ;# 324
     M2term = geomAndNot( Metal2 M2dummy ) 
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 2
 
  ;# 325
     dataReduction( M2term ) 
@@ -1373,7 +1373,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 326
  ;  region( M2term )
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 2
 
  ;# 327
     M3term = geomAndNot( Metal3 M3dummy ) 
@@ -1429,7 +1429,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 340
     dataReduction( NPLUS ) 
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
 
  ;# 341
  ;  region( NPLUS )
@@ -1441,11 +1441,11 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 343
     dataReduction( NSD ) 
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
 
  ;# 344
     NSDcont = geomAnd( Cont NPLUS ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 4
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 26
 
  ;# 345
     dataReduction( NSDcont ) 
@@ -1453,15 +1453,15 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 346
     NSDterm = geomAndNot( NSD Resdum ) 
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 3
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 3
 
  ;# 347
     dataReduction( NSDterm ) 
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
 
  ;# 348
  ;  region( NSDterm )
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 3
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 3
 
  ;# 349
     NSDcont = groupVias(  via(NSDcont) conn1(M1term) conn2(NSDterm) )
@@ -1473,19 +1473,19 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 351
  ;  region( NSDcont )
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 4
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 26
 
  ;# 352
     NWELLterm = geomAndNot( Nwell ResWdum ) 
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 1
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 353
     dataReduction( NWELLterm ) 
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
 
  ;# 354
  ;  region( NWELLterm )
-    cpu: 0.0   elapsed: 0   virtual: 187M   task sum: 1
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 355
     NBVIA = geomAnd( NWELLterm Nburied ) 
@@ -1557,7 +1557,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 372
     PSD = geomAndNot( PPLUS Poly ) 
-    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 3
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 4
 
  ;# 373
     dataReduction( PSD ) 
@@ -1565,15 +1565,15 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 374
     PSDcont = geomAnd( Cont PPLUS ) 
-    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 5
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 35
 
  ;# 375
     dataReduction( PSDcont ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 376
     PSDterm = geomAndNot( PSD Resdum ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 3
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 4
 
  ;# 377
     dataReduction( PSDterm ) 
@@ -1581,11 +1581,11 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 378
  ;  region( PSDterm )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 3
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 4
 
  ;# 379
     PSDcont = groupVias(  via(PSDcont) conn1(M1term) conn2(PSDterm) )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 380
     dataReduction( PSDcont ) 
@@ -1593,11 +1593,11 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 381
  ;  region( PSDcont )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 5
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 35
 
  ;# 382
     Via2Cap = geomAnd( CapMetal Via2 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 383
     dataReduction( Via2Cap ) 
@@ -1605,23 +1605,23 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 384
     Via2Cap = groupVias(  via(Via2Cap) conn1(M3term) conn2(CapMetal) )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 385
     dataReduction( Via2Cap ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 386
  ;  region( Via2Cap )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 387
     L41497 = geomAnd( INDdummy Metal2 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 388
     dataReduction( L41497 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 389
     INDterm1Cont = geomAnd( IND2dummy L41497 ) 
@@ -1629,7 +1629,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 390
     dataReduction( INDterm1Cont ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 391
     INDterm1Cont = groupVias(  via(INDterm1Cont) conn1(M2term) conn2(INDterm1) )
@@ -1641,7 +1641,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 393
  ;  region( INDterm1Cont )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 394
     INDterm2Cont = geomAnd( IND3dummy L41497 ) 
@@ -1649,39 +1649,39 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 395
     dataReduction( INDterm2Cont ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 396
     INDterm2Cont = groupVias(  via(INDterm2Cont) conn1(M2term) conn2(INDterm2) )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 397
     dataReduction( INDterm2Cont ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 398
  ;  region( INDterm2Cont )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 399
     L74850 = geomOr( JVAR1dummy JVAR2dummy ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 400
     dataReduction( L74850 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 401
     JVARanode = geomAndNot( L74850 NSDterm ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 402
     dataReduction( JVARanode ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 403
  ;  region( JVARanode )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 404
     L61090 = geomStraddle( NPLUS Poly ) 
@@ -1689,7 +1689,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 405
     dataReduction( L61090 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 406
     NSDarea = geomAndNot( L61090 Poly ) 
@@ -1705,107 +1705,107 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 409
     dataReduction( L34080 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 410
     PSDarea = geomAndNot( L34080 Poly ) 
-    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 2
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 3
 
  ;# 411
     dataReduction( PSDarea ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 412
     L33566 = geomAnd( PSDterm Pwell ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 413
     dataReduction( L33566 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 414
     PWVIA = geomAndNot( L33566 Nwell ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 415
     dataReduction( PWVIA ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 416
  ;  region( PWVIA )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 417
     L40384 = geomAnd( L74850 PSDterm ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 418
     dataReduction( L40384 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 419
     JVARterm = geomAnd( JVAR3dummy L40384 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 420
     dataReduction( JVARterm ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 421
  ;  region( JVARterm )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 422
     L98704 = geomAnd( Metal2 Via2 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 423
     dataReduction( L98704 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 424
     L47735 = geomOr( CapMetal INDdummy ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 425
     dataReduction( L47735 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 426
     Via2NoCapInd = geomAndNot( L98704 L47735 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 427
     dataReduction( Via2NoCapInd ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 428
     Via2NoCapInd = groupVias(  via(Via2NoCapInd) conn1(M3term) conn2(M2term) )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 429
     dataReduction( Via2NoCapInd ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 430
  ;  region( Via2NoCapInd )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 431
     L43094 = geomOr( Nburied Nwell ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 1
 
  ;# 432
     dataReduction( L43094 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 433
     L15547 = geomOr( L43094 Pwell ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 1
 
  ;# 434
     dataReduction( L15547 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 435
     bulk = geomOr( bulk ) 
@@ -1813,7 +1813,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 436
     dataReduction( bulk ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
 
  ;# 437
     L71054 = geomAndNot( bulk L15547 ) 
@@ -1973,11 +1973,11 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 476
  ;  via( Via1 M2term )
-    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 4
 
  ;# 477
  ;  via( Via1 M1term )
-    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 4
 
  ;# 478
  ;  via( INDterm1Cont M2term )
@@ -2005,19 +2005,19 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 484
  ;  via( PSDcont M1term )
-    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 5
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 35
 
  ;# 485
  ;  via( PSDcont PSDterm )
-    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 5
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 35
 
  ;# 486
  ;  via( NSDcont M1term )
-    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 4
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 26
 
  ;# 487
  ;  via( NSDcont NSDterm )
-    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 4
+    cpu: 0.0   elapsed: 0   virtual: 192M   task sum: 26
 
  ;# 488
  ;  label( 
@@ -2050,7 +2050,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
         label( Metal2_text M2term )
         label( Metal1_text M1term )
     ) 
-    cpu: 0.0   elapsed: 0   virtual: 223M   task sum: 0
+    cpu: 0.0   elapsed: 1   virtual: 223M   task sum: 0
 
  ;# 490
     geomStamp( NWVIA NSDterm multConnect "T?337" ) 
@@ -2174,7 +2174,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 519
     T?349 = geomCat( PSDterm ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 3
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 4
 
  ;# 520
     dataReduction( T?349 ) 
@@ -2182,7 +2182,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 521
  ;  region( T?349 )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 3
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 4
 
  ;# 522
     JVARterm_StampErrorFloat = geomOutside( JVARterm T?349  )
@@ -2816,7 +2816,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 669
     T?452 = geomAnd( Poly Oxide ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 2
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 3
 
  ;# 670
     dataReduction( T?452 ) 
@@ -2824,11 +2824,11 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 671
  ;  region( T?452 )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 2
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 3
 
  ;# 672
     L50103  = geomGetEdge( T?452 inside Oxide ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 4
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 6
 
  ;# 673
     dataReduction( L50103 ) 
@@ -2856,7 +2856,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 679
     L93599 = geomSize( L50103 -0.005 edges ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 4
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 6
 
  ;# 680
     dataReduction( L93599 ) 
@@ -2983,7 +2983,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 706
     T?491 = geomOr( Cont ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 10
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 62
 
  ;# 707
     dataReduction( T?491 ) 
@@ -2991,7 +2991,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 708
  ;  region( T?491 )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 10
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 62
 
  ;# 709
     L63235 = geomContactCheck( T?491 width == 0.2 length == 0.2 ignore )
@@ -3018,7 +3018,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 714
     L99721 = geomAnd( Cont Oxide ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 9
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 61
 
  ;# 715
     dataReduction( L99721 ) 
@@ -3026,11 +3026,11 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 716
  ;  region( L99721 )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 9
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 61
 
  ;# 717
     L11458 = geomSize( L99721 -0.005 edges ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 36
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 244
 
  ;# 718
     dataReduction( L11458 ) 
@@ -3066,7 +3066,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 725
     L49719  = geomGetEdge( T?452 inside Poly ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 4
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 6
 
  ;# 726
     dataReduction( L49719 ) 
@@ -3082,7 +3082,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 729
     L94658 = geomSize( L49719 -0.005 edges ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 4
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 6
 
  ;# 730
     dataReduction( L94658 ) 
@@ -3309,7 +3309,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 778
     T?563 = geomOr( Via1 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 4
 
  ;# 779
     dataReduction( T?563 ) 
@@ -3317,7 +3317,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 780
  ;  region( T?563 )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 4
 
  ;# 781
     L81812 = geomContactCheck( T?563 width == 0.2 length == 0.2 ignore )
@@ -3694,7 +3694,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 864
     L26508 = geomAnd( Nwell PSDarea ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 2
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 3
 
  ;# 865
     dataReduction( L26508 ) 
@@ -3874,7 +3874,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 909
     T?679 = geomAndNot( T?659 T?678 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 910
     dataReduction( T?679 ) 
@@ -3882,7 +3882,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 911
     T?680 = geomOverSizePrep( T?678 0.7 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 912
     dataReduction( T?680 ) 
@@ -3890,11 +3890,11 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 913
  ;  region( T?680 )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 914
     T?682 = geomSize( T?680 0.7 clipAcute ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 915
     dataReduction( T?682 ) 
@@ -3902,7 +3902,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 916
     T?685 = geomAnd( T?682 T?679 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 917
     dataReduction( T?685 ) 
@@ -3910,7 +3910,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 918
     T?686 = geomOverSizePrep( T?685 0.7 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 919
     dataReduction( T?686 ) 
@@ -3918,11 +3918,11 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 920
  ;  region( T?686 )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 921
     T?688 = geomSize( T?686 0.7 clipAcute ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 922
     dataReduction( T?688 ) 
@@ -3930,7 +3930,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 923
     T?691 = geomAnd( T?688 T?679 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 924
     dataReduction( T?691 ) 
@@ -3938,7 +3938,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 925
     T?692 = geomOverSizePrep( T?691 0.7 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 926
     dataReduction( T?692 ) 
@@ -3946,11 +3946,11 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 927
  ;  region( T?692 )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 928
     T?694 = geomSize( T?692 0.7 clipAcute ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 929
     dataReduction( T?694 ) 
@@ -3958,7 +3958,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 930
     T?697 = geomAnd( T?694 T?679 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 931
     dataReduction( T?697 ) 
@@ -3966,7 +3966,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 932
     T?698 = geomOverSizePrep( T?697 0.7 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 933
     dataReduction( T?698 ) 
@@ -3974,11 +3974,11 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 934
  ;  region( T?698 )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 935
     T?700 = geomSize( T?698 0.7 clipAcute ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 936
     dataReduction( T?700 ) 
@@ -3986,7 +3986,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 937
     T?703 = geomAnd( T?700 T?679 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 938
     dataReduction( T?703 ) 
@@ -3994,7 +3994,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 939
     T?704 = geomOverSizePrep( T?703 0.7 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 940
     dataReduction( T?704 ) 
@@ -4002,11 +4002,11 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 941
  ;  region( T?704 )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 942
     T?706 = geomSize( T?704 0.7 clipAcute ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 943
     dataReduction( T?706 ) 
@@ -4014,7 +4014,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 944
     T?709 = geomAnd( T?706 T?679 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 945
     dataReduction( T?709 ) 
@@ -5080,7 +5080,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 1210
     T?919 = geomAndNot( T?887 T?918 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 1211
     dataReduction( T?919 ) 
@@ -5088,7 +5088,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 1212
     T?920 = geomOverSizePrep( T?918 0.7 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 1213
     dataReduction( T?920 ) 
@@ -5096,11 +5096,11 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 1214
  ;  region( T?920 )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 1215
     T?922 = geomSize( T?920 0.7 clipAcute ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 1216
     dataReduction( T?922 ) 
@@ -5108,7 +5108,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 1217
     T?925 = geomAnd( T?922 T?919 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 1218
     dataReduction( T?925 ) 
@@ -5116,7 +5116,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 1219
     T?926 = geomOverSizePrep( T?925 0.7 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 1220
     dataReduction( T?926 ) 
@@ -5124,11 +5124,11 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 1221
  ;  region( T?926 )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 1222
     T?928 = geomSize( T?926 0.7 clipAcute ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 1223
     dataReduction( T?928 ) 
@@ -5136,7 +5136,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 1224
     T?931 = geomAnd( T?928 T?919 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 1225
     dataReduction( T?931 ) 
@@ -5144,7 +5144,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 1226
     T?932 = geomOverSizePrep( T?931 0.7 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 1227
     dataReduction( T?932 ) 
@@ -5152,11 +5152,11 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 1228
  ;  region( T?932 )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 1229
     T?934 = geomSize( T?932 0.7 clipAcute ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 1230
     dataReduction( T?934 ) 
@@ -5164,7 +5164,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 1231
     T?937 = geomAnd( T?934 T?919 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 1232
     dataReduction( T?937 ) 
@@ -5172,7 +5172,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 1233
     T?938 = geomOverSizePrep( T?937 0.7 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 1234
     dataReduction( T?938 ) 
@@ -5180,11 +5180,11 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 1235
  ;  region( T?938 )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 1236
     T?940 = geomSize( T?938 0.7 clipAcute ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 1237
     dataReduction( T?940 ) 
@@ -5192,7 +5192,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 1238
     T?943 = geomAnd( T?940 T?919 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 1239
     dataReduction( T?943 ) 
@@ -5200,7 +5200,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 1240
     T?944 = geomOverSizePrep( T?943 0.2 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 1241
     dataReduction( T?944 ) 
@@ -5208,11 +5208,11 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 1242
  ;  region( T?944 )
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 1243
     T?946 = geomSize( T?944 0.2 clipAcute ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 1244
     dataReduction( T?946 ) 
@@ -5220,7 +5220,7 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 
  ;# 1245
     T?949 = geomAnd( T?946 T?919 ) 
-    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 189M   task sum: 1
 
  ;# 1246
     dataReduction( T?949 ) 
@@ -5768,9 +5768,9 @@ TOTALS (secs). . . . . .      0 cpu      0 elap 2441.8M virt       1 pf
 Total cells checked = 1
 Total rules checked = 1379
 
-Run time =  4.00 seconds
-CPU time =  0.33 seconds
-VM HWM   =  2442 Mbytes
+Run time = 18.00 seconds
+CPU time =  0.16 seconds
+VM HWM   =  2511 Mbytes
 Disk HWM =     0 Mbytes
 Disk end =     0 Mbytes
 Eman HWM =     0 Mbytes
