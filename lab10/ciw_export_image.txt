@@ -1,10 +1,11 @@
 ;; Copy and paste this SKILL block into the Virtuoso CIW while the desired
 ;; schematic, symbol, layout, or av_extracted window is active.
 ;; Saves the entire design as <lib_name>_<cell_name>_<view_type>.png
-;; (e.g. lab10_decoder_dyna_static_inv_layout.png) with bi-color appearance
-;; (white background, black foreground) into ~/VD_lab/lab10/image.
+;; (e.g. lab10_decoder_dyna_static_inv_layout.png) into ~/VD_lab/lab10/image.
+;; Uses full-color (white background) for layout views and bi-color
+;; (white background, black foreground) for all other views.
 
-let((win cv outDir outFile ok)
+let((win cv outDir outFile isLayout ok)
   win = hiGetCurrentWindow()
   if(windowp(win) then
     cv = geGetWindowCellView(win)
@@ -14,24 +15,43 @@ let((win cv outDir outFile ok)
         system(sprintf(nil "mkdir -p '%s'" outDir))
       )
       outFile = sprintf(nil "%s/%s_%s_%s.png" outDir cv~>libName cv~>cellName cv~>viewName)
-      ok = hiExportImage(
-        ?fileName outFile
-        ?window win
-        ?exportRegion 'entireDesign
-        ?colorType 'biColor
-        ?bgColor "white"
-        ?fgColor "black"
-        ?transparentBG nil
-        ?width 1920
-        ?height 0
-        ?keepAspect t
-        ?haloType 'simple
-        ?scaleHalos t
-        ?windowProps list(list("drawAxesOn" nil) list("drawGridOn" nil))
-        ?verbose t
+      isLayout = (cv~>viewName == "layout")
+      ok = if(isLayout then
+        hiExportImage(
+          ?fileName outFile
+          ?window win
+          ?exportRegion 'entireDesign
+          ?colorType 'fullColor
+          ?bgColor "white"
+          ?transparentBG nil
+          ?width 1920
+          ?height 0
+          ?keepAspect t
+          ?haloType 'simple
+          ?scaleHalos t
+          ?windowProps list(list("drawAxesOn" nil) list("drawGridOn" nil))
+          ?verbose t
+        )
+      else
+        hiExportImage(
+          ?fileName outFile
+          ?window win
+          ?exportRegion 'entireDesign
+          ?colorType 'biColor
+          ?bgColor "white"
+          ?fgColor "black"
+          ?transparentBG nil
+          ?width 1920
+          ?height 0
+          ?keepAspect t
+          ?haloType 'simple
+          ?scaleHalos t
+          ?windowProps list(list("drawAxesOn" nil) list("drawGridOn" nil))
+          ?verbose t
+        )
       )
       if(ok then
-        printf("Exported entire design (biColor) to: %s\n" outFile)
+        printf("Exported entire design (%s) to: %s\n" if(isLayout "fullColor" "biColor") outFile)
       else
         warn("hiExportImage failed for: %s\n" outFile)
       )
