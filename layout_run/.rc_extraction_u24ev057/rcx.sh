@@ -1,5 +1,5 @@
 #!/bin/ksh
-# This script was generated Fri Nov 20 16:43:55 2026 by:
+# This script was generated Sat Dec  5 12:16:30 2026 by:
 #
 # Program: /tools/cadence/QUANTUS212/tools/extraction/bin/64bit//RCXspice
 # Version: 21.2.2-p045

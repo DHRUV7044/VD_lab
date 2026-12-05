@@ -1,7 +1,7 @@
-"static_nand3_1.592 layout lab10_optimized_static_decoder" "static_nand3_1.592 schematic lab10_optimized_static_decoder" "nmos(MOS)" "pmos(MOS)"
-"static_inv_5.047 layout lab10_optimized_static_decoder" "static_inv_5.047 schematic lab10_optimized_static_decoder" "nmos(MOS)" "pmos(MOS)"
+"static_nor3_4.5 layout lab10_optimized_static_decoder" "static_nor3_4.5 schematic lab10_optimized_static_decoder" "nmos(MOS)" "pmos(MOS)"
 "static_inv_3.33 layout lab10_optimized_static_decoder" "static_inv_3.33 schematic lab10_optimized_static_decoder" "nmos(MOS)" "pmos(MOS)"
+"static_inv_11.85 layout lab10_optimized_static_decoder" "static_inv_11.85 schematic lab10_optimized_static_decoder" "nmos(MOS)" "pmos(MOS)"
 "pmos(MOS)" "pmos(MOS)"
 "nmos(MOS)" "nmos(MOS)"
-"static_nand_decoder_3x8 layout lab10_optimized_static_decoder" "static_nand_decoder_3x8 schematic lab10_optimized_static_decoder"
+"static_nor_decoder_3x8 layout lab10_optimized_static_decoder" "static_nor_decoder_3x8 schematic lab10_optimized_static_decoder"
 Devices filtered from layout

@@ -5,7 +5,7 @@
 @(#)$CDS: aveng_64 version av4.1:Production:dfII20.1-64b:ICADVM20.1-64b.500.25 11/04/2022 00:29 (sjfhw885) $
 sub-version 4.1_USR6_EHF13, integ signature 2022-11-04-0002
 
-run on vlsilab-client51.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/aveng on Sat Dec  5 12:12:14 2026
+run on vlsilab-client37.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/aveng on Sat Dec  5 13:33:56 2026
 
 Echoing run specific file...
     ;----------------------------------------------------------------------------
@@ -21,7 +21,7 @@ Echoing run specific file...
     
     avParameters(
       ?inputLayout ( "df2" "lab10_optimized_static_decoder" )
-      ?cellName "static_nand_decoder_3x8"
+      ?cellName "static_nor_decoder_3x8"
       ?viewName "layout"
       ?runName "lvs_u24ev057"
       ?workingDirectory "./VD_lab/layout_run"
@@ -1692,31 +1692,31 @@ Echoing run specific file...
 
                   Time Summary - Database
 
-reading DFII data. . . .      0 cpu      0 elap  489.2M virt       0 pf
-LVS preprocessing. . . .      1 cpu      9 elap   98.3M virt     819 pf
-duplicate inst removal .      0 cpu      0 elap   98.3M virt     819 pf
-cell boundary layer. . .      0 cpu      0 elap   98.3M virt     819 pf
-small cell flattening. .      0 cpu      0 elap  100.8M virt     819 pf
-recognize standard cells      0 cpu      0 elap  100.8M virt     819 pf
-small cell flattening. .      0 cpu      0 elap  100.8M virt     819 pf
-duplicate inst removal .      0 cpu      0 elap  100.8M virt     819 pf
-cluster overlapped insts      0 cpu      0 elap  103.2M virt     819 pf
-expand thin cells. . . .      0 cpu      0 elap  103.2M virt     819 pf
-pattern analysis . . . .      0 cpu      0 elap  115.5M virt     819 pf
-array analysis . . . . .      0 cpu      0 elap  115.5M virt     819 pf
-extended dup inst remove      0 cpu      0 elap  115.5M virt     819 pf
+reading DFII data. . . .      0 cpu      0 elap  493.2M virt     593 pf
+LVS preprocessing. . . .      0 cpu     15 elap   98.3M virt       0 pf
+duplicate inst removal .      0 cpu      0 elap   98.3M virt       0 pf
+cell boundary layer. . .      0 cpu      0 elap   98.3M virt       0 pf
+small cell flattening. .      0 cpu      0 elap  100.8M virt       0 pf
+recognize standard cells      0 cpu      0 elap  100.8M virt       0 pf
+small cell flattening. .      0 cpu      0 elap  100.8M virt       0 pf
+duplicate inst removal .      0 cpu      0 elap  100.8M virt       0 pf
+cluster overlapped insts      0 cpu      0 elap  100.8M virt       0 pf
+expand thin cells. . . .      0 cpu      0 elap  100.8M virt       0 pf
+pattern analysis . . . .      0 cpu      0 elap  113.0M virt       0 pf
+array analysis . . . . .      0 cpu      0 elap  113.0M virt       0 pf
+extended dup inst remove      0 cpu      0 elap  113.0M virt       0 pf
 cell repetition analysis      0 cpu      0 elap   98.3M virt       0 pf
 enclosing polygon proc .      0 cpu      0 elap   98.3M virt       0 pf
 overlapping array proc .      0 cpu      0 elap  100.8M virt       0 pf
-small cell flattening. .      0 cpu      0 elap  103.2M virt       0 pf
-small cell flattening. .      0 cpu      0 elap  103.2M virt       0 pf
-building avGrids . . . .      0 cpu      0 elap  103.2M virt       0 pf
-group shapes processing.      0 cpu      0 elap  103.2M virt       0 pf
+small cell flattening. .      0 cpu      0 elap  100.8M virt       0 pf
+small cell flattening. .      0 cpu      0 elap  100.8M virt       0 pf
+building avGrids . . . .      0 cpu      0 elap  100.8M virt       0 pf
+group shapes processing.      0 cpu      0 elap  100.8M virt       0 pf
 duplicate inst removal .      0 cpu      0 elap  103.2M virt       0 pf
 duplicate cell removal .      0 cpu      0 elap  103.2M virt       0 pf
-final VDB processing . .      0 cpu      0 elap  103.2M virt       4 pf
+final VDB processing . .      0 cpu      0 elap  103.2M virt       0 pf
 -----------------------------------------------------------------------
-TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
+TOTALS (secs). . . . . .      0 cpu     15 elap  493.2M virt     593 pf
 
 
 ************************************************************************
@@ -1768,7 +1768,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 12
     Metal1_d = geomOr( Metal1_d ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 96
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 93
 
  ;# 13
     Metal1_f = geomOr( Metal1_f ) 
@@ -1776,11 +1776,11 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 14
     Metal1 = geomOr( Metal1_d Metal1_f ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 96
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 93
 
  ;# 15
     Metal2_d = geomOr( Metal2_d ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 76
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 61
 
  ;# 16
     Metal2_f = geomOr( Metal2_f ) 
@@ -1788,11 +1788,11 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 17
     Metal2 = geomOr( Metal2_d Metal2_f ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 76
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 61
 
  ;# 18
     Metal3_d = geomOr( Metal3_d ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 48
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 24
 
  ;# 19
     Metal3_f = geomOr( Metal3_f ) 
@@ -1800,11 +1800,11 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 20
     Metal3 = geomOr( Metal3_d Metal3_f ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 48
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 24
 
  ;# 21
     Metal4_d = geomOr( Metal4_d ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 31
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 6
 
  ;# 22
     Metal4_f = geomOr( Metal4_f ) 
@@ -1812,11 +1812,11 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 23
     Metal4 = geomOr( Metal4_d Metal4_f ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 31
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 6
 
  ;# 24
     Metal5_d = geomOr( Metal5_d ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 15
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
 
  ;# 25
     Metal5_f = geomOr( Metal5_f ) 
@@ -1824,11 +1824,11 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 26
     Metal5 = geomOr( Metal5_d Metal5_f ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 15
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
 
  ;# 27
     Metal6_d = geomOr( Metal6_d ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 8
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
 
  ;# 28
     Metal6_f = geomOr( Metal6_f ) 
@@ -1836,15 +1836,15 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 29
     Metal6 = geomOr( Metal6_d Metal6_f ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 8
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
 
  ;# 30
     Metal1_pin = geomOr( Metal1_pin ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 51
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 57
 
  ;# 31
     Metal1 = geomOr( Metal1 Metal1_pin ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 96
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 93
 
  ;# 32
     Metal2_pin = geomOr( Metal2_pin ) 
@@ -1852,7 +1852,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 33
     Metal2 = geomOr( Metal2 Metal2_pin ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 76
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 61
 
  ;# 34
     Metal3_pin = geomOr( Metal3_pin ) 
@@ -1860,7 +1860,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 35
     Metal3 = geomOr( Metal3 Metal3_pin ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 48
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 24
 
  ;# 36
     Metal4_pin = geomOr( Metal4_pin ) 
@@ -1868,7 +1868,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 37
     Metal4 = geomOr( Metal4 Metal4_pin ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 31
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 6
 
  ;# 38
     Metal5_pin = geomOr( Metal5_pin ) 
@@ -1876,7 +1876,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 39
     Metal5 = geomOr( Metal5 Metal5_pin ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 15
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
 
  ;# 40
     Metal6_pin = geomOr( Metal6_pin ) 
@@ -1884,7 +1884,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 41
     Metal6 = geomOr( Metal6 Metal6_pin ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 8
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
 
  ;# 42
     Nburied = geomOr( Nburied ) 
@@ -1952,7 +1952,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 58
     Poly_pin = geomOr( Poly_pin ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 24
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 30
 
  ;# 59
     Poly = geomOr( Poly Poly_pin ) 
@@ -2048,7 +2048,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 82
     M1term = geomAndNot( Metal1 M1dummy ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 96
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 93
 
  ;# 83
     dataReduction( M1term ) 
@@ -2056,7 +2056,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 84
  ;  region( M1term )
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 96
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 93
 
  ;# 85
     M2dummy = geomOr( M2dummy ) 
@@ -2072,7 +2072,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 88
     M2term = geomAndNot( Metal2 M2dummy ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 76
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 61
 
  ;# 89
     dataReduction( M2term ) 
@@ -2080,7 +2080,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 90
  ;  region( M2term )
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 76
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 61
 
  ;# 91
     M3dummy = geomOr( M3dummy ) 
@@ -2096,7 +2096,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 94
     M3term = geomAndNot( Metal3 M3dummy ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 48
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 24
 
  ;# 95
     dataReduction( M3term ) 
@@ -2104,7 +2104,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 96
  ;  region( M3term )
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 48
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 24
 
  ;# 97
     M4dummy = geomOr( M4dummy ) 
@@ -2120,7 +2120,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 100
     M4term = geomAndNot( Metal4 M4dummy ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 31
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 6
 
  ;# 101
     dataReduction( M4term ) 
@@ -2128,7 +2128,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 102
  ;  region( M4term )
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 31
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 6
 
  ;# 103
     M5dummy = geomOr( M5dummy ) 
@@ -2144,7 +2144,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 106
     M5term = geomAndNot( Metal5 M5dummy ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 15
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
 
  ;# 107
     dataReduction( M5term ) 
@@ -2152,7 +2152,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 108
  ;  region( M5term )
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 15
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
 
  ;# 109
     M6dummy = geomOr( M6dummy ) 
@@ -2168,7 +2168,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 112
     M6term = geomAndNot( Metal6 M6dummy ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 8
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
 
  ;# 113
     dataReduction( M6term ) 
@@ -2176,27 +2176,27 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 114
  ;  region( M6term )
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 8
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
 
  ;# 115
     Oxide = geomOr( Oxide ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 12
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 14
 
  ;# 116
     NPLUS = geomAnd( Nimp Oxide ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 6
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 7
 
  ;# 117
     NSD = geomAndNot( NPLUS Poly ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 11
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 12
 
  ;# 118
     Cont = geomOr( Cont ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 68
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 214
 
  ;# 119
     NSDcont = geomAnd( Cont NPLUS ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 32
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 61
 
  ;# 120
     dataReduction( NSDcont ) 
@@ -2208,7 +2208,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 122
     NSDterm = geomAndNot( NSD Resdum ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 11
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 12
 
  ;# 123
     dataReduction( NSDterm ) 
@@ -2216,7 +2216,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 124
  ;  region( NSDterm )
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 11
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 12
 
  ;# 125
     NSDcont = groupVias(  via(NSDcont) conn1(M1term) conn2(NSDterm) )
@@ -2228,7 +2228,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 127
  ;  region( NSDcont )
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 32
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 61
 
  ;# 128
     ResWdum = geomOr( ResWdum ) 
@@ -2268,7 +2268,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 137
     NWVIA = geomAnd( NSDterm NWELLterm ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 3
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 4
 
  ;# 138
     dataReduction( NWVIA ) 
@@ -2276,7 +2276,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 139
  ;  region( NWVIA )
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 3
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 4
 
  ;# 140
     POLYcont = geomAnd( Cont Poly ) 
@@ -2284,7 +2284,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 141
     dataReduction( POLYcont ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
 
  ;# 142
     POLYterm = geomAndNot( Poly Resdum ) 
@@ -2300,11 +2300,11 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 145
     POLYcont = groupVias(  via(POLYcont) conn1(M1term) conn2(POLYterm) )
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
 
  ;# 146
     dataReduction( POLYcont ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
 
  ;# 147
  ;  region( POLYcont )
@@ -2312,15 +2312,15 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 148
     PPLUS = geomAnd( Oxide Pimp ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 6
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 7
 
  ;# 149
     PSD = geomAndNot( PPLUS Poly ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 13
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 17
 
  ;# 150
     PSDcont = geomAnd( Cont PPLUS ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 31
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 148
 
  ;# 151
     dataReduction( PSDcont ) 
@@ -2328,7 +2328,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 152
     PSDterm = geomAndNot( PSD Resdum ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 13
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 17
 
  ;# 153
     dataReduction( PSDterm ) 
@@ -2336,7 +2336,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 154
  ;  region( PSDterm )
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 13
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 17
 
  ;# 155
     PSDcont = groupVias(  via(PSDcont) conn1(M1term) conn2(PSDterm) )
@@ -2348,11 +2348,11 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 157
  ;  region( PSDcont )
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 31
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 148
 
  ;# 158
     Via2 = geomOr( Via2 ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 67
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 51
 
  ;# 159
     Via2Cap = geomAnd( CapMetal Via2 ) 
@@ -2536,7 +2536,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 204
     L33566 = geomAnd( PSDterm Pwell ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 205
     PWVIA = geomAndNot( L33566 Nwell ) 
@@ -2608,7 +2608,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 222
     L93040 = geomAnd( L8539 PPLUS ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 7
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 10
 
  ;# 223
     PMOSCAP = geomAnd( Capdum L93040 ) 
@@ -2616,39 +2616,39 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 224
  ;  region( PMOSCAP )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 225
     L98704 = geomAnd( Metal2 Via2 ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 67
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 51
 
  ;# 226
     L47735 = geomOr( CapMetal INDdummy ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 227
     Via2NoCapInd = geomAndNot( L98704 L47735 ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 67
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 51
 
  ;# 228
     dataReduction( Via2NoCapInd ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 229
     Via2NoCapInd = groupVias(  via(Via2NoCapInd) conn1(M3term) conn2(M2term) )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 230
     dataReduction( Via2NoCapInd ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 231
  ;  region( Via2NoCapInd )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 67
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 51
 
  ;# 232
     L26152 = geomAndNot( POLYterm Nwell ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 5
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 5
 
  ;# 233
     L2255 = geomAnd( L26152 NPLUS ) 
@@ -2656,75 +2656,75 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 234
     L68673 = geomAnd( Capdum L2255 ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 235
     ISONMOSCAP = geomAnd( L68673 Nburied ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 236
  ;  region( ISONMOSCAP )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 237
     NMOSCAP = geomAndNot( L68673 Nburied ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 238
  ;  region( NMOSCAP )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 239
     ThickOxide = geomOr( ThickOxide ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 240
     L56230 = geomAndNot( L93040 ThickOxide ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 7
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 10
 
  ;# 241
     PMOS = geomAndNot( L56230 Capdum ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 7
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 10
 
  ;# 242
  ;  region( PMOS )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 7
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 10
 
  ;# 243
     PNPdummy = geomOr( PNPdummy ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 244
     L99549 = geomAnd( Nwell PNPdummy ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 245
     L64651 = geomAnd( L99549 Pwell ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 246
     L49368 = geomAnd( L64651 Nburied ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 247
     PNP = geomAnd( L49368 PSDterm ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 248
  ;  region( PNP )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 249
     L43094 = geomOr( Nburied Nwell ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 3
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 3
 
  ;# 250
     L15547 = geomOr( L43094 Pwell ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 3
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 3
 
  ;# 251
     bulk = geomOr( bulk ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 1
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 1
 
  ;# 252
     L71054 = geomAndNot( bulk L15547 ) 
@@ -2732,47 +2732,47 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 253
     BJTdum = geomOr( BJTdum ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 254
     PSUB = geomOr( BJTdum L71054 ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 4
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 4
 
  ;# 255
     dataReduction( PSUB ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 256
  ;  region( PSUB )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 4
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 4
 
  ;# 257
     L6892 = geomAnd( PSDterm PSUB ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 22
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 20
 
  ;# 258
     L56122 = geomAndNot( L6892 Nburied ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 22
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 20
 
  ;# 259
     SUBVIA = geomAndNot( L56122 Nwell ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 22
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 20
 
  ;# 260
     dataReduction( SUBVIA ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 261
  ;  region( SUBVIA )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 22
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 20
 
  ;# 262
     L53692 = geomAndNot( L2255 ThickOxide ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 5
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 5
 
  ;# 263
     L70081 = geomAndNot( L53692 Capdum ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 5
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 5
 
  ;# 264
     ISONMOS = geomAnd( L70081 Nburied ) 
@@ -2780,7 +2780,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 265
  ;  region( ISONMOS )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 266
     T?244 = geomHoles( Nwell outermost ) 
@@ -2800,7 +2800,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 270
  ;  region( L90545 )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 271
     L50707 = geomEnclose( Nburied L90545 ) 
@@ -2996,7 +2996,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 319
     Via5 = geomOr( Via5 ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 8
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 320
     dataReduction( Via5 ) 
@@ -3012,11 +3012,11 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 323
  ;  region( Via5 )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 8
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 324
     Via4 = geomOr( Via4 ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 23
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 325
     dataReduction( Via4 ) 
@@ -3032,11 +3032,11 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 328
  ;  region( Via4 )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 23
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 329
     Via3 = geomOr( Via3 ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 41
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 8
 
  ;# 330
     dataReduction( Via3 ) 
@@ -3052,11 +3052,11 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 333
  ;  region( Via3 )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 41
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 8
 
  ;# 334
     Via1 = geomOr( Via1 ) 
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 88
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 77
 
  ;# 335
     dataReduction( Via1 ) 
@@ -3072,39 +3072,39 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 338
  ;  region( Via1 )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 88
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 77
 
  ;# 339
  ;  via( Via5 M6term )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 8
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 340
  ;  via( Via5 M5term )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 8
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 341
  ;  via( Via4 M5term )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 23
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 342
  ;  via( Via4 M4term )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 23
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 343
  ;  via( Via3 M4term )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 41
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 8
 
  ;# 344
  ;  via( Via3 M3term )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 41
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 8
 
  ;# 345
  ;  via( Via2NoCapInd M3term )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 67
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 51
 
  ;# 346
  ;  via( Via2NoCapInd M2term )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 67
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 51
 
  ;# 347
  ;  via( Via2Cap M3term )
@@ -3116,11 +3116,11 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 349
  ;  via( Via1 M2term )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 88
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 77
 
  ;# 350
  ;  via( Via1 M1term )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 88
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 77
 
  ;# 351
  ;  via( INDterm1Cont M2term )
@@ -3148,19 +3148,19 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 357
  ;  via( PSDcont M1term )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 31
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 148
 
  ;# 358
  ;  via( PSDcont PSDterm )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 31
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 148
 
  ;# 359
  ;  via( NSDcont M1term )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 32
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 61
 
  ;# 360
  ;  via( NSDcont NSDterm )
-    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 32
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 61
 
  ;# 361
  ;  label( 
@@ -3205,7 +3205,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
         label( Metal1_text M1term )
         label( Metal1_pintext M1term )
     ) 
-    cpu: 0.0   elapsed: 0   virtual: 162M   task sum: 8
+    cpu: 0.0   elapsed: 1   virtual: 162M   task sum: 0
 
  ;# 363
     geomStamp( NWVIA NSDterm multConnect "T?285" ) 
@@ -3217,11 +3217,11 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 365
     T?284 = geomCat( NSDterm ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 11
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 12
 
  ;# 366
  ;  region( T?284 )
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 11
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 12
 
  ;# 367
     NWVIA_StampErrorFloat = geomOutside( NWVIA T?284  )
@@ -3256,11 +3256,11 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 374
     T?291 = geomCat( NWVIA ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 3
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 4
 
  ;# 375
  ;  region( T?291 )
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 3
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 4
 
  ;# 376
     NWELLterm_StampErrorFloat = geomOutside( NWELLterm T?291  )
@@ -3295,11 +3295,11 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 383
     T?298 = geomCat( PSDterm ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 13
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 17
 
  ;# 384
  ;  region( T?298 )
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 13
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 17
 
  ;# 385
     JVARterm_StampErrorFloat = geomOutside( JVARterm T?298  )
@@ -3544,11 +3544,11 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 440
     T?347 = geomCat( SUBVIA ) 
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 22
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 20
 
  ;# 441
  ;  region( T?347 )
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 22
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 20
 
  ;# 442
     PSUB_StampErrorFloat = geomOutside( PSUB T?347  )
@@ -6041,7 +6041,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 1062
     extractBJT( "vpnp" T?1235 PSUB( "C" ) NWELLterm( "B" ) PSDterm( "E" ) flagMalformed  cellView("vpnp ivpcell gpdk180"))
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
 
  ;# 1063
     unstable_device_for_VPNP_BJT_18 = unstableDevices( "vpnp" VPNP_BJT_18 VPNP_BJT_18)
@@ -6137,35 +6137,35 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 1086
     unstable_device_for_PNP_BJT_19 = unstableDevices( "pnp" PNP_BJT_19 PNP_BJT_19)
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
 
  ;# 1087
     dataReduction( PNP_BJT_19 ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
 
  ;# 1088
     dataReduction( PNP_BJT_19_shape ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
 
  ;# 1089
  ;  region( PNP_BJT_19_shape )
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
 
  ;# 1090
  ;  region( PNP_BJT_19 )
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
 
  ;# 1091
     T?1240 = geomOr( T?1238 T?1387 ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
 
  ;# 1092
     errorLayer( geomAndNot( T?1240 PNP_BJT_19 ) "malformed device PNP" ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
 
  ;# 1093
     ATTACH_T?796  = measureParameter( area ( PNP ) ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
 
  ;# 1094
     attachParameter( ATTACH_T?796 "area" PNP )
@@ -7349,11 +7349,11 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 1389
     T?1438 = geomAndNot( PMOS T?1437 ) 
-    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 7
+    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 10
 
  ;# 1390
     T?1262 = _geomExtractMerge( T?1438 ) 
-    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 7
+    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 10
 
  ;# 1391
     unstable_device_for_PMOS_MOS_27 = unstableDevices( "pmos" PMOS_MOS_27 T?1262)
@@ -7365,7 +7365,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 1393
  ;  region( T?1262 )
-    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 7
+    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 10
 
  ;# 1394
     T?1439 = _geomPushDown( POLYterm T?1262 and ) 
@@ -7409,15 +7409,15 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 1404
  ;  region( PMOS_MOS_27_shape )
-    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 7
+    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 10
 
  ;# 1405
  ;  region( PMOS_MOS_27 )
-    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 7
+    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 10
 
  ;# 1406
     T?1264 = geomOr( T?1262 T?1437 ) 
-    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 7
+    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 10
 
  ;# 1407
     errorLayer( geomAndNot( T?1264 PMOS_MOS_27 ) "malformed device PMOS" ) 
@@ -7425,7 +7425,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 1408
     EDGE_T?1043 = drc( PMOS PSDterm sep == 0 opposite edgea ) 
-    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 14
+    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 20
 
  ;# 1409
     dataReduction( EDGE_T?1043 ) 
@@ -7433,11 +7433,11 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 1410
     T?1509 = drcEdgePrep( EDGE_T?1043 ) 
-    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 14
+    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 20
 
  ;# 1411
  ;  region( T?1509 )
-    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 14
+    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 20
 
  ;# 1412
     ATTACH_T?1045  = measureParameter( length ( PMOS butting PSDterm ) 0.5 ) 
@@ -7461,15 +7461,15 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 1417
     T?1050 = geomAndNot( PMOS PSDterm ) 
-    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 7
+    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 10
 
  ;# 1418
  ;  region( T?1050 )
-    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 7
+    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 10
 
  ;# 1419
     EDGE_T?1051  = geomGetEdge( T?1050 outside PSDterm ) 
-    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 14
+    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 20
 
  ;# 1420
     dataReduction( EDGE_T?1051 ) 
@@ -7477,7 +7477,7 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 1421
  ;  region( EDGE_T?1051 )
-    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 14
+    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 20
 
  ;# 1422
     ATTACH_T?1054  = measureParameter( length ( PMOS outside PSDterm ) 0.5 ) 
@@ -7493,11 +7493,11 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 
  ;# 1425
     MPI_T?1060 = geomButtOrOver( PSDterm PMOS ) 
-    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 10
+    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 14
 
  ;# 1426
  ;  region( MPI_T?1060 )
-    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 10
+    cpu: 0.0   elapsed: 0   virtual: 140M   task sum: 14
 
  ;# 1427
     ATTACH_T?1061  = measureParameter( area ( MPI_T?1060 ) ) 
@@ -8243,9 +8243,9 @@ TOTALS (secs). . . . . .      1 cpu      9 elap  489.2M virt    9832 pf
 Total cells checked = 4
 Total rules checked = 1610
 
-Run time = 22.00 seconds
-CPU time =  1.33 seconds
-VM HWM   =   489 Mbytes
+Run time = 32.00 seconds
+CPU time =  0.18 seconds
+VM HWM   =   493 Mbytes
 Disk HWM =     0 Mbytes
 Disk end =     0 Mbytes
 Eman HWM =     0 Mbytes

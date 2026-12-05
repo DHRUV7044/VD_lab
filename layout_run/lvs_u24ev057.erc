@@ -1,19 +1,15 @@
 
 ***** Begin Label Report *****
 
- Label in cell 'static_nand3_1.592 layout lab10_optimized_static_decoder':
-  info: Assign pin label "gnd" at (1.9700, 0.1500) to layer `M1term'.
-  info: Assign pin label "vin3" at (0.1500, 3.0800) to layer `M1term'.
-  info: Assign pin label "vin2" at (0.1500, 3.7800) to layer `M1term'.
-  info: Assign pin label "vin1" at (0.1500, 4.4300) to layer `M1term'.
-  info: Assign pin label "vout" at (3.7900, 3.9950) to layer `M1term'.
-  info: Assign pin label "vdd" at (1.9700, 7.8900) to layer `M1term'.
-
- Label in cell 'static_inv_5.047 layout lab10_optimized_static_decoder':
-  info: Assign pin label "gnd" at (1.5800, 0.1500) to layer `M1term'.
-  info: Assign pin label "vin" at (0.1500, 3.6950) to layer `M1term'.
-  info: Assign pin label "vout" at (3.0100, 3.0300) to layer `M1term'.
-  info: Assign pin label "vdd" at (1.5800, 7.8400) to layer `M1term'.
+ Label in cell 'static_nor3_4.5 layout lab10_optimized_static_decoder':
+  info: Assign pin label "vin3" at (0.1500, 2.2750) to layer `M1term'.
+  info: Assign pin label "vin2" at (0.1500, 2.9750) to layer `M1term'.
+  info: Assign pin label "vin1" at (0.1500, 3.6250) to layer `M1term'.
+  info: Assign pin label "gnd" at (3.6400, 0.1500) to layer `M1term'.
+  info: Assign pin label "vout" at (7.1300, 2.2200) to layer `M1term'.
+  info: Assign pin label "vdd" at (3.6400, 11.4800) to layer `M1term'.
+  info: Assign net label "S_pmos_avC_4" at (6.4800, 7.3050) to layer `M1term'.
+  info: Assign net label "D_pmos_avC_5" at (4.1400, 7.3050) to layer `M1term'.
 
  Label in cell 'static_inv_3.33 layout lab10_optimized_static_decoder':
   info: Assign pin label "gnd" at (1.5800, 0.1500) to layer `M1term'.
@@ -21,23 +17,29 @@
   info: Assign pin label "vout" at (3.0100, 2.3450) to layer `M1term'.
   info: Assign pin label "vdd" at (1.5800, 6.4700) to layer `M1term'.
 
- Label in cell 'static_nand_decoder_3x8 layout lab10_optimized_static_decoder':
-  info: Assign pin label "vin3b" at (0.1500, 0.7500) to layer `M1term'.
-  info: Assign pin label "vin2b" at (0.1500, 1.4800) to layer `M1term'.
+ Label in cell 'static_inv_11.85 layout lab10_optimized_static_decoder':
+  info: Assign pin label "gnd" at (1.5800, 0.1500) to layer `M1term'.
+  info: Assign pin label "vin" at (0.1500, 6.4150) to layer `M1term'.
+  info: Assign pin label "vout" at (3.0100, 5.7500) to layer `M1term'.
+  info: Assign pin label "vdd" at (1.5800, 13.2800) to layer `M1term'.
+
+ Label in cell 'static_nor_decoder_3x8 layout lab10_optimized_static_decoder':
+  info: Assign pin label "vin3b" at (0.1500, 0.7900) to layer `M1term'.
+  info: Assign pin label "vin2b" at (0.1500, 1.5000) to layer `M1term'.
   info: Assign pin label "vin1b" at (0.1500, 2.2100) to layer `M1term'.
-  info: Assign pin label "vin3" at (0.1500, 2.9000) to layer `M1term'.
-  info: Assign pin label "vin2" at (0.1500, 3.5900) to layer `M1term'.
-  info: Assign pin label "vin1" at (0.1500, 4.3000) to layer `M1term'.
-  info: Assign pin label "gnd" at (47.5000, 0.1500) to layer `M1term'.
-  info: Assign pin label "vdd" at (47.5000, 7.8900) to layer `M1term'.
-  info: Assign pin label "d7" at (94.8500, 0.7500) to layer `M1term'.
-  info: Assign pin label "d6" at (94.8500, 1.5100) to layer `M1term'.
-  info: Assign pin label "d5" at (94.8500, 2.5150) to layer `M1term'.
-  info: Assign pin label "d4" at (94.8500, 3.5200) to layer `M1term'.
-  info: Assign pin label "d3" at (94.8500, 4.5250) to layer `M1term'.
-  info: Assign pin label "d2" at (94.8500, 5.5300) to layer `M1term'.
-  info: Assign pin label "d1" at (94.8500, 6.5350) to layer `M1term'.
-  info: Assign pin label "d0" at (94.8500, 7.2900) to layer `M1term'.
+  info: Assign pin label "vin3" at (0.1500, 2.9050) to layer `M1term'.
+  info: Assign pin label "vin2" at (0.1500, 3.6150) to layer `M1term'.
+  info: Assign pin label "vin1" at (0.1500, 4.3100) to layer `M1term'.
+  info: Assign pin label "gnd" at (63.0750, 0.1500) to layer `M1term'.
+  info: Assign pin label "vdd" at (63.0750, 13.2800) to layer `M1term'.
+  info: Assign pin label "d7" at (126.0000, 0.8400) to layer `M1term'.
+  info: Assign pin label "d6" at (126.0000, 2.5200) to layer `M1term'.
+  info: Assign pin label "d5" at (126.0000, 4.1950) to layer `M1term'.
+  info: Assign pin label "d4" at (126.0000, 5.8750) to layer `M1term'.
+  info: Assign pin label "d3" at (126.0000, 7.5550) to layer `M1term'.
+  info: Assign pin label "d2" at (126.0000, 9.2300) to layer `M1term'.
+  info: Assign pin label "d1" at (126.0000, 10.9100) to layer `M1term'.
+  info: Assign pin label "d0" at (126.0000, 12.5900) to layer `M1term'.
 
 ***** End of Label Report *****
 
