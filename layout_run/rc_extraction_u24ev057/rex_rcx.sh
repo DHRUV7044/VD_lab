@@ -1,19 +1,19 @@
 set -e
 set -x
 
-rex -dp_comm_string 1,vlsilab-client43.eced.svnit.ac.in,40739 -V -m -pd -I# -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -map p2elayermapfile -N NET -e2 -Ply np_rPOLYterm -rP res.mod -mp mprexagJ6qcR np_rM1term::mt1_cut - rVia1,1,x rPSDcont,1,t rPOLYcont,1,T rNSDcont,1,t - L1T0,1,I
+rex -dp_comm_string 1,vlsilab-client43.eced.svnit.ac.in,45799 -V -m -pd -I# -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -map p2elayermapfile -N NET -e2 -Ply np_rPOLYterm -rP res.mod -mp mprexadM6kth np_rM1term::mt1_cut - rVia1,1,x rPSDcont,1,t rPOLYcont,1,T rNSDcont,1,t - L1T0,1,I
 
-rex -dp_comm_string 2,vlsilab-client43.eced.svnit.ac.in,40739 -V -m -pd -I# -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -map p2elayermapfile -N NET -e2 -Ply np_rPOLYterm -rP res.mod -mp mprexa2nvKVI np_rPOLYterm::poly_cut - PMOS_MOS_27_mgvia,1,z NMOS_MOS_21_mgvia,1,z rPOLYcont,1,x
+rex -dp_comm_string 2,vlsilab-client43.eced.svnit.ac.in,45799 -V -m -pd -I# -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -map p2elayermapfile -N NET -e2 -Ply np_rPOLYterm -rP res.mod -mp mprexaK0dXV5 np_rM2term::mt2_cut - rVia2NoCapInd,1,x rVia1,1,T
 
-rex -dp_comm_string 3,vlsilab-client43.eced.svnit.ac.in,40739 -V -m -pd -I# -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -map p2elayermapfile -N NET -e2 -Ply np_rPOLYterm -rP res.mod -mp mprexad9Ga5i np_rM2term::mt2_cut - rVia2NoCapInd,1,x rVia1,1,T
+rex -dp_comm_string 3,vlsilab-client43.eced.svnit.ac.in,45799 -V -m -pd -I# -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -map p2elayermapfile -N NET -e2 -Ply np_rPOLYterm -rP res.mod -mp mprexaE7mFRm np_rPOLYterm::poly_cut - PMOS_MOS_27_mgvia,1,z NMOS_MOS_21_mgvia,1,z rPOLYcont,1,x
 
-rex -dp_comm_string 4,vlsilab-client43.eced.svnit.ac.in,40739 -V -m -pd -I# -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -map p2elayermapfile -N NET -e2 -Ply np_rPOLYterm -rP res.mod -mp mprexaLpnHNB np_rM3term::mt3_cut - rVia3,1,x rVia2NoCapInd,1,T
+rex -dp_comm_string 4,vlsilab-client43.eced.svnit.ac.in,45799 -V -m -pd -I# -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -map p2elayermapfile -N NET -e2 -Ply np_rPOLYterm -rP res.mod -mp mprexaOEHLKr np_rM3term::mt3_cut - rVia3,1,x rVia2NoCapInd,1,T
 
-rex -dp_comm_string 5,vlsilab-client43.eced.svnit.ac.in,40739 -V -m -pd -I# -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -map p2elayermapfile -N NET -e2 -Ply np_rPOLYterm -rP res.mod -mp mprexaR8vIel np_rM4term::mt4_cut - rVia4,1,x rVia3,1,T
+rex -dp_comm_string 5,vlsilab-client43.eced.svnit.ac.in,45799 -V -m -pd -I# -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -map p2elayermapfile -N NET -e2 -Ply np_rPOLYterm -rP res.mod -mp mprexauN9A2A np_rM4term::mt4_cut - rVia4,1,x rVia3,1,T
 
-rex -dp_comm_string 6,vlsilab-client43.eced.svnit.ac.in,40739 -V -m -pd -I# -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -map p2elayermapfile -N NET -e2 -Ply np_rPOLYterm -rP res.mod -mp mprexaUBg97s np_rM5term::mt5_cut - rVia5,1,x rVia4,1,T
+rex -dp_comm_string 6,vlsilab-client43.eced.svnit.ac.in,45799 -V -m -pd -I# -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -map p2elayermapfile -N NET -e2 -Ply np_rPOLYterm -rP res.mod -mp mprexajzEmL2 np_rM5term::mt5_cut - rVia5,1,x rVia4,1,T
 
-rex -dp_comm_string 7,vlsilab-client43.eced.svnit.ac.in,40739 -V -m -pd -I# -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -map p2elayermapfile -N NET -e2 -Ply np_rPOLYterm -rP res.mod -mp mprexaddkQps np_rM6term::mt6_cut - rVia5,1,T
+rex -dp_comm_string 7,vlsilab-client43.eced.svnit.ac.in,45799 -V -m -pd -I# -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -map p2elayermapfile -N NET -e2 -Ply np_rPOLYterm -rP res.mod -mp mprexa73wdTw np_rM6term::mt6_cut - rVia5,1,T
 
-rexmerge -V -N NET -n mprexa2nvKVI,mprexagJ6qcR,mprexad9Ga5i,mprexaLpnHNB,mprexaR8vIel,mprexaUBg97s,mprexaddkQps -b np_rPOLYterm::Rnp_rPOLYterm.dev2,np_rM1term::Rnp_rM1term.dev2,np_rM2term::Rnp_rM2term.dev2,np_rM3term::Rnp_rM3term.dev2,np_rM4term::Rnp_rM4term.dev2,np_rM5term::Rnp_rM5term.dev2,np_rM6term::Rnp_rM6term.dev2 -l ,L1T0,,,,, np_rPOLYterm.res,np_rM1term.res,np_rM2term.res,np_rM3term.res,np_rM4term.res,np_rM5term.res,np_rM6term.res
+rexmerge -V -N NET -n mprexaE7mFRm,mprexadM6kth,mprexaK0dXV5,mprexaOEHLKr,mprexauN9A2A,mprexajzEmL2,mprexa73wdTw -b np_rPOLYterm::Rnp_rPOLYterm.dev2,np_rM1term::Rnp_rM1term.dev2,np_rM2term::Rnp_rM2term.dev2,np_rM3term::Rnp_rM3term.dev2,np_rM4term::Rnp_rM4term.dev2,np_rM5term::Rnp_rM5term.dev2,np_rM6term::Rnp_rM6term.dev2 -l ,L1T0,,,,, np_rPOLYterm.res,np_rM1term.res,np_rM2term.res,np_rM3term.res,np_rM4term.res,np_rM5term.res,np_rM6term.res
 

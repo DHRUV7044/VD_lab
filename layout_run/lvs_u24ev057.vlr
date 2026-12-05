@@ -9,7 +9,7 @@
 avSimName = "auLvs"
 avDisableWildcardPG = nil
 avVerilogBusMapIEEE = t
-avLibName  = "lab10_decoder_static"
+avLibName  = "lab10_optimized_static_decoder"
 avCellName = "static_nand_decoder_3x8"
 avViewName = "schematic"
 avViewList = "auLvs schematic symbol"

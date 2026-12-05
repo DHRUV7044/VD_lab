@@ -1,7 +1,7 @@
 *
 *
 *
-*                       LINUX           Sat Dec  5 19:25:02 2026
+*                       LINUX           Sat Dec  5 19:57:07 2026
 *
 *
 *
@@ -19,7 +19,8 @@
 *
 
 *
-.SUBCKT static_nand_decoder_3x8 vdd gnd vin1 vin2 vin3 d0 d1 d2 d3 d4 d5 d6 d7
+.SUBCKT static_nand_decoder_3x8 vdd gnd vin1 vin1b vin2 vin2b vin3 vin3b d0 d1
++ d2 d3 d4 d5 d6 d7
 *
 *
 *  caps2d version: 9
@@ -28,1935 +29,2456 @@
 *       TRANSISTOR CARDS
 *
 *
-MI21/avD21_1	avC24#14	vin3#19	I21/avC7	gnd#3
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=7.2e-13	AS=1.8e-13	PD=3.6e-06	PS=1.5e-06	simW=1.2e-06 fw=1.2e-06
-MI21/avD21_2	I21/avC7	vin2#19	I21/avC8	gnd#3
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=1.8e-13	AS=1.8e-13	PD=1.5e-06	PS=1.5e-06	simW=1.2e-06 fw=1.2e-06
-MI21/avD21_3	I21/avC8	vin1#23	gnd#42	gnd#3
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=1.8e-13	AS=7.2e-13	PD=1.5e-06	PS=3.6e-06	simW=1.2e-06 fw=1.2e-06
-MI20/avD21_1	avC23#14	vin3#16	I20/avC7	gnd#7
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=7.2e-13	AS=1.8e-13	PD=3.6e-06	PS=1.5e-06	simW=1.2e-06 fw=1.2e-06
-MI20/avD21_2	I20/avC7	vin2#16	I20/avC8	gnd#7
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=1.8e-13	AS=1.8e-13	PD=1.5e-06	PS=1.5e-06	simW=1.2e-06 fw=1.2e-06
-MI20/avD21_3	I20/avC8	avC14#16	gnd#47	gnd#7
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=1.8e-13	AS=7.2e-13	PD=1.5e-06	PS=3.6e-06	simW=1.2e-06 fw=1.2e-06
-MI19/avD21_1	avC22#14	vin3#13	I19/avC7	gnd#11
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=7.2e-13	AS=1.8e-13	PD=3.6e-06	PS=1.5e-06	simW=1.2e-06 fw=1.2e-06
-MI19/avD21_2	I19/avC7	avC15#12	I19/avC8	gnd#11
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=1.8e-13	AS=1.8e-13	PD=1.5e-06	PS=1.5e-06	simW=1.2e-06 fw=1.2e-06
-MI19/avD21_3	I19/avC8	vin1#19	gnd#52	gnd#11
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=1.8e-13	AS=7.2e-13	PD=1.5e-06	PS=3.6e-06	simW=1.2e-06 fw=1.2e-06
-MI18/avD21_1	avC21#14	vin3#10	I18/avC7	gnd#15
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=7.2e-13	AS=1.8e-13	PD=3.6e-06	PS=1.5e-06	simW=1.2e-06 fw=1.2e-06
-MI18/avD21_2	I18/avC7	avC15#9	I18/avC8	gnd#15
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=1.8e-13	AS=1.8e-13	PD=1.5e-06	PS=1.5e-06	simW=1.2e-06 fw=1.2e-06
-MI18/avD21_3	I18/avC8	avC14#12	gnd#57	gnd#15
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=1.8e-13	AS=7.2e-13	PD=1.5e-06	PS=3.6e-06	simW=1.2e-06 fw=1.2e-06
-MI17/avD21_1	avC20#14	avC16#12	I17/avC7	gnd#19
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=7.2e-13	AS=1.8e-13	PD=3.6e-06	PS=1.5e-06	simW=1.2e-06 fw=1.2e-06
-MI17/avD21_2	I17/avC7	vin2#13	I17/avC8	gnd#19
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=1.8e-13	AS=1.8e-13	PD=1.5e-06	PS=1.5e-06	simW=1.2e-06 fw=1.2e-06
-MI17/avD21_3	I17/avC8	vin1#15	gnd#62	gnd#19
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=1.8e-13	AS=7.2e-13	PD=1.5e-06	PS=3.6e-06	simW=1.2e-06 fw=1.2e-06
-MI16/avD21_1	avC19#14	avC16#9	I16/avC7	gnd#23
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=7.2e-13	AS=1.8e-13	PD=3.6e-06	PS=1.5e-06	simW=1.2e-06 fw=1.2e-06
-MI16/avD21_2	I16/avC7	vin2#10	I16/avC8	gnd#23
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=1.8e-13	AS=1.8e-13	PD=1.5e-06	PS=1.5e-06	simW=1.2e-06 fw=1.2e-06
-MI16/avD21_3	I16/avC8	avC14#8	gnd#67	gnd#23
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=1.8e-13	AS=7.2e-13	PD=1.5e-06	PS=3.6e-06	simW=1.2e-06 fw=1.2e-06
-MI15/avD21_1	avC18#14	avC16#6	I15/avC7	gnd#27
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=7.2e-13	AS=1.8e-13	PD=3.6e-06	PS=1.5e-06	simW=1.2e-06 fw=1.2e-06
-MI15/avD21_2	I15/avC7	avC15#6	I15/avC8	gnd#27
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=1.8e-13	AS=1.8e-13	PD=1.5e-06	PS=1.5e-06	simW=1.2e-06 fw=1.2e-06
-MI15/avD21_3	I15/avC8	vin1#11	gnd#72	gnd#27
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=1.8e-13	AS=7.2e-13	PD=1.5e-06	PS=3.6e-06	simW=1.2e-06 fw=1.2e-06
-MI14/avD21_1	avC17#14	avC16#3	I14/avC7	gnd#31
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=7.2e-13	AS=1.8e-13	PD=3.6e-06	PS=1.5e-06	simW=1.2e-06 fw=1.2e-06
-MI14/avD21_2	I14/avC7	avC15#3	I14/avC8	gnd#31
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=1.8e-13	AS=1.8e-13	PD=1.5e-06	PS=1.5e-06	simW=1.2e-06 fw=1.2e-06
-MI14/avD21_3	I14/avC8	avC14#4	gnd#77	gnd#31
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.2e-06
-+ AD=1.8e-13	AS=7.2e-13	PD=1.5e-06	PS=3.6e-06	simW=1.2e-06 fw=1.2e-06
-MI29/avD21_1	d7#3	avC24#7	I29/avC6	gnd#38
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=1.2e-13	PD=2.8e-06	PS=1.1e-06	simW=8e-07 fw=8e-07
-MI29/avD21_2	I29/avC6	avC24#4	gnd#41	gnd#38
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=1.2e-13	AS=4.8e-13	PD=1.1e-06	PS=2.8e-06	simW=8e-07 fw=8e-07
-MI28/avD21_1	d6#4	avC23#7	I28/avC6	gnd#43
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=1.2e-13	PD=2.8e-06	PS=1.1e-06	simW=8e-07 fw=8e-07
-MI28/avD21_2	I28/avC6	avC23#4	gnd#46	gnd#43
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=1.2e-13	AS=4.8e-13	PD=1.1e-06	PS=2.8e-06	simW=8e-07 fw=8e-07
-MI27/avD21_1	d5#4	avC22#7	I27/avC6	gnd#48
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=1.2e-13	PD=2.8e-06	PS=1.1e-06	simW=8e-07 fw=8e-07
-MI27/avD21_2	I27/avC6	avC22#4	gnd#51	gnd#48
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=1.2e-13	AS=4.8e-13	PD=1.1e-06	PS=2.8e-06	simW=8e-07 fw=8e-07
-MI26/avD21_1	d4#4	avC21#7	I26/avC6	gnd#53
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=1.2e-13	PD=2.8e-06	PS=1.1e-06	simW=8e-07 fw=8e-07
-MI26/avD21_2	I26/avC6	avC21#4	gnd#56	gnd#53
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=1.2e-13	AS=4.8e-13	PD=1.1e-06	PS=2.8e-06	simW=8e-07 fw=8e-07
-MI25/avD21_1	d3#4	avC20#7	I25/avC6	gnd#58
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=1.2e-13	PD=2.8e-06	PS=1.1e-06	simW=8e-07 fw=8e-07
-MI25/avD21_2	I25/avC6	avC20#4	gnd#61	gnd#58
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=1.2e-13	AS=4.8e-13	PD=1.1e-06	PS=2.8e-06	simW=8e-07 fw=8e-07
-MI24/avD21_1	d2#4	avC19#7	I24/avC6	gnd#63
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=1.2e-13	PD=2.8e-06	PS=1.1e-06	simW=8e-07 fw=8e-07
-MI24/avD21_2	I24/avC6	avC19#4	gnd#66	gnd#63
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=1.2e-13	AS=4.8e-13	PD=1.1e-06	PS=2.8e-06	simW=8e-07 fw=8e-07
-MI23/avD21_1	d1#4	avC18#7	I23/avC6	gnd#68
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=1.2e-13	PD=2.8e-06	PS=1.1e-06	simW=8e-07 fw=8e-07
-MI23/avD21_2	I23/avC6	avC18#4	gnd#71	gnd#68
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=1.2e-13	AS=4.8e-13	PD=1.1e-06	PS=2.8e-06	simW=8e-07 fw=8e-07
-MI22/avD21_1	d0#4	avC17#7	I22/avC6	gnd#73
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=1.2e-13	PD=2.8e-06	PS=1.1e-06	simW=8e-07 fw=8e-07
-MI22/avD21_2	I22/avC6	avC17#4	gnd#76	gnd#73
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=1.2e-13	AS=4.8e-13	PD=1.1e-06	PS=2.8e-06	simW=8e-07 fw=8e-07
-MI13/avD21_1	avC16#16	vin3#7	I13/avC6	gnd#78
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=1.2e-13	PD=2.8e-06	PS=1.1e-06	simW=8e-07 fw=8e-07
-MI13/avD21_2	I13/avC6	vin3#4	gnd#81	gnd#78
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=1.2e-13	AS=4.8e-13	PD=1.1e-06	PS=2.8e-06	simW=8e-07 fw=8e-07
-MI12/avD21_1	avC15#16	vin2#7	I12/avC6	gnd#82
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=1.2e-13	PD=2.8e-06	PS=1.1e-06	simW=8e-07 fw=8e-07
-MI12/avD21_2	I12/avC6	vin2#4	gnd#85	gnd#82
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=1.2e-13	AS=4.8e-13	PD=1.1e-06	PS=2.8e-06	simW=8e-07 fw=8e-07
-MI11/avD21_1	avC14#20	vin1#7	I11/avC6	gnd#86
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=1.2e-13	PD=2.8e-06	PS=1.1e-06	simW=8e-07 fw=8e-07
-MI11/avD21_2	I11/avC6	vin1#4	gnd#89	gnd#86
-+ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=1.2e-13	AS=4.8e-13	PD=1.1e-06	PS=2.8e-06	simW=8e-07 fw=8e-07
-MI21/avD27_1	avC24#12	vin1#20	vdd#13	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=4.8e-13	PD=1.4e-06	PS=2.8e-06	simW=8e-07 fw=8e-07
-MI21/avD27_2	vdd#10	vin2#17	avC24#12	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=2.4e-13	PD=1.4e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI21/avD27_3	avC24#15	vin3#17	vdd#10	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=2.4e-13	PD=2.8e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI20/avD27_1	avC23#12	avC14#13	vdd#25	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=4.8e-13	PD=1.4e-06	PS=2.8e-06	simW=8e-07 fw=8e-07
-MI20/avD27_2	vdd#22	vin2#14	avC23#12	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=2.4e-13	PD=1.4e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI20/avD27_3	avC23#15	vin3#14	vdd#22	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=2.4e-13	PD=2.8e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI19/avD27_1	avC22#12	vin1#16	vdd#37	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=4.8e-13	PD=1.4e-06	PS=2.8e-06	simW=8e-07 fw=8e-07
-MI19/avD27_2	vdd#34	avC15#10	avC22#12	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=2.4e-13	PD=1.4e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI19/avD27_3	avC22#15	vin3#11	vdd#34	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=2.4e-13	PD=2.8e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI18/avD27_1	avC21#12	avC14#9	vdd#49	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=4.8e-13	PD=1.4e-06	PS=2.8e-06	simW=8e-07 fw=8e-07
-MI18/avD27_2	vdd#46	avC15#7	avC21#12	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=2.4e-13	PD=1.4e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI18/avD27_3	avC21#15	vin3#8	vdd#46	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=2.4e-13	PD=2.8e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI17/avD27_1	avC20#12	vin1#12	vdd#61	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=4.8e-13	PD=1.4e-06	PS=2.8e-06	simW=8e-07 fw=8e-07
-MI17/avD27_2	vdd#58	vin2#11	avC20#12	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=2.4e-13	PD=1.4e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI17/avD27_3	avC20#15	avC16#10	vdd#58	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=2.4e-13	PD=2.8e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI16/avD27_1	avC19#12	avC14#5	vdd#73	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=4.8e-13	PD=1.4e-06	PS=2.8e-06	simW=8e-07 fw=8e-07
-MI16/avD27_2	vdd#70	vin2#8	avC19#12	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=2.4e-13	PD=1.4e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI16/avD27_3	avC19#15	avC16#7	vdd#70	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=2.4e-13	PD=2.8e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI15/avD27_1	avC18#12	vin1#8	vdd#85	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=4.8e-13	PD=1.4e-06	PS=2.8e-06	simW=8e-07 fw=8e-07
-MI15/avD27_2	vdd#82	avC15#4	avC18#12	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=2.4e-13	PD=1.4e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI15/avD27_3	avC18#15	avC16#4	vdd#82	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=2.4e-13	PD=2.8e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI14/avD27_1	avC17#12	avC14	vdd#97	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=4.8e-13	PD=1.4e-06	PS=2.8e-06	simW=8e-07 fw=8e-07
-MI14/avD27_2	vdd#94	avC15	avC17#12	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=2.4e-13	PD=1.4e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI14/avD27_3	avC17#15	avC16	vdd#94	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=2.4e-13	PD=2.8e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI29/avD27_1	d7#2	avC24	vdd#6	vdd	pmos#20ivpcell#20gpdk180
-+ L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=4.8e-13	PD=1.4e-06	PS=2.8e-06
-+ simW=8e-07 fw=8e-07
-MI29/avD27_2	vdd#5	avC24#5	d7#2	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=2.4e-13	PD=2.8e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI28/avD27_1	d6#3	avC23	vdd#18	vdd	pmos#20ivpcell#20gpdk180
-+ L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=4.8e-13	PD=1.4e-06	PS=2.8e-06
-+ simW=8e-07 fw=8e-07
-MI28/avD27_2	vdd#17	avC23#5	d6#3	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=2.4e-13	PD=2.8e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI27/avD27_1	d5#3	avC22	vdd#30	vdd	pmos#20ivpcell#20gpdk180
-+ L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=4.8e-13	PD=1.4e-06	PS=2.8e-06
-+ simW=8e-07 fw=8e-07
-MI27/avD27_2	vdd#29	avC22#5	d5#3	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=2.4e-13	PD=2.8e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI26/avD27_1	d4#3	avC21	vdd#42	vdd	pmos#20ivpcell#20gpdk180
-+ L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=4.8e-13	PD=1.4e-06	PS=2.8e-06
-+ simW=8e-07 fw=8e-07
-MI26/avD27_2	vdd#40	avC21#5	d4#3	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=2.4e-13	PD=2.8e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI25/avD27_1	d3#3	avC20	vdd#54	vdd	pmos#20ivpcell#20gpdk180
-+ L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=4.8e-13	PD=1.4e-06	PS=2.8e-06
-+ simW=8e-07 fw=8e-07
-MI25/avD27_2	vdd#53	avC20#5	d3#3	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=2.4e-13	PD=2.8e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI24/avD27_1	d2#3	avC19	vdd#66	vdd	pmos#20ivpcell#20gpdk180
-+ L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=4.8e-13	PD=1.4e-06	PS=2.8e-06
-+ simW=8e-07 fw=8e-07
-MI24/avD27_2	vdd#65	avC19#5	d2#3	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=2.4e-13	PD=2.8e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI23/avD27_1	d1#3	avC18	vdd#78	vdd	pmos#20ivpcell#20gpdk180
-+ L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=4.8e-13	PD=1.4e-06	PS=2.8e-06
-+ simW=8e-07 fw=8e-07
-MI23/avD27_2	vdd#77	avC18#5	d1#3	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=2.4e-13	PD=2.8e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI22/avD27_1	d0#3	avC17	vdd#90	vdd	pmos#20ivpcell#20gpdk180
-+ L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=4.8e-13	PD=1.4e-06	PS=2.8e-06
-+ simW=8e-07 fw=8e-07
-MI22/avD27_2	vdd#89	avC17#5	d0#3	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=2.4e-13	PD=2.8e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI13/avD27_1	avC16#15	vin3#1	vdd#102	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=4.8e-13	PD=1.4e-06	PS=2.8e-06	simW=8e-07 fw=8e-07
-MI13/avD27_2	vdd#101	vin3#5	avC16#15	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=2.4e-13	PD=2.8e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI12/avD27_1	avC15#15	vin2#1	vdd#107	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=4.8e-13	PD=1.4e-06	PS=2.8e-06	simW=8e-07 fw=8e-07
-MI12/avD27_2	vdd#106	vin2#5	avC15#15	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=2.4e-13	PD=2.8e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
-MI11/avD27_1	avC14#19	vin1#1	vdd#112	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=2.4e-13	AS=4.8e-13	PD=1.4e-06	PS=2.8e-06	simW=8e-07 fw=8e-07
-MI11/avD27_2	vdd#111	vin1#5	avC14#19	vdd
-+ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=8e-07
-+ AD=4.8e-13	AS=2.4e-13	PD=2.8e-06	PS=1.4e-06	simW=8e-07 fw=8e-07
+MI18/avD21_1	avC27#11	avC17#12	I18/avC7	gnd#69
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=1.149e-12	AS=2.8725e-13	PD=5.03e-06	PS=2.215e-06	simW=1.915e-06 fw=1.915e-06
+MI18/avD21_2	I18/avC7	avC21#12	I18/avC8	gnd#69
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=2.8725e-13	AS=2.8725e-13	PD=2.215e-06	PS=2.215e-06	simW=1.915e-06 fw=1.915e-06
+MI18/avD21_3	I18/avC8	avC22#10	gnd#71	gnd#69
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=2.8725e-13	AS=1.149e-12	PD=2.215e-06	PS=5.03e-06	simW=1.915e-06 fw=1.915e-06
+MI19/avD21_1	avC28#11	avC17#9	I19/avC7	gnd#72
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=1.149e-12	AS=2.8725e-13	PD=5.03e-06	PS=2.215e-06	simW=1.915e-06 fw=1.915e-06
+MI19/avD21_2	I19/avC7	avC21#9	I19/avC8	gnd#72
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=2.8725e-13	AS=2.8725e-13	PD=2.215e-06	PS=2.215e-06	simW=1.915e-06 fw=1.915e-06
+MI19/avD21_3	I19/avC8	avC19#10	gnd#74	gnd#72
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=2.8725e-13	AS=1.149e-12	PD=2.215e-06	PS=5.03e-06	simW=1.915e-06 fw=1.915e-06
+MI20/avD21_1	avC29#11	avC17#6	I20/avC7	gnd#75
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=1.149e-12	AS=2.8725e-13	PD=5.03e-06	PS=2.215e-06	simW=1.915e-06 fw=1.915e-06
+MI20/avD21_2	I20/avC7	avC18#12	I20/avC8	gnd#75
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=2.8725e-13	AS=2.8725e-13	PD=2.215e-06	PS=2.215e-06	simW=1.915e-06 fw=1.915e-06
+MI20/avD21_3	I20/avC8	avC22#7	gnd#77	gnd#75
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=2.8725e-13	AS=1.149e-12	PD=2.215e-06	PS=5.03e-06	simW=1.915e-06 fw=1.915e-06
+MI21/avD21_1	avC30#11	avC17#3	I21/avC7	gnd#78
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=1.149e-12	AS=2.8725e-13	PD=5.03e-06	PS=2.215e-06	simW=1.915e-06 fw=1.915e-06
+MI21/avD21_2	I21/avC7	avC18#9	I21/avC8	gnd#78
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=2.8725e-13	AS=2.8725e-13	PD=2.215e-06	PS=2.215e-06	simW=1.915e-06 fw=1.915e-06
+MI21/avD21_3	I21/avC8	avC19#7	gnd#80	gnd#78
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=2.8725e-13	AS=1.149e-12	PD=2.215e-06	PS=5.03e-06	simW=1.915e-06 fw=1.915e-06
+MI17/avD21_1	avC26#11	avC20#12	I17/avC7	gnd#81
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=1.149e-12	AS=2.8725e-13	PD=5.03e-06	PS=2.215e-06	simW=1.915e-06 fw=1.915e-06
+MI17/avD21_2	I17/avC7	avC18#6	I17/avC8	gnd#81
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=2.8725e-13	AS=2.8725e-13	PD=2.215e-06	PS=2.215e-06	simW=1.915e-06 fw=1.915e-06
+MI17/avD21_3	I17/avC8	avC19#4	gnd#83	gnd#81
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=2.8725e-13	AS=1.149e-12	PD=2.215e-06	PS=5.03e-06	simW=1.915e-06 fw=1.915e-06
+MI16/avD21_1	avC25#11	avC20#9	I16/avC7	gnd#84
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=1.149e-12	AS=2.8725e-13	PD=5.03e-06	PS=2.215e-06	simW=1.915e-06 fw=1.915e-06
+MI16/avD21_2	I16/avC7	avC18#3	I16/avC8	gnd#84
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=2.8725e-13	AS=2.8725e-13	PD=2.215e-06	PS=2.215e-06	simW=1.915e-06 fw=1.915e-06
+MI16/avD21_3	I16/avC8	avC22#4	gnd#86	gnd#84
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=2.8725e-13	AS=1.149e-12	PD=2.215e-06	PS=5.03e-06	simW=1.915e-06 fw=1.915e-06
+MI15/avD21_1	avC24#11	avC20#6	I15/avC7	gnd#87
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=1.149e-12	AS=2.8725e-13	PD=5.03e-06	PS=2.215e-06	simW=1.915e-06 fw=1.915e-06
+MI15/avD21_2	I15/avC7	avC21#6	I15/avC8	gnd#87
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=2.8725e-13	AS=2.8725e-13	PD=2.215e-06	PS=2.215e-06	simW=1.915e-06 fw=1.915e-06
+MI15/avD21_3	I15/avC8	avC19	gnd#89	gnd#87
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=2.8725e-13	AS=1.149e-12	PD=2.215e-06	PS=5.03e-06	simW=1.915e-06 fw=1.915e-06
+MI14/avD21_1	avC23#11	avC20#3	I14/avC7	gnd#90
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=1.149e-12	AS=2.8725e-13	PD=5.03e-06	PS=2.215e-06	simW=1.915e-06 fw=1.915e-06
+MI14/avD21_2	I14/avC7	avC21#3	I14/avC8	gnd#90
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=2.8725e-13	AS=2.8725e-13	PD=2.215e-06	PS=2.215e-06	simW=1.915e-06 fw=1.915e-06
+MI14/avD21_3	I14/avC8	avC22	gnd#92	gnd#90
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.915e-06
++ AD=2.8725e-13	AS=1.149e-12	PD=2.215e-06	PS=5.03e-06	simW=1.915e-06 fw=1.915e-06
+MI37/avD21_1	d7#3	avC30#4	gnd#40	gnd#37
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=2.02e-06
++ AD=1.212e-12	AS=1.212e-12	PD=5.24e-06	PS=5.24e-06	simW=2.02e-06 fw=2.02e-06
+MI36/avD21_1	d6#3	avC29#4	gnd#44	gnd#41
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=2.02e-06
++ AD=1.212e-12	AS=1.212e-12	PD=5.24e-06	PS=5.24e-06	simW=2.02e-06 fw=2.02e-06
+MI35/avD21_1	d5#3	avC28#4	gnd#48	gnd#45
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=2.02e-06
++ AD=1.212e-12	AS=1.212e-12	PD=5.24e-06	PS=5.24e-06	simW=2.02e-06 fw=2.02e-06
+MI34/avD21_1	d4#3	avC27#4	gnd#52	gnd#49
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=2.02e-06
++ AD=1.212e-12	AS=1.212e-12	PD=5.24e-06	PS=5.24e-06	simW=2.02e-06 fw=2.02e-06
+MI33/avD21_1	d3#3	avC26#4	gnd#56	gnd#53
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=2.02e-06
++ AD=1.212e-12	AS=1.212e-12	PD=5.24e-06	PS=5.24e-06	simW=2.02e-06 fw=2.02e-06
+MI32/avD21_1	d2#3	avC25#4	gnd#60	gnd#57
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=2.02e-06
++ AD=1.212e-12	AS=1.212e-12	PD=5.24e-06	PS=5.24e-06	simW=2.02e-06 fw=2.02e-06
+MI31/avD21_1	d1#3	avC24#4	gnd#64	gnd#61
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=2.02e-06
++ AD=1.212e-12	AS=1.212e-12	PD=5.24e-06	PS=5.24e-06	simW=2.02e-06 fw=2.02e-06
+MI30/avD21_1	d0#3	avC23#4	gnd#68	gnd#65
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=2.02e-06
++ AD=1.212e-12	AS=1.212e-12	PD=5.24e-06	PS=5.24e-06	simW=2.02e-06 fw=2.02e-06
+MI38/avD21_1	avC22#16	vin1#4	gnd#93	gnd#18
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.335e-06
++ AD=8.01e-13	AS=8.01e-13	PD=3.87e-06	PS=3.87e-06	simW=1.335e-06 fw=1.335e-06
+MI45/avD21_1	avC21#16	vin2#4	gnd#95	gnd#21
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.335e-06
++ AD=8.01e-13	AS=8.01e-13	PD=3.87e-06	PS=3.87e-06	simW=1.335e-06 fw=1.335e-06
+MI44/avD21_1	avC20#16	vin3#4	gnd#97	gnd#24
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.335e-06
++ AD=8.01e-13	AS=8.01e-13	PD=3.87e-06	PS=3.87e-06	simW=1.335e-06 fw=1.335e-06
+MI43/avD21_1	avC19#16	vin1b#4	gnd#99	gnd#27
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.335e-06
++ AD=8.01e-13	AS=8.01e-13	PD=3.87e-06	PS=3.87e-06	simW=1.335e-06 fw=1.335e-06
+MI42/avD21_1	avC18#16	vin2b#4	gnd#101	gnd#30
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.335e-06
++ AD=8.01e-13	AS=8.01e-13	PD=3.87e-06	PS=3.87e-06	simW=1.335e-06 fw=1.335e-06
+MI41/avD21_1	avC17#16	vin3b#4	gnd#103	gnd#33
++ nmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.335e-06
++ AD=8.01e-13	AS=8.01e-13	PD=3.87e-06	PS=3.87e-06	simW=1.335e-06 fw=1.335e-06
+MI18/avD27_1	avC27#6	avC22#12	vdd#73	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=3.825e-13	AS=7.65e-13	PD=1.875e-06	PS=3.75e-06	simW=1.275e-06 fw=1.275e-06
+MI18/avD27_2	vdd#72	avC21#10	avC27#6	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=3.825e-13	AS=3.825e-13	PD=1.875e-06	PS=1.875e-06	simW=1.275e-06 fw=1.275e-06
+MI18/avD27_3	avC27#8	avC17#10	vdd#72	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=7.65e-13	AS=3.825e-13	PD=3.75e-06	PS=1.875e-06	simW=1.275e-06 fw=1.275e-06
+MI19/avD27_1	avC28#6	avC19#12	vdd#89	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=3.825e-13	AS=7.65e-13	PD=1.875e-06	PS=3.75e-06	simW=1.275e-06 fw=1.275e-06
+MI19/avD27_2	vdd#86	avC21#7	avC28#6	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=3.825e-13	AS=3.825e-13	PD=1.875e-06	PS=1.875e-06	simW=1.275e-06 fw=1.275e-06
+MI19/avD27_3	avC28#8	avC17#7	vdd#86	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=7.65e-13	AS=3.825e-13	PD=3.75e-06	PS=1.875e-06	simW=1.275e-06 fw=1.275e-06
+MI20/avD27_1	avC29#6	avC22#9	vdd#97	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=3.825e-13	AS=7.65e-13	PD=1.875e-06	PS=3.75e-06	simW=1.275e-06 fw=1.275e-06
+MI20/avD27_2	vdd#94	avC18#10	avC29#6	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=3.825e-13	AS=3.825e-13	PD=1.875e-06	PS=1.875e-06	simW=1.275e-06 fw=1.275e-06
+MI20/avD27_3	avC29#8	avC17#4	vdd#94	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=7.65e-13	AS=3.825e-13	PD=3.75e-06	PS=1.875e-06	simW=1.275e-06 fw=1.275e-06
+MI21/avD27_1	avC30#6	avC19#9	vdd#105	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=3.825e-13	AS=7.65e-13	PD=1.875e-06	PS=3.75e-06	simW=1.275e-06 fw=1.275e-06
+MI21/avD27_2	vdd#102	avC18#7	avC30#6	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=3.825e-13	AS=3.825e-13	PD=1.875e-06	PS=1.875e-06	simW=1.275e-06 fw=1.275e-06
+MI21/avD27_3	avC30#8	avC17	vdd#102	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=7.65e-13	AS=3.825e-13	PD=3.75e-06	PS=1.875e-06	simW=1.275e-06 fw=1.275e-06
+MI17/avD27_1	avC26#6	avC19#6	vdd#113	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=3.825e-13	AS=7.65e-13	PD=1.875e-06	PS=3.75e-06	simW=1.275e-06 fw=1.275e-06
+MI17/avD27_2	vdd#110	avC18#4	avC26#6	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=3.825e-13	AS=3.825e-13	PD=1.875e-06	PS=1.875e-06	simW=1.275e-06 fw=1.275e-06
+MI17/avD27_3	avC26#8	avC20#10	vdd#110	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=7.65e-13	AS=3.825e-13	PD=3.75e-06	PS=1.875e-06	simW=1.275e-06 fw=1.275e-06
+MI16/avD27_1	avC25#6	avC22#6	vdd#121	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=3.825e-13	AS=7.65e-13	PD=1.875e-06	PS=3.75e-06	simW=1.275e-06 fw=1.275e-06
+MI16/avD27_2	vdd#118	avC18	avC25#6	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=3.825e-13	AS=3.825e-13	PD=1.875e-06	PS=1.875e-06	simW=1.275e-06 fw=1.275e-06
+MI16/avD27_3	avC25#8	avC20#7	vdd#118	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=7.65e-13	AS=3.825e-13	PD=3.75e-06	PS=1.875e-06	simW=1.275e-06 fw=1.275e-06
+MI15/avD27_1	avC24#6	avC19#3	vdd#129	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=3.825e-13	AS=7.65e-13	PD=1.875e-06	PS=3.75e-06	simW=1.275e-06 fw=1.275e-06
+MI15/avD27_2	vdd#126	avC21#4	avC24#6	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=3.825e-13	AS=3.825e-13	PD=1.875e-06	PS=1.875e-06	simW=1.275e-06 fw=1.275e-06
+MI15/avD27_3	avC24#8	avC20#4	vdd#126	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=7.65e-13	AS=3.825e-13	PD=3.75e-06	PS=1.875e-06	simW=1.275e-06 fw=1.275e-06
+MI14/avD27_1	avC23#6	avC22#3	vdd#137	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=3.825e-13	AS=7.65e-13	PD=1.875e-06	PS=3.75e-06	simW=1.275e-06 fw=1.275e-06
+MI14/avD27_2	vdd#134	avC21	avC23#6	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=3.825e-13	AS=3.825e-13	PD=1.875e-06	PS=1.875e-06	simW=1.275e-06 fw=1.275e-06
+MI14/avD27_3	avC23#8	avC20	vdd#134	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.275e-06
++ AD=7.65e-13	AS=3.825e-13	PD=3.75e-06	PS=1.875e-06	simW=1.275e-06 fw=1.275e-06
+MI37/avD27_1	vdd#34	avC30	d7#1	vdd	pmos#20ivpcell#20gpdk180
++ L=1.8e-07	W=2.02e-06
++ AD=1.212e-12	AS=6.06e-13	PD=5.24e-06	PS=2.62e-06
++ simW=2.02e-06 fw=2.02e-06
+MI37/avD27_2	d7#1	avC30#5	vdd#50	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=2.02e-06
++ AD=6.06e-13	AS=1.212e-12	PD=2.62e-06	PS=5.24e-06	simW=2.02e-06 fw=2.02e-06
+MI36/avD27_1	vdd#32	avC29	d6#1	vdd	pmos#20ivpcell#20gpdk180
++ L=1.8e-07	W=2.02e-06
++ AD=1.212e-12	AS=6.06e-13	PD=5.24e-06	PS=2.62e-06
++ simW=2.02e-06 fw=2.02e-06
+MI36/avD27_2	d6#1	avC29#5	vdd#53	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=2.02e-06
++ AD=6.06e-13	AS=1.212e-12	PD=2.62e-06	PS=5.24e-06	simW=2.02e-06 fw=2.02e-06
+MI35/avD27_1	vdd#30	avC28	d5#1	vdd	pmos#20ivpcell#20gpdk180
++ L=1.8e-07	W=2.02e-06
++ AD=1.212e-12	AS=6.06e-13	PD=5.24e-06	PS=2.62e-06
++ simW=2.02e-06 fw=2.02e-06
+MI35/avD27_2	d5#1	avC28#5	vdd#56	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=2.02e-06
++ AD=6.06e-13	AS=1.212e-12	PD=2.62e-06	PS=5.24e-06	simW=2.02e-06 fw=2.02e-06
+MI34/avD27_1	vdd#28	avC27	d4#1	vdd	pmos#20ivpcell#20gpdk180
++ L=1.8e-07	W=2.02e-06
++ AD=1.212e-12	AS=6.06e-13	PD=5.24e-06	PS=2.62e-06
++ simW=2.02e-06 fw=2.02e-06
+MI34/avD27_2	d4#1	avC27#5	vdd#59	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=2.02e-06
++ AD=6.06e-13	AS=1.212e-12	PD=2.62e-06	PS=5.24e-06	simW=2.02e-06 fw=2.02e-06
+MI33/avD27_1	vdd#26	avC26	d3#1	vdd	pmos#20ivpcell#20gpdk180
++ L=1.8e-07	W=2.02e-06
++ AD=1.212e-12	AS=6.06e-13	PD=5.24e-06	PS=2.62e-06
++ simW=2.02e-06 fw=2.02e-06
+MI33/avD27_2	d3#1	avC26#5	vdd#62	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=2.02e-06
++ AD=6.06e-13	AS=1.212e-12	PD=2.62e-06	PS=5.24e-06	simW=2.02e-06 fw=2.02e-06
+MI32/avD27_1	vdd#24	avC25	d2#1	vdd	pmos#20ivpcell#20gpdk180
++ L=1.8e-07	W=2.02e-06
++ AD=1.212e-12	AS=6.06e-13	PD=5.24e-06	PS=2.62e-06
++ simW=2.02e-06 fw=2.02e-06
+MI32/avD27_2	d2#1	avC25#5	vdd#65	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=2.02e-06
++ AD=6.06e-13	AS=1.212e-12	PD=2.62e-06	PS=5.24e-06	simW=2.02e-06 fw=2.02e-06
+MI31/avD27_1	vdd#22	avC24	d1#1	vdd	pmos#20ivpcell#20gpdk180
++ L=1.8e-07	W=2.02e-06
++ AD=1.212e-12	AS=6.06e-13	PD=5.24e-06	PS=2.62e-06
++ simW=2.02e-06 fw=2.02e-06
+MI31/avD27_2	d1#1	avC24#5	vdd#68	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=2.02e-06
++ AD=6.06e-13	AS=1.212e-12	PD=2.62e-06	PS=5.24e-06	simW=2.02e-06 fw=2.02e-06
+MI30/avD27_1	vdd#20	avC23	d0#1	vdd	pmos#20ivpcell#20gpdk180
++ L=1.8e-07	W=2.02e-06
++ AD=1.212e-12	AS=6.06e-13	PD=5.24e-06	PS=2.62e-06
++ simW=2.02e-06 fw=2.02e-06
+MI30/avD27_2	d0#1	avC23#5	vdd#71	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=2.02e-06
++ AD=6.06e-13	AS=1.212e-12	PD=2.62e-06	PS=5.24e-06	simW=2.02e-06 fw=2.02e-06
+MI38/avD27_1	avC22#13	vin1#5	vdd#142	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.33e-06
++ AD=3.99e-13	AS=7.98e-13	PD=1.93e-06	PS=3.86e-06	simW=1.33e-06 fw=1.33e-06
+MI38/avD27_2	vdd#17	vin1#1	avC22#13	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.33e-06
++ AD=7.98e-13	AS=3.99e-13	PD=3.86e-06	PS=1.93e-06	simW=1.33e-06 fw=1.33e-06
+MI45/avD27_1	avC21#13	vin2#5	vdd#148	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.33e-06
++ AD=3.99e-13	AS=7.98e-13	PD=1.93e-06	PS=3.86e-06	simW=1.33e-06 fw=1.33e-06
+MI45/avD27_2	vdd#14	vin2#1	avC21#13	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.33e-06
++ AD=7.98e-13	AS=3.99e-13	PD=3.86e-06	PS=1.93e-06	simW=1.33e-06 fw=1.33e-06
+MI44/avD27_1	avC20#13	vin3#5	vdd#154	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.33e-06
++ AD=3.99e-13	AS=7.98e-13	PD=1.93e-06	PS=3.86e-06	simW=1.33e-06 fw=1.33e-06
+MI44/avD27_2	vdd#11	vin3#1	avC20#13	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.33e-06
++ AD=7.98e-13	AS=3.99e-13	PD=3.86e-06	PS=1.93e-06	simW=1.33e-06 fw=1.33e-06
+MI43/avD27_1	avC19#13	vin1b#5	vdd#160	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.33e-06
++ AD=3.99e-13	AS=7.98e-13	PD=1.93e-06	PS=3.86e-06	simW=1.33e-06 fw=1.33e-06
+MI43/avD27_2	vdd#8	vin1b#1	avC19#13	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.33e-06
++ AD=7.98e-13	AS=3.99e-13	PD=3.86e-06	PS=1.93e-06	simW=1.33e-06 fw=1.33e-06
+MI42/avD27_1	avC18#13	vin2b#5	vdd#166	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.33e-06
++ AD=3.99e-13	AS=7.98e-13	PD=1.93e-06	PS=3.86e-06	simW=1.33e-06 fw=1.33e-06
+MI42/avD27_2	vdd#5	vin2b#1	avC18#13	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.33e-06
++ AD=7.98e-13	AS=3.99e-13	PD=3.86e-06	PS=1.93e-06	simW=1.33e-06 fw=1.33e-06
+MI41/avD27_1	avC17#13	vin3b#5	vdd#172	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.33e-06
++ AD=3.99e-13	AS=7.98e-13	PD=1.93e-06	PS=3.86e-06	simW=1.33e-06 fw=1.33e-06
+MI41/avD27_2	vdd#2	vin3b#1	avC17#13	vdd
++ pmos#20ivpcell#20gpdk180	L=1.8e-07	W=1.33e-06
++ AD=7.98e-13	AS=3.99e-13	PD=3.86e-06	PS=1.93e-06	simW=1.33e-06 fw=1.33e-06
 *
 *
 *       RESISTOR AND CAP/DIODE CARDS
 *
-Ra1	d1#21	d1#19	5.734841	$mt6	$W=3e-07
-+ $X=77.485 $Y=5.3025
-Ra2	d5#21	d5#19	4.657841	$mt6	$W=3e-07
-+ $X=77.63 $Y=2.925
-Ra3	d3#21	d3#19	5.201087	$mt6	$W=3e-07
-+ $X=61.2625 $Y=4.4
-Rb1	d1#15	d1#19	2.000000	$mt5	$W=4e-07
-+ $X=27.58 $Y=3.15
-Rb2	d3#15	d3#19	2.000000	$mt5	$W=4e-07
-+ $X=43.78 $Y=3.15
-Rb3	d5#15	d5#19	2.000000	$mt5	$W=4e-07
-+ $X=59.98 $Y=3.15
-Rb4	d0#17	d0#15	13.786270	$mt5	$W=3e-07	$X=48.005 $Y=5
-Rb5	d6#16	d6#15	5.483334	$mt5	$W=3e-07
-+ $X=72.58 $Y=3.15
-Rb6	d1#17	d1#21	2.000000	$mt5	$W=4e-07
-+ $X=77.485 $Y=5.655
-Rb7	d2#16	d2#15	11.167455	$mt5	$W=3e-07
-+ $X=56.5625 $Y=4.4
-Rb8	d5#17	d5#21	2.000000	$mt5	$W=4e-07	$X=77.68 $Y=2
-Rb9	d4#16	d4#15	8.548373	$mt5	$W=3e-07
-+ $X=77.785 $Y=3.275
-Rb10	d3#17	d3#21	2.000000	$mt5	$W=4e-07
-+ $X=78.795 $Y=4.41
-Rc1	d0#11	d0#15	2.000000	$mt4	$W=4e-07
-+ $X=19.48 $Y=3.15
-Rc2	d1#11	d1#15	2.000000	$mt4	$W=4e-07
-+ $X=27.58 $Y=3.15
-Rc3	d2#11	d2#15	2.000000	$mt4	$W=4e-07
-+ $X=35.68 $Y=3.15
-Rc4	d3#11	d3#15	2.000000	$mt4	$W=4e-07
-+ $X=43.78 $Y=3.15
-Rc5	d4#11	d4#15	2.000000	$mt4	$W=4e-07
-+ $X=51.88 $Y=3.15
-Rc6	d5#11	d5#15	2.000000	$mt4	$W=4e-07
-+ $X=59.98 $Y=3.15
-Rc7	avC14#51	avC14#54	5.886432	$mt4	$W=3e-07
-+ $X=62.16 $Y=4.925
-Rc8	avC14#54	avC14#55	3.774641	$mt4	$W=3e-07
-+ $X=37.86 $Y=5.225
-Rc9	avC14#55	avC14#56	3.774641	$mt4	$W=3e-07
-+ $X=21.66 $Y=5.225
-Rc10	avC14#56	avC14#43	4.890098	$mt4	$W=3e-07
-+ $X=8.31 $Y=5.225
-Rc11	avC14#54	avC14#49	2.111363	$mt4	$W=3e-07
-+ $X=45.96 $Y=4.925
-Rc12	avC14#55	avC14#47	2.111363	$mt4	$W=3e-07
-+ $X=29.76 $Y=4.925
-Rc13	avC14#56	avC14#46	2.111363	$mt4	$W=3e-07
-+ $X=13.56 $Y=4.925
-Rc14	d6#11	d6#15	2.000000	$mt4	$W=4e-07
-+ $X=68.08 $Y=3.15
-Rc15	vin1#58	vin1#61	6.615598	$mt4	$W=3e-07
-+ $X=70.26 $Y=2.6625
-Rc16	vin1#61	vin1#62	3.774641	$mt4	$W=3e-07
-+ $X=45.96 $Y=0.8
-Rc17	vin1#62	vin1#63	3.774641	$mt4	$W=3e-07
-+ $X=29.76 $Y=0.8
-Rc18	vin1#63	vin1#51	7.288765	$mt4	$W=3e-07
-+ $X=10.93 $Y=0.8
-Rc19	vin1#61	vin1#56	2.840530	$mt4	$W=3e-07
-+ $X=54.06 $Y=2.6625
-Rc20	vin1#62	vin1#54	2.840530	$mt4	$W=3e-07
-+ $X=37.86 $Y=2.6625
-Rc21	vin1#63	vin1#52	2.840530	$mt4	$W=3e-07
-+ $X=21.66 $Y=2.6625
-Rc22	d0#13	d0#17	2.000000	$mt4	$W=4e-07
-+ $X=76.58 $Y=5.05
-Rc23	d6#16	d6#12	2.000000	$mt4	$W=4e-07
-+ $X=77.08 $Y=3.15
-Rc24	d1#13	d1#17	2.000000	$mt4	$W=4e-07
-+ $X=77.485 $Y=5.655
-Rc25	d2#16	d2#12	2.000000	$mt4	$W=4e-07
-+ $X=77.495 $Y=4.75
-Rc26	d5#13	d5#17	2.000000	$mt4	$W=4e-07	$X=77.68 $Y=2
-Rc27	d4#16	d4#12	2.000000	$mt4	$W=4e-07
-+ $X=77.785 $Y=2.7
-Rc28	d3#13	d3#17	2.000000	$mt4	$W=4e-07
-+ $X=78.795 $Y=4.41
-Rd1	vin1#40	vin1#51	2.000000	$mt3	$W=4e-07
-+ $X=0.2 $Y=2.2
-Rd2	avC14#43	avC14#34	2.000000	$mt3	$W=4e-07
-+ $X=3.06 $Y=3.145
-Rd3	avC14#36	avC14#46	2.000000	$mt3	$W=4e-07
-+ $X=13.56 $Y=4.575
-Rd4	d0#7	d0#11	2.000000	$mt3	$W=4e-07
-+ $X=19.48 $Y=3.15
-Rd5	vin1#52	vin1#42	2.000000	$mt3	$W=4e-07
-+ $X=21.66 $Y=4.575
-Rd6	d1#7	d1#11	2.000000	$mt3	$W=4e-07
-+ $X=27.58 $Y=3.15
-Rd7	avC14#47	avC14#37	2.000000	$mt3	$W=4e-07
-+ $X=29.76 $Y=4.575
-Rd8	d2#7	d2#11	2.000000	$mt3	$W=4e-07
-+ $X=35.68 $Y=3.15
-Rd9	vin1#54	vin1#44	2.000000	$mt3	$W=4e-07
-+ $X=37.86 $Y=4.575
-Rd10	d3#7	d3#11	2.000000	$mt3	$W=4e-07
-+ $X=43.78 $Y=3.15
-Rd11	avC14#49	avC14#39	2.000000	$mt3	$W=4e-07
-+ $X=45.96 $Y=4.575
-Rd12	d4#7	d4#11	2.000000	$mt3	$W=4e-07
-+ $X=51.88 $Y=3.15
-Rd13	vin1#56	vin1#46	2.000000	$mt3	$W=4e-07
-+ $X=54.06 $Y=4.575
-Rd14	avC15#38	avC15#40	4.148098	$mt3	$W=3e-07
-+ $X=54.96 $Y=4.6
-Rd15	avC15#40	avC15#41	5.664641	$mt3	$W=3e-07
-+ $X=34.71 $Y=5.225
-Rd16	avC15#41	avC15#42	1.884641	$mt3	$W=3e-07
-+ $X=18.51 $Y=5.225
-Rd17	avC15#42	avC15#30	4.129432	$mt3	$W=3e-07
-+ $X=10.84 $Y=5.225
-Rd18	avC15#40	avC15#36	2.263030	$mt3	$W=3e-07
-+ $X=46.86 $Y=4.6
-Rd19	avC15#41	avC15#34	2.263030	$mt3	$W=3e-07
-+ $X=22.56 $Y=4.6
-Rd20	avC15#42	avC15#31	2.263030	$mt3	$W=3e-07
-+ $X=14.46 $Y=4.6
-Rd21	d5#7	d5#11	2.000000	$mt3	$W=4e-07
-+ $X=59.98 $Y=3.15
-Rd22	avC14#51	avC14#41	2.000000	$mt3	$W=4e-07
-+ $X=62.16 $Y=4.575
-Rd23	d6#7	d6#11	2.000000	$mt3	$W=4e-07
-+ $X=68.08 $Y=3.15
-Rd24	vin1#58	vin1#48	2.000000	$mt3	$W=4e-07
-+ $X=70.26 $Y=4.575
-Rd25	vin2#47	vin2#49	4.573932	$mt3	$W=3e-07
-+ $X=71.16 $Y=2.3375
-Rd26	vin2#49	vin2#50	5.664641	$mt3	$W=3e-07
-+ $X=50.91 $Y=0.8
-Rd27	vin2#50	vin2#51	1.884641	$mt3	$W=3e-07
-+ $X=34.71 $Y=0.8
-Rd28	vin2#51	vin2#52	5.925974	$mt3	$W=3e-07
-+ $X=17.95 $Y=0.8
-Rd29	vin2#52	vin2#37	3.294098	$mt3	$W=3e-07
-+ $X=2.72 $Y=0.8
-Rd30	vin2#49	vin2#45	2.688864	$mt3	$W=3e-07
-+ $X=63.06 $Y=2.3375
-Rd31	vin2#50	vin2#43	2.688864	$mt3	$W=3e-07
-+ $X=38.76 $Y=2.3375
-Rd32	vin2#51	vin2#41	2.688864	$mt3	$W=3e-07
-+ $X=30.66 $Y=2.3375
-Rd33	vin2#52	vin2#38	2.385530	$mt3	$W=3e-07
-+ $X=5.24 $Y=1.6875
-Rd34	d0#9	d0#13	2.000000	$mt3	$W=4e-07
-+ $X=76.58 $Y=5.05
-Rd35	d6#12	d6#8	2.000000	$mt3	$W=4e-07
-+ $X=77.08 $Y=3.15
-Rd36	d1#9	d1#13	2.000000	$mt3	$W=4e-07
-+ $X=77.485 $Y=5.655
-Rd37	d2#12	d2#8	2.000000	$mt3	$W=4e-07
-+ $X=77.495 $Y=4.75
-Rd38	d5#9	d5#13	2.000000	$mt3	$W=4e-07	$X=77.68 $Y=2
-Rd39	d4#12	d4#8	2.000000	$mt3	$W=4e-07
-+ $X=77.785 $Y=2.7
-Rd40	d3#9	d3#13	2.000000	$mt3	$W=4e-07
-+ $X=78.795 $Y=4.41
-Re1	vin1#40	vin1	2.000000	$mt2	$W=4e-07
-+ $X=0.2 $Y=2.2
-Re2	vin2#20	vin2#37	2.000000	$mt2	$W=4e-07
-+ $X=0.2 $Y=1.5
-Re3	avC14#17	avC14#34	2.000000	$mt2	$W=4e-07
-+ $X=3.06 $Y=3.145
-Re4	vin2#38	vin2#3	2.000000	$mt2	$W=4e-07
-+ $X=5.24 $Y=2.625
-Re5	avC15#13	avC15#30	2.000000	$mt2	$W=4e-07
-+ $X=7.22 $Y=3.145
-Re6	avC14#3	avC14#36	2.000000	$mt2	$W=4e-07
-+ $X=13.56 $Y=4.575
-Re7	avC15#31	avC15#18	2.000000	$mt2	$W=4e-07
-+ $X=14.46 $Y=3.925
-Re8	d0#1	d0#7	2.000000	$mt2	$W=4e-07
-+ $X=19.48 $Y=3.15
-Re9	vin1#42	vin1#10	2.000000	$mt2	$W=4e-07
-+ $X=21.66 $Y=4.575
-Re10	avC15#21	avC15#34	2.000000	$mt2	$W=4e-07
-+ $X=22.56 $Y=3.925
-Re11	d1#1	d1#7	2.000000	$mt2	$W=4e-07
-+ $X=27.58 $Y=3.15
-Re12	avC14#37	avC14#7	2.000000	$mt2	$W=4e-07
-+ $X=29.76 $Y=4.575
-Re13	vin2#25	vin2#41	2.000000	$mt2	$W=4e-07
-+ $X=30.66 $Y=3.925
-Re14	d2#1	d2#7	2.000000	$mt2	$W=4e-07
-+ $X=35.68 $Y=3.15
-Re15	vin1#44	vin1#14	2.000000	$mt2	$W=4e-07
-+ $X=37.86 $Y=4.575
-Re16	vin2#28	vin2#43	2.000000	$mt2	$W=4e-07
-+ $X=38.76 $Y=3.925
-Re17	avC16#27	avC16#30	4.406543	$mt2	$W=3e-07
-+ $X=39.46 $Y=3.075
-Re18	avC16#30	avC16#31	1.884641	$mt2	$W=3e-07
-+ $X=27.48 $Y=5.225
-Re19	avC16#31	avC16#32	1.884641	$mt2	$W=3e-07
-+ $X=19.38 $Y=5.225
-Re20	avC16#32	avC16#13	3.361765	$mt2	$W=3e-07
-+ $X=13.355 $Y=5.225
-Re21	avC16#30	avC16#24	2.521474	$mt2	$W=3e-07
-+ $X=31.53 $Y=4.15
-Re22	avC16#31	avC16#21	2.521474	$mt2	$W=3e-07
-+ $X=23.43 $Y=4.15
-Re23	avC16#32	avC16#18	2.521474	$mt2	$W=3e-07
-+ $X=15.33 $Y=4.15
-Re24	d3#1	d3#7	2.000000	$mt2	$W=4e-07
-+ $X=43.78 $Y=3.15
-Re25	avC14#39	avC14#11	2.000000	$mt2	$W=4e-07
-+ $X=45.96 $Y=4.575
-Re26	avC15#24	avC15#36	2.000000	$mt2	$W=4e-07
-+ $X=46.86 $Y=3.925
-Re27	d4#1	d4#7	2.000000	$mt2	$W=4e-07
-+ $X=51.88 $Y=3.15
-Re28	vin1#46	vin1#18	2.000000	$mt2	$W=4e-07
-+ $X=54.06 $Y=4.575
-Re29	avC15#27	avC15#38	2.000000	$mt2	$W=4e-07
-+ $X=54.96 $Y=3.925
-Re30	d5#1	d5#7	2.000000	$mt2	$W=4e-07
-+ $X=59.98 $Y=3.15
-Re31	avC14#41	avC14#15	2.000000	$mt2	$W=4e-07
-+ $X=62.16 $Y=4.575
-Re32	vin2#31	vin2#45	2.000000	$mt2	$W=4e-07
-+ $X=63.06 $Y=3.925
-Re33	d6#1	d6#7	2.000000	$mt2	$W=4e-07
-+ $X=68.08 $Y=3.15
-Re34	vin1#48	vin1#22	2.000000	$mt2	$W=4e-07
-+ $X=70.26 $Y=4.575
-Re35	vin2#34	vin2#47	2.000000	$mt2	$W=4e-07
-+ $X=71.16 $Y=3.925
-Re36	vin3#34	vin3#37	4.363932	$mt2	$W=3e-07
-+ $X=71.64 $Y=1.8875
-Re37	vin3#37	vin3#38	1.884641	$mt2	$W=3e-07
-+ $X=59.49 $Y=0.8
-Re38	vin3#38	vin3#39	1.884641	$mt2	$W=3e-07
-+ $X=51.39 $Y=0.8
-Re39	vin3#39	vin3#40	8.847308	$mt2	$W=3e-07
-+ $X=28.37 $Y=0.8
-Re40	vin3#40	vin3#20	4.132320	$mt2	$W=3e-07
-+ $X=4.825 $Y=0.8
-Re41	vin3#37	vin3#31	2.478863	$mt2	$W=3e-07
-+ $X=63.54 $Y=1.8875
-Re42	vin3#38	vin3#28	2.478863	$mt2	$W=3e-07
-+ $X=55.44 $Y=1.8875
-Re43	vin3#39	vin3#25	2.478863	$mt2	$W=3e-07
-+ $X=47.34 $Y=1.8875
-Re44	vin3#40	vin3#3	2.385530	$mt2	$W=3e-07
-+ $X=9.4 $Y=1.6875
-Re45	d0#5	d0#9	2.000000	$mt2	$W=4e-07
-+ $X=76.58 $Y=5.05
-Re46	d6#8	d6#5	2.000000	$mt2	$W=4e-07
-+ $X=77.08 $Y=3.15
-Re47	d1#5	d1#9	2.000000	$mt2	$W=4e-07
-+ $X=77.485 $Y=5.655
-Re48	d2#8	d2#5	2.000000	$mt2	$W=4e-07
-+ $X=77.495 $Y=4.75
-Re49	d5#5	d5#9	2.000000	$mt2	$W=4e-07	$X=77.68 $Y=2
-Re50	d4#8	d4#5	2.000000	$mt2	$W=4e-07
-+ $X=77.785 $Y=2.7
-Re51	d3#5	d3#9	2.000000	$mt2	$W=4e-07
-+ $X=78.795 $Y=4.41
-Rf1	vin2#20	vin2	0.008750	$mt1	$W=4e-07
-+ $X=0.2 $Y=1.5
-Rf2	vin3#20	vin3	0.008750	$mt1	$W=4e-07
-+ $X=0.2 $Y=0.8
-Rf3	vin1#6	vin1#25	5.551929	$mt1	$W=3e-07
-+ $X=1.04 $Y=3.295
-Rf4	vin1#25	vin1	0.062911	$mt1	$W=4e-07
-+ $X=0.2 $Y=2.3775
-Rf6	vin1#25	vin1#2	5.149186	$mt1	$W=3.25e-07
-+ $X=0.64 $Y=2.5575
-Rf7	avC14#17	avC14#18	0.038816	$mt1	$W=4e-07
-+ $X=2.86 $Y=3.145
-Rf8	avC14#18	avC14#19	7.484969	$mt1	$W=3e-07
-+ $X=2.165 $Y=3.895
-Rf9	avC14#18	avC14#20	7.297226	$mt1	$W=3.6e-07
-+ $X=2.68 $Y=2.485
-Rf11	vin2#3	vin2#6	5.685747	$mt1	$W=3e-07	$X=4.8 $Y=2.57
-Rf12	avC15#13	avC15#14	0.038816	$mt1	$W=4e-07
-+ $X=7.02 $Y=3.145
-Rf13	avC15#14	avC15#15	7.484969	$mt1	$W=3e-07
-+ $X=6.325 $Y=3.895
-Rf14	avC15#14	avC15#16	7.297226	$mt1	$W=3.6e-07
-+ $X=6.84 $Y=2.485
-Rf16	vin3#3	vin3#6	5.685747	$mt1	$W=3e-07	$X=8.96 $Y=2.57
-Rf17	avC16#13	avC16#14	0.038816	$mt1	$W=4e-07
-+ $X=11.18 $Y=3.145
-Rf18	avC16#14	avC16#15	7.484969	$mt1	$W=3e-07
-+ $X=10.485 $Y=3.895
-Rf19	avC16#14	avC16#16	7.297226	$mt1	$W=3.6e-07
-+ $X=11 $Y=2.485
-Rf20	avC14#21	avC14#3	0.221532	$mt1	$W=3e-07
-+ $X=12.9695 $Y=4.625
-Rf22	avC15#17	avC15#18	0.429266	$mt1	$W=3e-07
-+ $X=13.4195 $Y=3.925
-Rf23	avC15#18	avC15#2	5.000000	$mt1	$W=4e-07
-+ $X=14.46 $Y=3.925
-Rf24	avC16#17	avC16#18	0.541266	$mt1	$W=3e-07
-+ $X=13.6595 $Y=3.025
-Rf26	avC17#2	avC17#9	5.317166	$mt1	$W=3e-07
-+ $X=17.06 $Y=2.57
-Rf27	avC17#9	avC17#10	0.260006	$mt1	$W=3e-07
-+ $X=16.67 $Y=3.6475
-Rf28	avC17#10	avC17#11	0.124212	$mt1	$W=6.5e-07
-+ $X=15.895 $Y=4.5875
-Rf29	avC17#11	avC17#12	7.441007	$mt1	$W=3e-07
-+ $X=14.94 $Y=5.175
-Rf30	avC17#9	avC17#6	5.363363	$mt1	$W=3e-07
-+ $X=17.51 $Y=3.295
-Rf31	avC17#10	avC17#14	3.741755	$mt1	$W=6.5e-07
-+ $X=15.895 $Y=3.1375
-Rf32	avC17#11	avC17#15	7.074633	$mt1	$W=7e-07
-+ $X=15.87 $Y=5.545
-Rf33	d0#1	d0#2	0.038816	$mt1	$W=4e-07
-+ $X=19.28 $Y=3.15
-Rf34	d0#2	d0#3	7.483996	$mt1	$W=3e-07
-+ $X=18.585 $Y=3.895
-Rf35	d0#2	d0#4	7.298198	$mt1	$W=3.6e-07
-+ $X=19.1 $Y=2.4875
-Rf36	vin1#28	vin1#10	0.221532	$mt1	$W=3e-07
-+ $X=21.0695 $Y=4.625
-Rf38	avC15#20	avC15#21	0.429266	$mt1	$W=3e-07
-+ $X=21.5195 $Y=3.925
-Rf39	avC15#21	avC15#5	5.000000	$mt1	$W=4e-07
-+ $X=22.56 $Y=3.925
-Rf40	avC16#20	avC16#21	0.541266	$mt1	$W=3e-07
-+ $X=21.7595 $Y=3.025
-Rf42	avC18#2	avC18#9	5.317166	$mt1	$W=3e-07
-+ $X=25.16 $Y=2.57
-Rf43	avC18#9	avC18#10	0.260006	$mt1	$W=3e-07
-+ $X=24.77 $Y=3.6475
-Rf44	avC18#10	avC18#11	0.124212	$mt1	$W=6.5e-07
-+ $X=23.995 $Y=4.5875
-Rf45	avC18#11	avC18#12	7.441007	$mt1	$W=3e-07
-+ $X=23.04 $Y=5.175
-Rf46	avC18#9	avC18#6	5.363363	$mt1	$W=3e-07
-+ $X=25.61 $Y=3.295
-Rf47	avC18#10	avC18#14	3.741755	$mt1	$W=6.5e-07
-+ $X=23.995 $Y=3.1375
-Rf48	avC18#11	avC18#15	7.074633	$mt1	$W=7e-07
-+ $X=23.97 $Y=5.545
-Rf49	d1#1	d1#2	0.038816	$mt1	$W=4e-07
-+ $X=27.38 $Y=3.15
-Rf50	d1#2	d1#3	7.483996	$mt1	$W=3e-07
-+ $X=26.685 $Y=3.895
-Rf51	d1#2	d1#4	7.298198	$mt1	$W=3.6e-07
-+ $X=27.2 $Y=2.4875
-Rf52	avC14#24	avC14#7	0.221532	$mt1	$W=3e-07
-+ $X=29.1695 $Y=4.625
-Rf54	vin2#24	vin2#25	0.429266	$mt1	$W=3e-07
-+ $X=29.6195 $Y=3.925
-Rf55	vin2#25	vin2#9	5.000000	$mt1	$W=4e-07
-+ $X=30.66 $Y=3.925
-Rf56	avC16#23	avC16#24	0.541266	$mt1	$W=3e-07
-+ $X=29.8595 $Y=3.025
-Rf58	avC19#2	avC19#9	5.317166	$mt1	$W=3e-07
-+ $X=33.26 $Y=2.57
-Rf59	avC19#9	avC19#10	0.260006	$mt1	$W=3e-07
-+ $X=32.87 $Y=3.6475
-Rf60	avC19#10	avC19#11	0.124212	$mt1	$W=6.5e-07
-+ $X=32.095 $Y=4.5875
-Rf61	avC19#11	avC19#12	7.441007	$mt1	$W=3e-07
-+ $X=31.14 $Y=5.175
-Rf62	avC19#9	avC19#6	5.363363	$mt1	$W=3e-07
-+ $X=33.71 $Y=3.295
-Rf63	avC19#10	avC19#14	3.741755	$mt1	$W=6.5e-07
-+ $X=32.095 $Y=3.1375
-Rf64	avC19#11	avC19#15	7.074633	$mt1	$W=7e-07
-+ $X=32.07 $Y=5.545
-Rf65	d2#1	d2#2	0.038816	$mt1	$W=4e-07
-+ $X=35.48 $Y=3.15
-Rf66	d2#2	d2#3	7.483996	$mt1	$W=3e-07
-+ $X=34.785 $Y=3.895
-Rf67	d2#2	d2#4	7.298198	$mt1	$W=3.6e-07
-+ $X=35.3 $Y=2.4875
-Rf68	vin1#31	vin1#14	0.221532	$mt1	$W=3e-07
-+ $X=37.2695 $Y=4.625
-Rf70	vin2#27	vin2#28	0.429266	$mt1	$W=3e-07
-+ $X=37.7195 $Y=3.925
-Rf71	vin2#28	vin2#12	5.000000	$mt1	$W=4e-07
-+ $X=38.76 $Y=3.925
-Rf72	avC16#26	avC16#27	0.541266	$mt1	$W=3e-07
-+ $X=37.9595 $Y=3.025
-Rf74	avC20#2	avC20#9	5.317166	$mt1	$W=3e-07
-+ $X=41.36 $Y=2.57
-Rf75	avC20#9	avC20#10	0.260006	$mt1	$W=3e-07
-+ $X=40.97 $Y=3.6475
-Rf76	avC20#10	avC20#11	0.124212	$mt1	$W=6.5e-07
-+ $X=40.195 $Y=4.5875
-Rf77	avC20#11	avC20#12	7.441007	$mt1	$W=3e-07
-+ $X=39.24 $Y=5.175
-Rf78	avC20#9	avC20#6	5.363363	$mt1	$W=3e-07
-+ $X=41.81 $Y=3.295
-Rf79	avC20#10	avC20#14	3.741755	$mt1	$W=6.5e-07
-+ $X=40.195 $Y=3.1375
-Rf80	avC20#11	avC20#15	7.074633	$mt1	$W=7e-07
-+ $X=40.17 $Y=5.545
-Rf81	d3#1	d3#2	0.038816	$mt1	$W=4e-07
-+ $X=43.58 $Y=3.15
-Rf82	d3#2	d3#3	7.483996	$mt1	$W=3e-07
-+ $X=42.885 $Y=3.895
-Rf83	d3#2	d3#4	7.298198	$mt1	$W=3.6e-07
-+ $X=43.4 $Y=2.4875
-Rf84	avC14#27	avC14#11	0.221532	$mt1	$W=3e-07
-+ $X=45.3695 $Y=4.625
-Rf86	avC15#23	avC15#24	0.429266	$mt1	$W=3e-07
-+ $X=45.8195 $Y=3.925
-Rf87	avC15#24	avC15#8	5.000000	$mt1	$W=4e-07
-+ $X=46.86 $Y=3.925
-Rf88	vin3#24	vin3#25	0.541266	$mt1	$W=3e-07
-+ $X=46.0595 $Y=3.025
-Rf90	avC21#2	avC21#9	5.317166	$mt1	$W=3e-07
-+ $X=49.46 $Y=2.57
-Rf91	avC21#9	avC21#10	0.260006	$mt1	$W=3e-07
-+ $X=49.07 $Y=3.6475
-Rf92	avC21#10	avC21#11	0.124212	$mt1	$W=6.5e-07
-+ $X=48.295 $Y=4.5875
-Rf93	avC21#11	avC21#12	7.441007	$mt1	$W=3e-07
-+ $X=47.34 $Y=5.175
-Rf94	avC21#9	avC21#6	5.363363	$mt1	$W=3e-07
-+ $X=49.91 $Y=3.295
-Rf95	avC21#10	avC21#14	3.741755	$mt1	$W=6.5e-07
-+ $X=48.295 $Y=3.1375
-Rf96	avC21#11	avC21#15	7.074633	$mt1	$W=7e-07
-+ $X=48.27 $Y=5.545
-Rf97	d4#1	d4#2	0.038816	$mt1	$W=4e-07
-+ $X=51.68 $Y=3.15
-Rf98	d4#2	d4#3	7.483996	$mt1	$W=3e-07
-+ $X=50.985 $Y=3.895
-Rf99	d4#2	d4#4	7.298198	$mt1	$W=3.6e-07
-+ $X=51.5 $Y=2.4875
-Rf100	vin1#34	vin1#18	0.221532	$mt1	$W=3e-07
-+ $X=53.4695 $Y=4.625
-Rf102	avC15#26	avC15#27	0.429266	$mt1	$W=3e-07
-+ $X=53.9195 $Y=3.925
-Rf103	avC15#27	avC15#11	5.000000	$mt1	$W=4e-07
-+ $X=54.96 $Y=3.925
-Rf104	vin3#27	vin3#28	0.541266	$mt1	$W=3e-07
-+ $X=54.1595 $Y=3.025
-Rf106	avC22#2	avC22#9	5.317166	$mt1	$W=3e-07
-+ $X=57.56 $Y=2.57
-Rf107	avC22#9	avC22#10	0.260006	$mt1	$W=3e-07
-+ $X=57.17 $Y=3.6475
-Rf108	avC22#10	avC22#11	0.124212	$mt1	$W=6.5e-07
-+ $X=56.395 $Y=4.5875
-Rf109	avC22#11	avC22#12	7.441007	$mt1	$W=3e-07
-+ $X=55.44 $Y=5.175
-Rf110	avC22#9	avC22#6	5.363363	$mt1	$W=3e-07
-+ $X=58.01 $Y=3.295
-Rf111	avC22#10	avC22#14	3.741755	$mt1	$W=6.5e-07
-+ $X=56.395 $Y=3.1375
-Rf112	avC22#11	avC22#15	7.074633	$mt1	$W=7e-07
-+ $X=56.37 $Y=5.545
-Rf113	d5#1	d5#2	0.038816	$mt1	$W=4e-07
-+ $X=59.78 $Y=3.15
-Rf114	d5#2	d5#3	7.483996	$mt1	$W=3e-07
-+ $X=59.085 $Y=3.895
-Rf115	d5#2	d5#4	7.298198	$mt1	$W=3.6e-07
-+ $X=59.6 $Y=2.4875
-Rf116	avC14#30	avC14#15	0.221532	$mt1	$W=3e-07
-+ $X=61.5695 $Y=4.625
-Rf118	vin2#30	vin2#31	0.429266	$mt1	$W=3e-07
-+ $X=62.0195 $Y=3.925
-Rf119	vin2#31	vin2#15	5.000000	$mt1	$W=4e-07
-+ $X=63.06 $Y=3.925
-Rf120	vin3#30	vin3#31	0.541266	$mt1	$W=3e-07
-+ $X=62.2595 $Y=3.025
-Rf122	avC23#2	avC23#9	5.317166	$mt1	$W=3e-07
-+ $X=65.66 $Y=2.57
-Rf123	avC23#9	avC23#10	0.260006	$mt1	$W=3e-07
-+ $X=65.27 $Y=3.6475
-Rf124	avC23#10	avC23#11	0.124212	$mt1	$W=6.5e-07
-+ $X=64.495 $Y=4.5875
-Rf125	avC23#11	avC23#12	7.441007	$mt1	$W=3e-07
-+ $X=63.54 $Y=5.175
-Rf126	avC23#9	avC23#6	5.363363	$mt1	$W=3e-07
-+ $X=66.11 $Y=3.295
-Rf127	avC23#10	avC23#14	3.741755	$mt1	$W=6.5e-07
-+ $X=64.495 $Y=3.1375
-Rf128	avC23#11	avC23#15	7.074633	$mt1	$W=7e-07
-+ $X=64.47 $Y=5.545
-Rf129	d6#1	d6#2	0.038816	$mt1	$W=4e-07
-+ $X=67.88 $Y=3.15
-Rf130	d6#2	d6#3	7.483996	$mt1	$W=3e-07
-+ $X=67.185 $Y=3.895
-Rf131	d6#2	d6#4	7.298198	$mt1	$W=3.6e-07
-+ $X=67.7 $Y=2.4875
-Rf132	vin1#37	vin1#22	0.221532	$mt1	$W=3e-07
-+ $X=69.6695 $Y=4.625
-Rf134	vin2#33	vin2#34	0.429266	$mt1	$W=3e-07
-+ $X=70.1195 $Y=3.925
-Rf135	vin2#34	vin2#18	5.000000	$mt1	$W=4e-07
-+ $X=71.16 $Y=3.925
-Rf136	vin3#33	vin3#34	0.541266	$mt1	$W=3e-07
-+ $X=70.3595 $Y=3.025
-Rf138	avC24#2	avC24#9	5.317166	$mt1	$W=3e-07
-+ $X=73.76 $Y=2.57
-Rf139	avC24#9	avC24#10	0.260006	$mt1	$W=3e-07
-+ $X=73.37 $Y=3.6475
-Rf140	avC24#10	avC24#11	0.124212	$mt1	$W=6.5e-07
-+ $X=72.595 $Y=4.5875
-Rf141	avC24#11	avC24#12	7.441007	$mt1	$W=3e-07
-+ $X=71.64 $Y=5.175
-Rf142	avC24#9	avC24#6	5.363363	$mt1	$W=3e-07
-+ $X=74.21 $Y=3.295
-Rf143	avC24#10	avC24#14	3.741755	$mt1	$W=6.5e-07
-+ $X=72.595 $Y=3.1375
-Rf144	avC24#11	avC24#15	7.074633	$mt1	$W=7e-07
-+ $X=72.57 $Y=5.545
-Rf145	d3	d3#5	0.092963	$mt1	$W=3e-07
-+ $X=78.85 $Y=4.71
-Rf146	d2	d2#5	0.406055	$mt1	$W=3e-07
-+ $X=78.145 $Y=5.2275
-Rf147	d4	d4#5	0.236833	$mt1	$W=3e-07
-+ $X=78.4175 $Y=2.7
-Rf148	d5	d5#5	0.261333	$mt1	$W=3e-07	$X=78.365 $Y=2
-Rf149	d1	d1#5	0.439278	$mt1	$W=3e-07
-+ $X=78.0675 $Y=6.305
-Rf150	d6	d6#5	0.802111	$mt1	$W=3e-07
-+ $X=77.29 $Y=1.35
-Rf151	d0	d0#5	0.883978	$mt1	$W=3e-07
-+ $X=77.165 $Y=6.905
-Rf152	d7	d7#1	1.178547	$mt1	$W=3e-07
-+ $X=76.43 $Y=0.965
-Rf153	d7#1	d7#2	7.485052	$mt1	$W=3e-07
-+ $X=75.285 $Y=3.895
-Rf154	d7#1	d7#3	7.299253	$mt1	$W=3.6e-07
-+ $X=75.8 $Y=2.5125
-Rf155	vdd#1	vdd#3	0.714741	$mt1	$W=3e-07
-+ $X=77.6905 $Y=7.8
-Rf156	vdd#3	vdd#4	0.033901	$mt1	$W=2.23e-06
-+ $X=74.85 $Y=5.92
-Rf157	vdd#3	vdd#5	7.208776	$mt1	$W=4e-07
-+ $X=75.58 $Y=5.3075
-Rf158	vdd#4	vdd#6	7.185653	$mt1	$W=4e-07
-+ $X=74.02 $Y=5.3075
-Rf159	vdd#4	vdd#8	0.239030	$mt1	$W=3e-07	$X=72.92 $Y=7.8
-Rf160	vdd#8	vdd#9	0.040668	$mt1	$W=1e-06
-+ $X=71.84 $Y=7.45
-Rf161	vdd#9	vdd#10	7.206649	$mt1	$W=4e-07
-+ $X=71.64 $Y=6.5375
-Rf162	vdd#9	vdd#11	0.064118	$mt1	$W=1e-06
-+ $X=71.1575 $Y=7.45
-Rf163	vdd#11	vdd#12	0.047729	$mt1	$W=1e-06
-+ $X=70.418 $Y=7.45
-Rf164	vdd#12	vdd#13	7.200694	$mt1	$W=4e-07
-+ $X=70.08 $Y=6.5375
-Rf165	vdd#12	vdd#15	0.531924	$mt1	$W=3e-07	$X=69.08 $Y=7.8
-Rf166	vdd#15	vdd#16	0.033901	$mt1	$W=2.23e-06
-+ $X=66.75 $Y=5.92
-Rf167	vdd#15	vdd#17	7.208776	$mt1	$W=4e-07
-+ $X=67.48 $Y=5.3075
-Rf168	vdd#16	vdd#18	7.205587	$mt1	$W=4e-07
-+ $X=65.92 $Y=5.3075
-Rf169	vdd#16	vdd#20	0.273963	$mt1	$W=3e-07	$X=64.82 $Y=7.8
-Rf170	vdd#20	vdd#21	0.040668	$mt1	$W=1e-06
-+ $X=63.74 $Y=7.45
-Rf171	vdd#21	vdd#22	7.206649	$mt1	$W=4e-07
-+ $X=63.54 $Y=6.5375
-Rf172	vdd#21	vdd#23	0.064118	$mt1	$W=1e-06
-+ $X=63.0575 $Y=7.45
-Rf173	vdd#23	vdd#24	0.047729	$mt1	$W=1e-06
-+ $X=62.318 $Y=7.45
-Rf174	vdd#24	vdd#25	7.200694	$mt1	$W=4e-07
-+ $X=61.98 $Y=6.5375
-Rf175	vdd#24	vdd#27	0.531924	$mt1	$W=3e-07	$X=60.98 $Y=7.8
-Rf176	vdd#27	vdd#28	0.033901	$mt1	$W=2.23e-06
-+ $X=58.65 $Y=5.92
-Rf177	vdd#27	vdd#29	7.208776	$mt1	$W=4e-07
-+ $X=59.38 $Y=5.3075
-Rf178	vdd#28	vdd#30	7.205587	$mt1	$W=4e-07
-+ $X=57.82 $Y=5.3075
-Rf179	vdd#28	vdd#32	0.273963	$mt1	$W=3e-07	$X=56.72 $Y=7.8
-Rf180	vdd#32	vdd#33	0.040668	$mt1	$W=1e-06
-+ $X=55.64 $Y=7.45
-Rf181	vdd#33	vdd#34	7.206649	$mt1	$W=4e-07
-+ $X=55.44 $Y=6.5375
-Rf182	vdd#33	vdd#35	0.064118	$mt1	$W=1e-06
-+ $X=54.9575 $Y=7.45
-Rf183	vdd#35	vdd#36	0.047729	$mt1	$W=1e-06
-+ $X=54.218 $Y=7.45
-Rf184	vdd#36	vdd#37	7.200694	$mt1	$W=4e-07
-+ $X=53.88 $Y=6.5375
-Rf185	vdd#36	vdd#39	0.496991	$mt1	$W=3e-07	$X=52.88 $Y=7.8
-Rf186	vdd#39	vdd#40	7.190984	$mt1	$W=4e-07
-+ $X=51.28 $Y=5.3075
-Rf187	vdd#39	vdd#41	0.033901	$mt1	$W=2.23e-06
-+ $X=50.55 $Y=6.835
-Rf188	vdd#41	vdd#42	7.185653	$mt1	$W=4e-07
-+ $X=49.72 $Y=5.3075
-Rf189	vdd#41	vdd#44	0.239030	$mt1	$W=3e-07	$X=48.62 $Y=7.8
-Rf190	vdd#44	vdd#45	0.040668	$mt1	$W=1e-06
-+ $X=47.54 $Y=7.45
-Rf191	vdd#45	vdd#46	7.206649	$mt1	$W=4e-07
-+ $X=47.34 $Y=6.5375
-Rf192	vdd#45	vdd#47	0.064118	$mt1	$W=1e-06
-+ $X=46.8575 $Y=7.45
-Rf193	vdd#47	vdd#48	0.047729	$mt1	$W=1e-06
-+ $X=46.118 $Y=7.45
-Rf194	vdd#48	vdd#49	7.200694	$mt1	$W=4e-07
-+ $X=45.78 $Y=6.5375
-Rf195	vdd#48	vdd#51	0.531924	$mt1	$W=3e-07	$X=44.78 $Y=7.8
-Rf196	vdd#51	vdd#52	0.033901	$mt1	$W=2.23e-06
-+ $X=42.45 $Y=5.92
-Rf197	vdd#51	vdd#53	7.208776	$mt1	$W=4e-07
-+ $X=43.18 $Y=5.3075
-Rf198	vdd#52	vdd#54	7.205587	$mt1	$W=4e-07
-+ $X=41.62 $Y=5.3075
-Rf199	vdd#52	vdd#56	0.303437	$mt1	$W=3e-07	$X=40.52 $Y=7.8
-Rf200	vdd#56	vdd	0.023100	$mt1	$W=1e-06
-+ $X=39.586 $Y=7.45
-Rf201	vdd	vdd#57	0.017568	$mt1	$W=1e-06
-+ $X=39.47 $Y=7.45
-Rf202	vdd#57	vdd#58	7.206649	$mt1	$W=4e-07
-+ $X=39.24 $Y=6.5375
-Rf203	vdd#57	vdd#59	0.064118	$mt1	$W=1e-06
-+ $X=38.7575 $Y=7.45
-Rf204	vdd#59	vdd#60	0.047729	$mt1	$W=1e-06
-+ $X=38.018 $Y=7.45
-Rf205	vdd#60	vdd#61	7.200694	$mt1	$W=4e-07
-+ $X=37.68 $Y=6.5375
-Rf206	vdd#60	vdd#63	0.531924	$mt1	$W=3e-07	$X=36.68 $Y=7.8
-Rf207	vdd#63	vdd#64	0.033901	$mt1	$W=2.23e-06
-+ $X=34.35 $Y=5.92
-Rf208	vdd#63	vdd#65	7.208776	$mt1	$W=4e-07
-+ $X=35.08 $Y=5.3075
-Rf209	vdd#64	vdd#66	7.205587	$mt1	$W=4e-07
-+ $X=33.52 $Y=5.3075
-Rf210	vdd#64	vdd#68	0.273963	$mt1	$W=3e-07	$X=32.42 $Y=7.8
-Rf211	vdd#68	vdd#69	0.040668	$mt1	$W=1e-06
-+ $X=31.34 $Y=7.45
-Rf212	vdd#69	vdd#70	7.206649	$mt1	$W=4e-07
-+ $X=31.14 $Y=6.5375
-Rf213	vdd#69	vdd#71	0.064118	$mt1	$W=1e-06
-+ $X=30.6575 $Y=7.45
-Rf214	vdd#71	vdd#72	0.047729	$mt1	$W=1e-06
-+ $X=29.918 $Y=7.45
-Rf215	vdd#72	vdd#73	7.200694	$mt1	$W=4e-07
-+ $X=29.58 $Y=6.5375
-Rf216	vdd#72	vdd#75	0.531924	$mt1	$W=3e-07	$X=28.58 $Y=7.8
-Rf217	vdd#75	vdd#76	0.033901	$mt1	$W=2.23e-06
-+ $X=26.25 $Y=5.92
-Rf218	vdd#75	vdd#77	7.208776	$mt1	$W=4e-07
-+ $X=26.98 $Y=5.3075
-Rf219	vdd#76	vdd#78	7.205587	$mt1	$W=4e-07
-+ $X=25.42 $Y=5.3075
-Rf220	vdd#76	vdd#80	0.273963	$mt1	$W=3e-07	$X=24.32 $Y=7.8
-Rf221	vdd#80	vdd#81	0.040668	$mt1	$W=1e-06
-+ $X=23.24 $Y=7.45
-Rf222	vdd#81	vdd#82	7.206649	$mt1	$W=4e-07
-+ $X=23.04 $Y=6.5375
-Rf223	vdd#81	vdd#83	0.064118	$mt1	$W=1e-06
-+ $X=22.5575 $Y=7.45
-Rf224	vdd#83	vdd#84	0.047729	$mt1	$W=1e-06
-+ $X=21.818 $Y=7.45
-Rf225	vdd#84	vdd#85	7.200694	$mt1	$W=4e-07
-+ $X=21.48 $Y=6.5375
-Rf226	vdd#84	vdd#87	0.531924	$mt1	$W=3e-07	$X=20.48 $Y=7.8
-Rf227	vdd#87	vdd#88	0.033901	$mt1	$W=2.23e-06
-+ $X=18.15 $Y=5.92
-Rf228	vdd#87	vdd#89	7.208776	$mt1	$W=4e-07
-+ $X=18.88 $Y=5.3075
-Rf229	vdd#88	vdd#90	7.205587	$mt1	$W=4e-07
-+ $X=17.32 $Y=5.3075
-Rf230	vdd#88	vdd#92	0.273963	$mt1	$W=3e-07	$X=16.22 $Y=7.8
-Rf231	vdd#92	vdd#93	0.040668	$mt1	$W=1e-06
-+ $X=15.14 $Y=7.45
-Rf232	vdd#93	vdd#94	7.206649	$mt1	$W=4e-07
-+ $X=14.94 $Y=6.5375
-Rf233	vdd#93	vdd#95	0.064118	$mt1	$W=1e-06
-+ $X=14.4575 $Y=7.45
-Rf234	vdd#95	vdd#96	0.047729	$mt1	$W=1e-06
-+ $X=13.718 $Y=7.45
-Rf235	vdd#96	vdd#97	7.200694	$mt1	$W=4e-07
-+ $X=13.38 $Y=6.5375
-Rf236	vdd#96	vdd#99	0.531924	$mt1	$W=3e-07	$X=12.38 $Y=7.8
-Rf237	vdd#99	vdd#100	0.033901	$mt1	$W=2.23e-06
-+ $X=10.05 $Y=5.92
-Rf238	vdd#99	vdd#101	7.208776	$mt1	$W=4e-07
-+ $X=10.78 $Y=5.3075
-Rf239	vdd#100	vdd#102	7.205587	$mt1	$W=4e-07
-+ $X=9.22 $Y=5.3075
-Rf240	vdd#100	vdd#104	0.443520	$mt1	$W=3e-07
-+ $X=7.92 $Y=7.8
-Rf241	vdd#104	vdd#105	0.033901	$mt1	$W=2.23e-06
-+ $X=5.89 $Y=5.92
-Rf242	vdd#104	vdd#106	7.208776	$mt1	$W=4e-07
-+ $X=6.62 $Y=5.3075
-Rf243	vdd#105	vdd#107	7.205587	$mt1	$W=4e-07
-+ $X=5.06 $Y=5.3075
-Rf244	vdd#105	vdd#109	0.443520	$mt1	$W=3e-07
-+ $X=3.76 $Y=7.8
-Rf245	vdd#109	vdd#110	0.033901	$mt1	$W=2.23e-06
-+ $X=1.73 $Y=5.92
-Rf246	vdd#109	vdd#111	7.208776	$mt1	$W=4e-07
-+ $X=2.46 $Y=5.3075
-Rf247	vdd#110	vdd#112	7.192102	$mt1	$W=4e-07
-+ $X=0.9 $Y=5.3075
-Rf248	vdd#2	vdd#3	7.000000	$mt1	$W=3e-07
-+ $X=75.39 $Y=5.92
-Rf249	vdd#2	vdd#4	3.500000	$mt1	$W=2.23e-06
-+ $X=74.31 $Y=5.92
-Rf250	vdd#7	vdd#8	7.000000	$mt1	$W=3e-07
-+ $X=72.23 $Y=7.15
-Rf251	vdd#7	vdd#11	2.333333	$mt1	$W=1e-06
-+ $X=70.715 $Y=7.15
-Rf252	vdd#14	vdd#15	7.000000	$mt1	$W=3e-07
-+ $X=67.29 $Y=5.92
-Rf253	vdd#14	vdd#16	3.500000	$mt1	$W=2.23e-06
-+ $X=66.21 $Y=5.92
-Rf254	vdd#19	vdd#20	7.000000	$mt1	$W=3e-07
-+ $X=64.13 $Y=7.15
-Rf255	vdd#19	vdd#23	2.333333	$mt1	$W=1e-06
-+ $X=62.615 $Y=7.15
-Rf256	vdd#26	vdd#27	7.000000	$mt1	$W=3e-07
-+ $X=59.19 $Y=5.92
-Rf257	vdd#26	vdd#28	3.500000	$mt1	$W=2.23e-06
-+ $X=58.11 $Y=5.92
-Rf258	vdd#31	vdd#32	7.000000	$mt1	$W=3e-07
-+ $X=56.03 $Y=7.15
-Rf259	vdd#31	vdd#35	2.333333	$mt1	$W=1e-06
-+ $X=54.515 $Y=7.15
-Rf260	vdd#38	vdd#39	7.000000	$mt1	$W=3e-07
-+ $X=51.09 $Y=5.92
-Rf261	vdd#38	vdd#41	3.500000	$mt1	$W=2.23e-06
-+ $X=50.01 $Y=5.92
-Rf262	vdd#43	vdd#44	7.000000	$mt1	$W=3e-07
-+ $X=47.93 $Y=7.15
-Rf263	vdd#43	vdd#47	2.333333	$mt1	$W=1e-06
-+ $X=46.415 $Y=7.15
-Rf264	vdd#50	vdd#51	7.000000	$mt1	$W=3e-07
-+ $X=42.99 $Y=5.92
-Rf265	vdd#50	vdd#52	3.500000	$mt1	$W=2.23e-06
-+ $X=41.91 $Y=5.92
-Rf266	vdd#55	vdd#56	7.000000	$mt1	$W=3e-07
-+ $X=39.83 $Y=7.15
-Rf267	vdd#55	vdd#59	2.333333	$mt1	$W=1e-06
-+ $X=38.315 $Y=7.15
-Rf268	vdd#62	vdd#63	7.000000	$mt1	$W=3e-07
-+ $X=34.89 $Y=5.92
-Rf269	vdd#62	vdd#64	3.500000	$mt1	$W=2.23e-06
-+ $X=33.81 $Y=5.92
-Rf270	vdd#67	vdd#68	7.000000	$mt1	$W=3e-07
-+ $X=31.73 $Y=7.15
-Rf271	vdd#67	vdd#71	2.333333	$mt1	$W=1e-06
-+ $X=30.215 $Y=7.15
-Rf272	vdd#74	vdd#75	7.000000	$mt1	$W=3e-07
-+ $X=26.79 $Y=5.92
-Rf273	vdd#74	vdd#76	3.500000	$mt1	$W=2.23e-06
-+ $X=25.71 $Y=5.92
-Rf274	vdd#79	vdd#80	7.000000	$mt1	$W=3e-07
-+ $X=23.63 $Y=7.15
-Rf275	vdd#79	vdd#83	2.333333	$mt1	$W=1e-06
-+ $X=22.115 $Y=7.15
-Rf276	vdd#86	vdd#87	7.000000	$mt1	$W=3e-07
-+ $X=18.69 $Y=5.92
-Rf277	vdd#86	vdd#88	3.500000	$mt1	$W=2.23e-06
-+ $X=17.61 $Y=5.92
-Rf278	vdd#91	vdd#92	7.000000	$mt1	$W=3e-07
-+ $X=15.53 $Y=7.15
-Rf279	vdd#91	vdd#95	2.333333	$mt1	$W=1e-06
-+ $X=14.015 $Y=7.15
-Rf280	vdd#98	vdd#99	7.000000	$mt1	$W=3e-07
-+ $X=10.59 $Y=5.92
-Rf281	vdd#98	vdd#100	3.500000	$mt1	$W=2.23e-06
-+ $X=9.51 $Y=5.92
-Rf282	vdd#103	vdd#104	7.000000	$mt1	$W=3e-07
-+ $X=6.43 $Y=5.92
-Rf283	vdd#103	vdd#105	3.500000	$mt1	$W=2.23e-06
-+ $X=5.35 $Y=5.92
-Rf284	vdd#108	vdd#109	7.000000	$mt1	$W=3e-07
-+ $X=2.27 $Y=5.92
-Rf285	vdd#108	vdd#110	3.500000	$mt1	$W=2.23e-06
-+ $X=1.19 $Y=5.92
-Rf286	gnd#1	gnd#2	0.999146	$mt1	$W=3e-07
-+ $X=77.2405 $Y=0.15
-Rf287	gnd#2	gnd#4	0.657754	$mt1	$W=3e-07
-+ $X=72.92 $Y=0.15
-Rf288	gnd#4	gnd#5	0.141000	$mt1	$W=7e-07
-+ $X=70.9505 $Y=0.35
-Rf289	gnd#5	gnd#6	0.821088	$mt1	$W=3e-07
-+ $X=68.63 $Y=0.15
-Rf290	gnd#6	gnd#8	0.657754	$mt1	$W=3e-07
-+ $X=64.82 $Y=0.15
-Rf291	gnd#8	gnd#9	0.141000	$mt1	$W=7e-07
-+ $X=62.8505 $Y=0.35
-Rf292	gnd#9	gnd#10	0.821088	$mt1	$W=3e-07
-+ $X=60.53 $Y=0.15
-Rf293	gnd#10	gnd#12	0.657754	$mt1	$W=3e-07
-+ $X=56.72 $Y=0.15
-Rf294	gnd#12	gnd#13	0.141000	$mt1	$W=7e-07
-+ $X=54.7505 $Y=0.35
-Rf295	gnd#13	gnd#14	0.821088	$mt1	$W=3e-07
-+ $X=52.43 $Y=0.15
-Rf296	gnd#14	gnd#16	0.657754	$mt1	$W=3e-07
-+ $X=48.62 $Y=0.15
-Rf297	gnd#16	gnd#17	0.141000	$mt1	$W=7e-07
-+ $X=46.6505 $Y=0.35
-Rf298	gnd#17	gnd#18	0.821088	$mt1	$W=3e-07
-+ $X=44.33 $Y=0.15
-Rf299	gnd#18	gnd	0.633254	$mt1	$W=3e-07
-+ $X=40.52 $Y=0.15
-Rf300	gnd	gnd#20	0.024500	$mt1	$W=7e-07
-+ $X=39.4575 $Y=0.35
-Rf301	gnd#20	gnd#21	0.141000	$mt1	$W=7e-07
-+ $X=38.5505 $Y=0.35
-Rf302	gnd#21	gnd#22	0.821088	$mt1	$W=3e-07
-+ $X=36.23 $Y=0.15
-Rf303	gnd#22	gnd#24	0.657754	$mt1	$W=3e-07
-+ $X=32.42 $Y=0.15
-Rf304	gnd#24	gnd#25	0.141000	$mt1	$W=7e-07
-+ $X=30.4505 $Y=0.35
-Rf305	gnd#25	gnd#26	0.821088	$mt1	$W=3e-07
-+ $X=28.13 $Y=0.15
-Rf306	gnd#26	gnd#28	0.657754	$mt1	$W=3e-07
-+ $X=24.32 $Y=0.15
-Rf307	gnd#28	gnd#29	0.141000	$mt1	$W=7e-07
-+ $X=22.3505 $Y=0.35
-Rf308	gnd#29	gnd#30	0.821088	$mt1	$W=3e-07
-+ $X=20.03 $Y=0.15
-Rf309	gnd#30	gnd#32	0.657754	$mt1	$W=3e-07
-+ $X=16.22 $Y=0.15
-Rf310	gnd#32	gnd#33	0.141000	$mt1	$W=7e-07
-+ $X=14.2505 $Y=0.35
-Rf311	gnd#33	gnd#34	0.821088	$mt1	$W=3e-07
-+ $X=11.93 $Y=0.15
-Rf312	gnd#34	gnd#35	0.939191	$mt1	$W=3e-07	$X=7.77 $Y=0.15
-Rf313	gnd#35	gnd#36	0.939191	$mt1	$W=3e-07	$X=3.61 $Y=0.15
-Rf314	gnd#36	gnd#37	0.341262	$mt1	$W=3e-07	$X=0.35 $Y=0.15
-Rf315	gnd#2	gnd#39	0.008455	$mt1	$W=1.66e-06
-+ $X=74.65 $Y=0.32
-Rf317	gnd#39	gnd#41	7.199151	$mt1	$W=4e-07
-+ $X=74.02 $Y=1.1125
-Rf318	gnd#5	gnd#42	3.738514	$mt1	$W=4e-07
-+ $X=70.08 $Y=1.0625
-Rf319	gnd#6	gnd#44	0.008455	$mt1	$W=1.66e-06
-+ $X=66.55 $Y=0.32
-Rf321	gnd#44	gnd#46	7.199151	$mt1	$W=4e-07
-+ $X=65.92 $Y=1.1125
-Rf322	gnd#9	gnd#47	3.738514	$mt1	$W=4e-07
-+ $X=61.98 $Y=1.0625
-Rf323	gnd#10	gnd#49	0.008455	$mt1	$W=1.66e-06
-+ $X=58.45 $Y=0.32
-Rf325	gnd#49	gnd#51	7.199151	$mt1	$W=4e-07
-+ $X=57.82 $Y=1.1125
-Rf326	gnd#13	gnd#52	3.738514	$mt1	$W=4e-07
-+ $X=53.88 $Y=1.0625
-Rf327	gnd#14	gnd#54	0.008455	$mt1	$W=1.66e-06
-+ $X=50.35 $Y=0.32
-Rf329	gnd#54	gnd#56	7.199151	$mt1	$W=4e-07
-+ $X=49.72 $Y=1.1125
-Rf330	gnd#17	gnd#57	3.738514	$mt1	$W=4e-07
-+ $X=45.78 $Y=1.0625
-Rf331	gnd#18	gnd#59	0.008455	$mt1	$W=1.66e-06
-+ $X=42.25 $Y=0.32
-Rf333	gnd#59	gnd#61	7.199151	$mt1	$W=4e-07
-+ $X=41.62 $Y=1.1125
-Rf334	gnd#21	gnd#62	3.738514	$mt1	$W=4e-07
-+ $X=37.68 $Y=1.0625
-Rf335	gnd#22	gnd#64	0.008455	$mt1	$W=1.66e-06
-+ $X=34.15 $Y=0.32
-Rf337	gnd#64	gnd#66	7.199151	$mt1	$W=4e-07
-+ $X=33.52 $Y=1.1125
-Rf338	gnd#25	gnd#67	3.738514	$mt1	$W=4e-07
-+ $X=29.58 $Y=1.0625
-Rf339	gnd#26	gnd#69	0.008455	$mt1	$W=1.66e-06
-+ $X=26.05 $Y=0.32
-Rf341	gnd#69	gnd#71	7.199151	$mt1	$W=4e-07
-+ $X=25.42 $Y=1.1125
-Rf342	gnd#29	gnd#72	3.738514	$mt1	$W=4e-07
-+ $X=21.48 $Y=1.0625
-Rf343	gnd#30	gnd#74	0.008455	$mt1	$W=1.66e-06
-+ $X=17.95 $Y=0.32
-Rf345	gnd#74	gnd#76	7.199151	$mt1	$W=4e-07
-+ $X=17.32 $Y=1.1125
-Rf346	gnd#33	gnd#77	3.738514	$mt1	$W=4e-07
-+ $X=13.38 $Y=1.0625
-Rf347	gnd#34	gnd#79	0.008455	$mt1	$W=1.66e-06	$X=9.85 $Y=0.32
-Rf349	gnd#79	gnd#81	7.199151	$mt1	$W=4e-07
-+ $X=9.22 $Y=1.1125
-Rf350	gnd#35	gnd#83	0.008455	$mt1	$W=1.66e-06	$X=5.69 $Y=0.32
-Rf352	gnd#83	gnd#85	7.199151	$mt1	$W=4e-07
-+ $X=5.06 $Y=1.1125
-Rf353	gnd#36	gnd#87	0.008455	$mt1	$W=1.66e-06	$X=1.53 $Y=0.32
-Rf355	gnd#87	gnd#89	7.199151	$mt1	$W=4e-07
-+ $X=0.9 $Y=1.1125
-Rf356	gnd#3	gnd#4	7.000000	$mt1	$W=3e-07
-+ $X=71.655 $Y=0.5
-Rf357	gnd#3	gnd#5	7.000000	$mt1	$W=7e-07
-+ $X=70.245 $Y=0.5
-Rf358	gnd#7	gnd#8	7.000000	$mt1	$W=3e-07
-+ $X=63.555 $Y=0.5
-Rf359	gnd#7	gnd#9	7.000000	$mt1	$W=7e-07
-+ $X=62.145 $Y=0.5
-Rf360	gnd#11	gnd#12	7.000000	$mt1	$W=3e-07
-+ $X=55.455 $Y=0.5
-Rf361	gnd#11	gnd#13	7.000000	$mt1	$W=7e-07
-+ $X=54.045 $Y=0.5
-Rf362	gnd#15	gnd#16	7.000000	$mt1	$W=3e-07
-+ $X=47.355 $Y=0.5
-Rf363	gnd#15	gnd#17	7.000000	$mt1	$W=7e-07
-+ $X=45.945 $Y=0.5
-Rf364	gnd#19	gnd#20	7.000000	$mt1	$W=7e-07
-+ $X=39.255 $Y=0.5
-Rf365	gnd#19	gnd#21	7.000000	$mt1	$W=7e-07
-+ $X=37.845 $Y=0.5
-Rf366	gnd#23	gnd#24	7.000000	$mt1	$W=3e-07
-+ $X=31.155 $Y=0.5
-Rf367	gnd#23	gnd#25	7.000000	$mt1	$W=7e-07
-+ $X=29.745 $Y=0.5
-Rf368	gnd#27	gnd#28	7.000000	$mt1	$W=3e-07
-+ $X=23.055 $Y=0.5
-Rf369	gnd#27	gnd#29	7.000000	$mt1	$W=7e-07
-+ $X=21.645 $Y=0.5
-Rf370	gnd#31	gnd#32	7.000000	$mt1	$W=3e-07
-+ $X=14.955 $Y=0.5
-Rf371	gnd#31	gnd#33	7.000000	$mt1	$W=7e-07
-+ $X=13.545 $Y=0.5
-Rf372	gnd#38	gnd#39	7.000000	$mt1	$W=1.66e-06
-+ $X=75.115 $Y=0.5
-Rf373	gnd#38	gnd#39	7.000000	$mt1	$W=1.66e-06
-+ $X=74.185 $Y=0.5
-Rf374	gnd#43	gnd#44	7.000000	$mt1	$W=1.66e-06
-+ $X=67.015 $Y=0.5
-Rf375	gnd#43	gnd#44	7.000000	$mt1	$W=1.66e-06
-+ $X=66.085 $Y=0.5
-Rf376	gnd#48	gnd#49	7.000000	$mt1	$W=1.66e-06
-+ $X=58.915 $Y=0.5
-Rf377	gnd#48	gnd#49	7.000000	$mt1	$W=1.66e-06
-+ $X=57.985 $Y=0.5
-Rf378	gnd#53	gnd#54	7.000000	$mt1	$W=1.66e-06
-+ $X=50.815 $Y=0.5
-Rf379	gnd#53	gnd#54	7.000000	$mt1	$W=1.66e-06
-+ $X=49.885 $Y=0.5
-Rf380	gnd#58	gnd#59	7.000000	$mt1	$W=1.66e-06
-+ $X=42.715 $Y=0.5
-Rf381	gnd#58	gnd#59	7.000000	$mt1	$W=1.66e-06
-+ $X=41.785 $Y=0.5
-Rf382	gnd#63	gnd#64	7.000000	$mt1	$W=1.66e-06
-+ $X=34.615 $Y=0.5
-Rf383	gnd#63	gnd#64	7.000000	$mt1	$W=1.66e-06
-+ $X=33.685 $Y=0.5
-Rf384	gnd#68	gnd#69	7.000000	$mt1	$W=1.66e-06
-+ $X=26.515 $Y=0.5
-Rf385	gnd#68	gnd#69	7.000000	$mt1	$W=1.66e-06
-+ $X=25.585 $Y=0.5
-Rf386	gnd#73	gnd#74	7.000000	$mt1	$W=1.66e-06
-+ $X=18.415 $Y=0.5
-Rf387	gnd#73	gnd#74	7.000000	$mt1	$W=1.66e-06
-+ $X=17.485 $Y=0.5
-Rf388	gnd#78	gnd#79	7.000000	$mt1	$W=1.66e-06
-+ $X=10.315 $Y=0.5
-Rf389	gnd#78	gnd#79	7.000000	$mt1	$W=1.66e-06	$X=9.385 $Y=0.5
-Rf390	gnd#82	gnd#83	7.000000	$mt1	$W=1.66e-06	$X=6.155 $Y=0.5
-Rf391	gnd#82	gnd#83	7.000000	$mt1	$W=1.66e-06	$X=5.225 $Y=0.5
-Rf392	gnd#86	gnd#87	7.000000	$mt1	$W=1.66e-06	$X=1.995 $Y=0.5
-Rf393	gnd#86	gnd#87	7.000000	$mt1	$W=1.66e-06	$X=1.065 $Y=0.5
-Rf402	avC16#2	avC16#18	5.000000	$mt1	$W=4e-08
-+ $X=14.94 $Y=3.025
-Rf407	avC16#5	avC16#21	5.000000	$mt1	$W=4e-08
-+ $X=23.04 $Y=3.025
-Rf412	avC16#8	avC16#24	5.000000	$mt1	$W=4e-08
-+ $X=31.14 $Y=3.025
-Rf417	avC16#11	avC16#27	5.000000	$mt1	$W=4e-08
-+ $X=39.24 $Y=3.025
-Rf422	vin3#9	vin3#25	5.000000	$mt1	$W=4e-08
-+ $X=47.34 $Y=3.025
-Rf427	vin3#12	vin3#28	5.000000	$mt1	$W=4e-08
-+ $X=55.44 $Y=3.025
-Rf432	vin3#15	vin3#31	5.000000	$mt1	$W=4e-08
-+ $X=63.54 $Y=3.025
-Rf437	vin3#18	vin3#34	5.000000	$mt1	$W=4e-08
-+ $X=71.64 $Y=3.025
-Rg1	vin1#1	vin1#2	68.423393	$poly	$W=1.8e-07
-+ $X=1.29 $Y=3.6105
-Rg3	vin1#2	vin1#4	19.673395	$poly	$W=1.8e-07
-+ $X=1.29 $Y=2.225
-Rg4	vin1#5	vin1#6	37.440689	$poly	$W=1.8e-07
-+ $X=2.07 $Y=3.9205
-Rg5	vin1#6	vin1#7	40.428810	$poly	$W=1.8e-07
-+ $X=1.77 $Y=2.535
-Rg6	vin2#1	vin2#2	68.423393	$poly	$W=1.8e-07
-+ $X=5.45 $Y=3.6105
-Rg7	vin2#2	vin2#3	5.000000	$poly	$W=6e-07
-+ $X=5.45 $Y=2.625
-Rg8	vin2#2	vin2#4	19.673395	$poly	$W=1.8e-07
-+ $X=5.45 $Y=2.225
-Rg9	vin2#5	vin2#6	37.440689	$poly	$W=1.8e-07
-+ $X=6.23 $Y=3.9205
-Rg10	vin2#6	vin2#7	40.428810	$poly	$W=1.8e-07
-+ $X=5.93 $Y=2.535
-Rg11	vin3#1	vin3#2	68.423393	$poly	$W=1.8e-07
-+ $X=9.61 $Y=3.6105
-Rg12	vin3#2	vin3#3	5.000000	$poly	$W=6e-07
-+ $X=9.61 $Y=2.625
-Rg13	vin3#2	vin3#4	19.673395	$poly	$W=1.8e-07
-+ $X=9.61 $Y=2.225
-Rg14	vin3#5	vin3#6	37.440689	$poly	$W=1.8e-07
-+ $X=10.39 $Y=3.9205
-Rg15	vin3#6	vin3#7	40.428810	$poly	$W=1.8e-07
-+ $X=10.09 $Y=2.535
-Rg16	avC14	avC14#2	38.423393	$poly	$W=1.8e-07
-+ $X=13.77 $Y=5.2005
-Rg17	avC14#2	avC14#3	5.000000	$poly	$W=6e-07
-+ $X=13.77 $Y=4.575
-Rg18	avC14#2	avC14#4	84.256729	$poly	$W=1.8e-07
-+ $X=13.77 $Y=3.4
-Rg19	avC15	avC15#2	60.357357	$poly	$W=1.8e-07
-+ $X=14.55 $Y=4.8755
-Rg20	avC15#2	avC15#3	52.095482	$poly	$W=1.8e-07
-+ $X=14.25 $Y=3.075
-Rg21	avC16	avC16#2	100.040131	$poly	$W=1.8e-07
-+ $X=15.33 $Y=4.4255
-Rg22	avC16#2	avC16#3	15.033978	$poly	$W=1.8e-07
-+ $X=14.73 $Y=2.625
-Rg23	avC17	avC17#2	68.423393	$poly	$W=1.8e-07
-+ $X=17.71 $Y=3.6105
-Rg25	avC17#2	avC17#4	19.673395	$poly	$W=1.8e-07
-+ $X=17.71 $Y=2.225
-Rg26	avC17#5	avC17#6	37.440689	$poly	$W=1.8e-07
-+ $X=18.49 $Y=3.9205
-Rg27	avC17#6	avC17#7	40.428810	$poly	$W=1.8e-07
-+ $X=18.19 $Y=2.535
-Rg28	vin1#8	vin1#9	38.423393	$poly	$W=1.8e-07
-+ $X=21.87 $Y=5.2005
-Rg29	vin1#9	vin1#10	5.000000	$poly	$W=6e-07
-+ $X=21.87 $Y=4.575
-Rg30	vin1#9	vin1#11	84.256729	$poly	$W=1.8e-07
-+ $X=21.87 $Y=3.4
-Rg31	avC15#4	avC15#5	60.357357	$poly	$W=1.8e-07
-+ $X=22.65 $Y=4.8755
-Rg32	avC15#5	avC15#6	52.095482	$poly	$W=1.8e-07
-+ $X=22.35 $Y=3.075
-Rg33	avC16#4	avC16#5	100.040131	$poly	$W=1.8e-07
-+ $X=23.43 $Y=4.4255
-Rg34	avC16#5	avC16#6	15.033978	$poly	$W=1.8e-07
-+ $X=22.83 $Y=2.625
-Rg35	avC18	avC18#2	68.423393	$poly	$W=1.8e-07
-+ $X=25.81 $Y=3.6105
-Rg37	avC18#2	avC18#4	19.673395	$poly	$W=1.8e-07
-+ $X=25.81 $Y=2.225
-Rg38	avC18#5	avC18#6	37.440689	$poly	$W=1.8e-07
-+ $X=26.59 $Y=3.9205
-Rg39	avC18#6	avC18#7	40.428810	$poly	$W=1.8e-07
-+ $X=26.29 $Y=2.535
-Rg40	avC14#5	avC14#6	38.423393	$poly	$W=1.8e-07
-+ $X=29.97 $Y=5.2005
-Rg41	avC14#6	avC14#7	5.000000	$poly	$W=6e-07
-+ $X=29.97 $Y=4.575
-Rg42	avC14#6	avC14#8	84.256729	$poly	$W=1.8e-07
-+ $X=29.97 $Y=3.4
-Rg43	vin2#8	vin2#9	60.357357	$poly	$W=1.8e-07
-+ $X=30.75 $Y=4.8755
-Rg44	vin2#9	vin2#10	52.095482	$poly	$W=1.8e-07
-+ $X=30.45 $Y=3.075
-Rg45	avC16#7	avC16#8	100.040131	$poly	$W=1.8e-07
-+ $X=31.53 $Y=4.4255
-Rg46	avC16#8	avC16#9	15.033978	$poly	$W=1.8e-07
-+ $X=30.93 $Y=2.625
-Rg47	avC19	avC19#2	68.423393	$poly	$W=1.8e-07
-+ $X=33.91 $Y=3.6105
-Rg49	avC19#2	avC19#4	19.673395	$poly	$W=1.8e-07
-+ $X=33.91 $Y=2.225
-Rg50	avC19#5	avC19#6	37.440689	$poly	$W=1.8e-07
-+ $X=34.69 $Y=3.9205
-Rg51	avC19#6	avC19#7	40.428810	$poly	$W=1.8e-07
-+ $X=34.39 $Y=2.535
-Rg52	vin1#12	vin1#13	38.423393	$poly	$W=1.8e-07
-+ $X=38.07 $Y=5.2005
-Rg53	vin1#13	vin1#14	5.000000	$poly	$W=6e-07
-+ $X=38.07 $Y=4.575
-Rg54	vin1#13	vin1#15	84.256729	$poly	$W=1.8e-07
-+ $X=38.07 $Y=3.4
-Rg55	vin2#11	vin2#12	60.357357	$poly	$W=1.8e-07
-+ $X=38.85 $Y=4.8755
-Rg56	vin2#12	vin2#13	52.095482	$poly	$W=1.8e-07
-+ $X=38.55 $Y=3.075
-Rg57	avC16#10	avC16#11	100.040131	$poly	$W=1.8e-07
-+ $X=39.63 $Y=4.4255
-Rg58	avC16#11	avC16#12	15.033978	$poly	$W=1.8e-07
-+ $X=39.03 $Y=2.625
-Rg59	avC20	avC20#2	68.423393	$poly	$W=1.8e-07
-+ $X=42.01 $Y=3.6105
-Rg61	avC20#2	avC20#4	19.673395	$poly	$W=1.8e-07
-+ $X=42.01 $Y=2.225
-Rg62	avC20#5	avC20#6	37.440689	$poly	$W=1.8e-07
-+ $X=42.79 $Y=3.9205
-Rg63	avC20#6	avC20#7	40.428810	$poly	$W=1.8e-07
-+ $X=42.49 $Y=2.535
-Rg64	avC14#9	avC14#10	38.423393	$poly	$W=1.8e-07
-+ $X=46.17 $Y=5.2005
-Rg65	avC14#10	avC14#11	5.000000	$poly	$W=6e-07
-+ $X=46.17 $Y=4.575
-Rg66	avC14#10	avC14#12	84.256729	$poly	$W=1.8e-07
-+ $X=46.17 $Y=3.4
-Rg67	avC15#7	avC15#8	60.357357	$poly	$W=1.8e-07
-+ $X=46.95 $Y=4.8755
-Rg68	avC15#8	avC15#9	52.095482	$poly	$W=1.8e-07
-+ $X=46.65 $Y=3.075
-Rg69	vin3#8	vin3#9	100.040131	$poly	$W=1.8e-07
-+ $X=47.73 $Y=4.4255
-Rg70	vin3#9	vin3#10	15.033978	$poly	$W=1.8e-07
-+ $X=47.13 $Y=2.625
-Rg71	avC21	avC21#2	68.423393	$poly	$W=1.8e-07
-+ $X=50.11 $Y=3.6105
-Rg73	avC21#2	avC21#4	19.673395	$poly	$W=1.8e-07
-+ $X=50.11 $Y=2.225
-Rg74	avC21#5	avC21#6	37.440689	$poly	$W=1.8e-07
-+ $X=50.89 $Y=3.9205
-Rg75	avC21#6	avC21#7	40.428810	$poly	$W=1.8e-07
-+ $X=50.59 $Y=2.535
-Rg76	vin1#16	vin1#17	38.423393	$poly	$W=1.8e-07
-+ $X=54.27 $Y=5.2005
-Rg77	vin1#17	vin1#18	5.000000	$poly	$W=6e-07
-+ $X=54.27 $Y=4.575
-Rg78	vin1#17	vin1#19	84.256729	$poly	$W=1.8e-07
-+ $X=54.27 $Y=3.4
-Rg79	avC15#10	avC15#11	60.357357	$poly	$W=1.8e-07
-+ $X=55.05 $Y=4.8755
-Rg80	avC15#11	avC15#12	52.095482	$poly	$W=1.8e-07
-+ $X=54.75 $Y=3.075
-Rg81	vin3#11	vin3#12	100.040131	$poly	$W=1.8e-07
-+ $X=55.83 $Y=4.4255
-Rg82	vin3#12	vin3#13	15.033978	$poly	$W=1.8e-07
-+ $X=55.23 $Y=2.625
-Rg83	avC22	avC22#2	68.423393	$poly	$W=1.8e-07
-+ $X=58.21 $Y=3.6105
-Rg85	avC22#2	avC22#4	19.673395	$poly	$W=1.8e-07
-+ $X=58.21 $Y=2.225
-Rg86	avC22#5	avC22#6	37.440689	$poly	$W=1.8e-07
-+ $X=58.99 $Y=3.9205
-Rg87	avC22#6	avC22#7	40.428810	$poly	$W=1.8e-07
-+ $X=58.69 $Y=2.535
-Rg88	avC14#13	avC14#14	38.423393	$poly	$W=1.8e-07
-+ $X=62.37 $Y=5.2005
-Rg89	avC14#14	avC14#15	5.000000	$poly	$W=6e-07
-+ $X=62.37 $Y=4.575
-Rg90	avC14#14	avC14#16	84.256729	$poly	$W=1.8e-07
-+ $X=62.37 $Y=3.4
-Rg91	vin2#14	vin2#15	60.357357	$poly	$W=1.8e-07
-+ $X=63.15 $Y=4.8755
-Rg92	vin2#15	vin2#16	52.095482	$poly	$W=1.8e-07
-+ $X=62.85 $Y=3.075
-Rg93	vin3#14	vin3#15	100.040131	$poly	$W=1.8e-07
-+ $X=63.93 $Y=4.4255
-Rg94	vin3#15	vin3#16	15.033978	$poly	$W=1.8e-07
-+ $X=63.33 $Y=2.625
-Rg95	avC23	avC23#2	68.423393	$poly	$W=1.8e-07
-+ $X=66.31 $Y=3.6105
-Rg97	avC23#2	avC23#4	19.673395	$poly	$W=1.8e-07
-+ $X=66.31 $Y=2.225
-Rg98	avC23#5	avC23#6	37.440689	$poly	$W=1.8e-07
-+ $X=67.09 $Y=3.9205
-Rg99	avC23#6	avC23#7	40.428810	$poly	$W=1.8e-07
-+ $X=66.79 $Y=2.535
-Rg100	vin1#20	vin1#21	38.423393	$poly	$W=1.8e-07
-+ $X=70.47 $Y=5.2005
-Rg101	vin1#21	vin1#22	5.000000	$poly	$W=6e-07
-+ $X=70.47 $Y=4.575
-Rg102	vin1#21	vin1#23	84.256729	$poly	$W=1.8e-07
-+ $X=70.47 $Y=3.4
-Rg103	vin2#17	vin2#18	60.357357	$poly	$W=1.8e-07
-+ $X=71.25 $Y=4.8755
-Rg104	vin2#18	vin2#19	52.095482	$poly	$W=1.8e-07
-+ $X=70.95 $Y=3.075
-Rg105	vin3#17	vin3#18	100.040131	$poly	$W=1.8e-07
-+ $X=72.03 $Y=4.4255
-Rg106	vin3#18	vin3#19	15.033978	$poly	$W=1.8e-07
-+ $X=71.43 $Y=2.625
-Rg107	avC24	avC24#2	68.423393	$poly	$W=1.8e-07
-+ $X=74.41 $Y=3.6105
-Rg109	avC24#2	avC24#4	19.673395	$poly	$W=1.8e-07
-+ $X=74.41 $Y=2.225
-Rg110	avC24#5	avC24#6	37.440689	$poly	$W=1.8e-07
-+ $X=75.19 $Y=3.9205
-Rg111	avC24#6	avC24#7	40.428810	$poly	$W=1.8e-07
-+ $X=74.89 $Y=2.535
+Rb1	avC22#52	avC22#51	4.573152	$mt5	$W=3e-07
++ $X=19.015 $Y=3.92
+Rb2	avC23#27	avC23#25	5.240000	$mt5	$W=3e-07
++ $X=31.71 $Y=2
+Rb3	avC25#27	avC25#26	6.294167	$mt5	$W=3e-07
++ $X=41.0625 $Y=3.83
+Rb4	avC19#50	avC19#51	4.600000	$mt5	$W=3e-07
++ $X=47.8 $Y=0.8
+Rb5	avC26#27	avC26#25	9.573334	$mt5	$W=3e-07
++ $X=55.24 $Y=4.79
+Rb6	d0#24	d0#22	5.878333	$mt5	$W=3e-07
++ $X=79.505 $Y=5.55
+Rb7	d3#20	d3#18	5.836667	$mt5	$W=3e-07	$X=80.33 $Y=4
+Rb8	d0#30	d0#26	2.000000	$mt5	$W=4e-07
++ $X=94.65 $Y=7.24
+Rb9	d1#21	d1#23	2.000000	$mt5	$W=4e-07
++ $X=94.65 $Y=6.54
+Rb10	d2#22	d2#20	2.000000	$mt5	$W=4e-07
++ $X=94.65 $Y=5.525
+Rb11	d3#23	d3#27	2.000000	$mt5	$W=4e-07
++ $X=94.65 $Y=4.525
+Rb12	d4#20	d4#16	2.000000	$mt5	$W=4e-07
++ $X=94.65 $Y=3.52
+Rb13	d5#17	d5#19	2.000000	$mt5	$W=4e-07
++ $X=94.65 $Y=2.515
+Rb15	d6#19	d6#17	3.218285	$mt5	$W=3e-07
++ $X=90.95 $Y=1.505
+Rb16	d7#13	d7#15	2.000000	$mt5	$W=4e-07	$X=94.65 $Y=0.8
+Rc1	vin1b#16	vin1b#14	6.402222	$mt4	$W=3e-07
++ $X=7.37 $Y=1.895
+Rc2	vin3#16	vin3#13	7.610888	$mt4	$W=3e-07
++ $X=10.53 $Y=4.445
+Rc3	avC22#44	avC22#51	2.000000	$mt4	$W=4e-07
++ $X=19.015 $Y=5.5
+Rc4	avC22#52	avC22#45	2.000000	$mt4	$W=4e-07
++ $X=19.61 $Y=2.34
+Rc5	avC23#20	avC23#25	2.000000	$mt4	$W=4e-07
++ $X=27.94 $Y=2
+Rc6	avC20#59	avC20#62	2.955866	$mt4	$W=3e-07
++ $X=31.08 $Y=4.615
+Rc7	avC20#62	avC20#63	2.299974	$mt4	$W=3e-07
++ $X=24.95 $Y=6.15
+Rc8	avC20#63	avC20#50	4.411765	$mt4	$W=3e-07
++ $X=16.65 $Y=6.15
+Rc9	avC20#62	avC20#56	2.676030	$mt4	$W=3e-07
++ $X=29.89 $Y=4.64
+Rc10	avC20#63	avC20#54	2.676030	$mt4	$W=3e-07
++ $X=20.01 $Y=4.64
+Rc11	avC25#22	avC25#26	2.284667	$mt4	$W=3e-07
++ $X=34.13 $Y=4.49
+Rc12	avC23#23	avC23#27	2.000000	$mt4	$W=4e-07
++ $X=35.48 $Y=2
+Rc13	avC26#20	avC26#25	2.140000	$mt4	$W=3e-07
++ $X=38.47 $Y=5.14
+Rc14	avC25#27	avC25#24	2.000000	$mt4	$W=4e-07
++ $X=47.995 $Y=3.83
+Rc15	avC19#49	avC19#50	0.330333	$mt4	$W=3e-07
++ $X=50.458 $Y=0.8
+Rc16	avC19#50	avC19#51	0.840283	$mt4	$W=3e-07
++ $X=47.8 $Y=0.8
+Rc17	avC19#51	avC19#52	2.895321	$mt4	$W=3e-07
++ $X=39.69 $Y=0.8
+Rc18	avC19#52	avC19#53	2.207808	$mt4	$W=3e-07
++ $X=28.7375 $Y=0.8
+Rc19	avC19#53	avC19#40	5.549265	$mt4	$W=3e-07
++ $X=17.0625 $Y=0.8
+Rc20	avC19#50	avC19#46	3.003333	$mt4	$W=3e-07
++ $X=49.65 $Y=3
+Rc21	avC19#52	avC19#44	2.251364	$mt4	$W=3e-07
++ $X=33.48 $Y=1.4
+Rc22	avC19#53	avC19#43	3.010308	$mt4	$W=3e-07
++ $X=23.995 $Y=2.64
+Rc23	avC29#22	avC29#25	5.411667	$mt4	$W=3e-07
++ $X=52 $Y=3.775
+Rc24	avC26#22	avC26#27	2.000000	$mt4	$W=4e-07
++ $X=72.01 $Y=4.79
+Rc25	d0#22	d0#16	2.380333	$mt4	$W=3e-07
++ $X=72.955 $Y=5.55
+Rc26	d3#18	d3#14	2.000000	$mt4	$W=4e-07	$X=74.77 $Y=4
+Rc27	d1#17	d1#13	4.280000	$mt4	$W=3e-07	$X=80.33 $Y=6.2
+Rc28	d2#17	d2#13	4.457334	$mt4	$W=3e-07
++ $X=80.01 $Y=4.85
+Rc29	d0#24	d0#19	2.490000	$mt4	$W=3e-07
++ $X=85.19 $Y=4.45
+Rc30	d3#20	d3#17	2.000000	$mt4	$W=4e-07	$X=85.89 $Y=4
+Rc31	d6#17	d6#13	2.140000	$mt4	$W=3e-07
++ $X=87.25 $Y=1.155
+Rc32	d0#26	d0#21	2.000000	$mt4	$W=4e-07
++ $X=94.65 $Y=7.24
+Rc33	d1#11	d1#21	2.000000	$mt4	$W=4e-07
++ $X=94.65 $Y=6.54
+Rc34	d2#20	d2#15	2.000000	$mt4	$W=4e-07
++ $X=94.65 $Y=5.525
+Rc35	d3#16	d3#23	2.000000	$mt4	$W=4e-07
++ $X=94.65 $Y=4.525
+Rc37	d4#16	d4#13	2.559377	$mt4	$W=3e-07
++ $X=94.275 $Y=3.52
+Rc38	d5#11	d5#17	2.000000	$mt4	$W=4e-07
++ $X=94.65 $Y=2.515
+Rc39	d6#19	d6#16	4.000000	$mt4	$W=4e-07
++ $X=94.65 $Y=1.505
+Rc40	d7#10	d7#13	2.000000	$mt4	$W=4e-07	$X=94.65 $Y=0.8
+Rd1	vin3#13	vin3#10	2.000000	$mt3	$W=4e-07
++ $X=0.35 $Y=2.9
+Rd2	vin1b#9	vin1b#14	2.000000	$mt3	$W=4e-07
++ $X=0.35 $Y=2.2
+Rd3	vin2b#12	vin2b#10	5.501555	$mt3	$W=3e-07
++ $X=4.21 $Y=1.895
+Rd4	vin1b#11	vin1b#16	2.000000	$mt3	$W=4e-07
++ $X=7.37 $Y=3.04
+Rd5	avC19#40	avC19#31	2.000000	$mt3	$W=4e-07
++ $X=10.13 $Y=2.34
+Rd6	vin3#11	vin3#16	2.000000	$mt3	$W=4e-07
++ $X=10.53 $Y=3.04
+Rd7	avC20#50	avC20#36	2.000000	$mt3	$W=4e-07
++ $X=13.29 $Y=2.34
+Rd8	vin2#11	vin2#9	8.184889	$mt3	$W=3e-07
++ $X=13.69 $Y=4.445
+Rd9	avC22#35	avC22#44	2.000000	$mt3	$W=4e-07
++ $X=19.015 $Y=5.5
+Rd10	avC22#45	avC22#30	2.000000	$mt3	$W=4e-07
++ $X=19.61 $Y=2.34
+Rd11	avC19#33	avC19#43	2.000000	$mt3	$W=4e-07
++ $X=24.95 $Y=4.48
+Rd13	avC20#52	avC20#54	1.133865	$mt3	$W=3e-07
++ $X=22.48 $Y=3.08
+Rd14	avC20#54	avC20#38	2.000000	$mt3	$W=4e-07
++ $X=20.01 $Y=3.08
+Rd15	avC23#20	avC23#17	2.989333	$mt3	$W=3e-07
++ $X=25.77 $Y=2
+Rd16	avC20#56	avC20#44	2.000000	$mt3	$W=4e-07
++ $X=29.89 $Y=3.08
+Rd17	avC19#44	avC19#35	2.000000	$mt3	$W=4e-07
++ $X=33.48 $Y=2.05
+Rd18	avC25#18	avC25#22	2.000000	$mt3	$W=4e-07
++ $X=34.13 $Y=5.15
+Rd19	avC20#46	avC20#59	2.662667	$mt3	$W=3e-07
++ $X=32.66 $Y=3.03
+Rd20	avC26#20	avC26#16	2.000000	$mt3	$W=4e-07
++ $X=38.47 $Y=5.49
+Rd21	avC19#46	avC19#38	2.000000	$mt3	$W=4e-07
++ $X=49.65 $Y=5.2
+Rd22	avC19#46	avC19#36	4.284266	$mt3	$W=3e-07
++ $X=44.71 $Y=5.2
+Rd23	avC18#54	avC18#55	4.807370	$mt3	$W=3e-07
++ $X=40.273 $Y=0.8
+Rd24	avC18#55	avC18#38	7.662098	$mt3	$W=3e-07
++ $X=18.43 $Y=0.8
+Rd25	avC18#55	avC18#57	0.727949	$mt3	$W=3e-07
++ $X=29.89 $Y=1.615
+Rd26	avC18#57	avC18#40	2.137321	$mt3	$W=3e-07
++ $X=30.24 $Y=3.78
+Rd27	avC18#57	avC18#43	0.823321	$mt3	$W=3e-07
++ $X=32.31 $Y=3.78
+Rd28	avC18#43	avC18#46	1.129333	$mt3	$W=3e-07
++ $X=36.6 $Y=3.73
+Rd29	avC18#46	avC18#51	3.129333	$mt3	$W=3e-07
++ $X=41.54 $Y=3.73
+Rd30	avC29#22	avC29#16	2.840000	$mt3	$W=3e-07
++ $X=50.15 $Y=6.85
+Rd31	avC21#48	avC21#44	3.129333	$mt3	$W=3e-07
++ $X=51.42 $Y=6.15
+Rd32	avC21#44	avC21#54	6.738321	$mt3	$W=3e-07
++ $X=34.455 $Y=6.15
+Rd33	avC21#54	avC21#37	3.674432	$mt3	$W=3e-07
++ $X=18.23 $Y=6.15
+Rd34	avC21#54	avC21#40	0.512980	$mt3	$W=3e-07
++ $X=20.01 $Y=4.99
+Rd35	avC21#40	avC21#42	3.134333	$mt3	$W=3e-07
++ $X=22.48 $Y=3.78
+Rd36	avC22#42	avC22#39	4.278310	$mt3	$W=3e-07
++ $X=49.95 $Y=4.48
+Rd37	avC22#39	avC22#36	5.434667	$mt3	$W=3e-07
++ $X=37.3 $Y=4.5
+Rd38	avC23#19	avC23#23	7.588334	$mt3	$W=3e-07
++ $X=47.505 $Y=2
+Rd39	avC24#19	avC24#16	11.941555	$mt3	$W=3e-07
++ $X=49.235 $Y=2.65
+Rd40	avC25#19	avC25#24	6.611714	$mt3	$W=3e-07
++ $X=57.9225 $Y=3.83
+Rd41	avC26#22	avC26#19	2.232167	$mt3	$W=3e-07
++ $X=72.01 $Y=4.2425
+Rd42	d0#16	d0#11	4.408611	$mt3	$W=3e-07
++ $X=67.165 $Y=5.55
+Rd43	d3#9	d3#14	2.000000	$mt3	$W=4e-07	$X=74.77 $Y=4
+Rd44	avC27#18	avC27#17	8.690611	$mt3	$W=3e-07
++ $X=76.17 $Y=2.4975
+Rd45	d2#13	d2#9	3.612944	$mt3	$W=3e-07
++ $X=75.835 $Y=4.85
+Rd46	d1#13	d1#9	4.912000	$mt3	$W=3e-07	$X=73.39 $Y=6.2
+Rd47	avC28#19	avC28#16	11.002945	$mt3	$W=3e-07
++ $X=80.33 $Y=5.2975
+Rd48	avC29#19	avC29#25	8.738667	$mt3	$W=3e-07
++ $X=66.49 $Y=0.7
+Rd49	avC29#20	avC29#18	4.916444	$mt3	$W=3e-07
++ $X=82.71 $Y=3.695
+Rd50	d6#13	d6#10	2.000000	$mt3	$W=4e-07
++ $X=87.25 $Y=0.805
+Rd51	avC30#19	avC30#16	14.532666	$mt3	$W=3e-07
++ $X=65.98 $Y=7.5
+Rd52	d0#15	d0#19	3.985667	$mt3	$W=3e-07
++ $X=89.495 $Y=3.35
+Rd53	d4#13	d4#10	5.481333	$mt3	$W=3e-07	$X=86.44 $Y=1.6
+Rd55	d1#11	d1#17	3.195992	$mt3	$W=3e-07
++ $X=87.815 $Y=6.25
+Rd56	d2#15	d2#12	2.000000	$mt3	$W=4e-07
++ $X=94.65 $Y=5.525
+Rd57	d2#15	d2#17	3.210922	$mt3	$W=3e-07
++ $X=88.4675 $Y=5.25
+Rd58	d3#11	d3#16	2.000000	$mt3	$W=4.75e-07
++ $X=94.65 $Y=4.525
+Rd59	d3#16	d3#17	2.143883	$mt3	$W=3e-07
++ $X=90.245 $Y=4.65
+Rd61	d5#11	d5#10	4.850394	$mt3	$W=3e-07
++ $X=88.845 $Y=2.25
+Rd62	d0#13	d0#21	2.000000	$mt3	$W=4e-07
++ $X=94.65 $Y=7.24
+Rd63	d4#12	d4#16	4.000000	$mt3	$W=4e-07
++ $X=94.65 $Y=3.52
+Rd64	d6#12	d6#16	2.000000	$mt3	$W=4e-07
++ $X=94.65 $Y=1.505
+Rd65	d7#10	d7#8	2.000000	$mt3	$W=4e-07	$X=94.65 $Y=0.8
+Rd79	avC20#41	avC20#52	2.000000	$mt3	$W=4e-08
++ $X=24.95 $Y=3.08
+Re1	vin2#9	vin2#6	2.000000	$mt2	$W=4e-07	$X=0.35 $Y=3.6
+Re2	vin3#6	vin3#10	2.000000	$mt2	$W=4e-07
++ $X=0.35 $Y=2.9
+Re3	vin1b#9	vin1b#6	2.000000	$mt2	$W=4e-07
++ $X=0.35 $Y=2.2
+Re4	vin2b#6	vin2b#10	2.000000	$mt2	$W=4e-07
++ $X=0.35 $Y=1.5
+Re5	vin3b#8	vin3b#6	4.621278	$mt2	$W=3e-07
++ $X=1.05 $Y=1.8725
+Re6	avC17#15	avC17#17	4.320833	$mt2	$W=3e-07
++ $X=2.43 $Y=3.0975
+Re7	vdd#1	vdd#171	4.340667	$mt2	$W=3e-07
++ $X=2.43 $Y=4.695
+Re8	vin2b#8	vin2b#12	2.000000	$mt2	$W=4e-07
++ $X=4.21 $Y=3.04
+Re9	avC18#15	avC18#17	4.320833	$mt2	$W=3e-07
++ $X=5.59 $Y=3.0975
+Re10	vdd#4	vdd#165	4.340667	$mt2	$W=3e-07
++ $X=5.59 $Y=4.695
+Re11	avC18#19	avC18#38	2.000000	$mt2	$W=4e-07
++ $X=6.97 $Y=2.34
+Re12	vin1b#11	vin1b#8	2.000000	$mt2	$W=4e-07
++ $X=7.37 $Y=3.04
+Re13	avC19#15	avC19#17	4.320833	$mt2	$W=3e-07
++ $X=8.75 $Y=3.0975
+Re14	vdd#7	vdd#159	4.340667	$mt2	$W=3e-07
++ $X=8.75 $Y=4.695
+Re15	avC19#19	avC19#31	2.000000	$mt2	$W=4e-07
++ $X=10.13 $Y=2.34
+Re16	vin3#11	vin3#8	2.000000	$mt2	$W=4e-07
++ $X=10.53 $Y=3.04
+Re17	avC20#15	avC20#17	4.320833	$mt2	$W=3e-07
++ $X=11.91 $Y=3.0975
+Re18	vdd#10	vdd#153	4.340667	$mt2	$W=3e-07
++ $X=11.91 $Y=4.695
+Re19	avC20#19	avC20#36	2.000000	$mt2	$W=4e-07
++ $X=13.29 $Y=2.34
+Re20	vin2#11	vin2#8	2.000000	$mt2	$W=4e-07
++ $X=13.69 $Y=3.04
+Re21	avC21#15	avC21#17	4.320833	$mt2	$W=3e-07
++ $X=15.07 $Y=3.0975
+Re22	vdd#13	vdd#147	4.340667	$mt2	$W=3e-07
++ $X=15.07 $Y=4.695
+Re23	avC21#19	avC21#37	2.000000	$mt2	$W=4e-07
++ $X=16.45 $Y=2.34
+Re24	vin1#8	vin1#6	8.719713	$mt2	$W=3e-07
++ $X=16.54 $Y=4.445
+Re25	avC22#15	avC22#17	4.320833	$mt2	$W=3e-07
++ $X=18.23 $Y=3.0975
+Re26	vdd#16	vdd#141	4.340667	$mt2	$W=3e-07
++ $X=18.23 $Y=4.695
+Re27	avC22#30	avC22#19	2.000000	$mt2	$W=4e-07
++ $X=19.61 $Y=2.34
+Re28	avC21#21	avC21#39	2.561710	$mt2	$W=3e-07
++ $X=21.78 $Y=4.185
+Re29	avC21#39	avC21#40	2.000000	$mt2	$W=4e-07
++ $X=20.01 $Y=3.78
+Re30	avC20#22	avC20#38	2.676044	$mt2	$W=3e-07
++ $X=22.47 $Y=3.385
+Re31	avC20#38	avC20#20	2.000000	$mt2	$W=4e-07
++ $X=20.01 $Y=3.08
+Re32	avC23#9	avC23#7	4.340667	$mt2	$W=3e-07
++ $X=22.17 $Y=5.44
+Re33	avC23#10	avC23#17	2.408333	$mt2	$W=3e-07
++ $X=23.6 $Y=2.925
+Re34	avC19#21	avC19#33	2.000000	$mt2	$W=4e-07
++ $X=24.95 $Y=4.48
+Re35	avC21#24	avC21#42	2.561710	$mt2	$W=3e-07
++ $X=26.72 $Y=4.185
+Re37	avC20#25	avC20#41	2.676044	$mt2	$W=3e-07
++ $X=27.41 $Y=3.385
+Re38	avC20#41	avC20#23	2.000000	$mt2	$W=4e-07
++ $X=24.95 $Y=3.08
+Re39	avC24#9	avC24#7	4.340667	$mt2	$W=3e-07
++ $X=27.11 $Y=5.44
+Re40	avC24#16	avC24#10	2.972444	$mt2	$W=3e-07
++ $X=29.515 $Y=1.45
+Re41	avC22#32	avC22#33	0.309871	$mt2	$W=3e-07
++ $X=30.6355 $Y=6.15
+Re42	avC22#33	avC22#34	2.299974	$mt2	$W=3e-07
++ $X=24.95 $Y=6.15
+Re43	avC22#34	avC22#35	0.338598	$mt2	$W=3e-07
++ $X=19.5125 $Y=6.15
+Re44	avC22#33	avC22#36	0.351630	$mt2	$W=3e-07
++ $X=29.89 $Y=5.34
+Re45	avC22#36	avC22#23	2.000000	$mt2	$W=4e-07
++ $X=29.89 $Y=4.48
+Re46	avC22#34	avC22#21	2.349364	$mt2	$W=3e-07
++ $X=20.01 $Y=5.34
+Re47	avC18#21	avC18#40	2.561710	$mt2	$W=3e-07
++ $X=31.66 $Y=4.185
+Re49	avC20#28	avC20#44	2.676044	$mt2	$W=3e-07
++ $X=32.35 $Y=3.385
+Re50	avC20#44	avC20#26	2.000000	$mt2	$W=4e-07
++ $X=29.89 $Y=3.08
+Re51	avC25#9	avC25#7	4.340667	$mt2	$W=3e-07
++ $X=32.05 $Y=5.44
+Re52	avC25#12	avC25#18	2.000000	$mt2	$W=4e-07
++ $X=34.13 $Y=5.15
+Re53	avC18#24	avC18#43	4.008750	$mt2	$W=4e-07
++ $X=34.13 $Y=3.755
+Re54	avC20#46	avC20#30	2.000000	$mt2	$W=4e-07
++ $X=34.13 $Y=3.03
+Re55	avC19#23	avC19#35	2.827778	$mt2	$W=3e-07
++ $X=34.13 $Y=4.48
+Re56	avC18#25	avC18#23	4.559444	$mt2	$W=3e-07
++ $X=36.6 $Y=4.185
+Re57	avC20#32	avC20#29	4.673778	$mt2	$W=3e-07
++ $X=37.29 $Y=3.385
+Re58	avC26#9	avC26#7	4.340667	$mt2	$W=3e-07
++ $X=36.99 $Y=5.44
+Re59	avC26#16	avC26#10	2.348631	$mt2	$W=3e-07
++ $X=38.47 $Y=5.115
+Re60	avC18#46	avC18#28	4.000000	$mt2	$W=4e-07
++ $X=39.07 $Y=3.73
+Re61	avC19#36	avC19#25	2.144667	$mt2	$W=3e-07
++ $X=39.77 $Y=4.84
+Re62	avC18#29	avC18#27	4.559444	$mt2	$W=3e-07
++ $X=41.54 $Y=4.185
+Re63	avC30#9	avC30#7	4.340667	$mt2	$W=3e-07
++ $X=41.93 $Y=5.44
+Re64	avC30#16	avC30#10	2.828333	$mt2	$W=3e-07
++ $X=43.36 $Y=5.675
+Re65	avC18#32	avC18#51	2.000000	$mt2	$W=4e-07
++ $X=44.01 $Y=3.73
+Re66	avC22#39	avC22#25	4.012250	$mt2	$W=4e-07
++ $X=44.71 $Y=4.515
+Re67	avC18#33	avC18#31	4.559444	$mt2	$W=3e-07
++ $X=46.48 $Y=4.185
+Re68	avC17#26	avC17#23	4.673778	$mt2	$W=3e-07
++ $X=47.17 $Y=3.385
+Re69	avC29#9	avC29#7	4.340667	$mt2	$W=3e-07
++ $X=46.87 $Y=5.44
+Re70	avC29#16	avC29#10	2.676667	$mt2	$W=3e-07
++ $X=48.3 $Y=5.35
+Re71	avC21#44	avC21#27	4.518000	$mt2	$W=3e-07
++ $X=48.95 $Y=4.99
+Re72	avC19#38	avC19#27	2.144667	$mt2	$W=3e-07
++ $X=49.65 $Y=4.84
+Re73	avC21#28	avC21#26	4.559444	$mt2	$W=3e-07
++ $X=51.42 $Y=4.185
+Re74	avC28#9	avC28#7	4.340667	$mt2	$W=3e-07
++ $X=51.81 $Y=5.44
+Re75	avC28#16	avC28#10	2.676667	$mt2	$W=3e-07
++ $X=53.24 $Y=5.35
+Re76	avC21#48	avC21#31	2.518000	$mt2	$W=3e-07
++ $X=53.89 $Y=4.99
+Re77	avC17#32	avC17#40	2.399519	$mt2	$W=3e-07
++ $X=52.975 $Y=3.03
+Re78	avC17#40	avC17#41	0.070455	$mt2	$W=3.5e-07
++ $X=51.93 $Y=3.055
+Re79	avC17#41	avC17#42	1.113935	$mt2	$W=3e-07
++ $X=51.75 $Y=1.915
+Re80	avC17#42	avC17#43	1.147308	$mt2	$W=3e-07
++ $X=46.48 $Y=0.8
+Re81	avC17#43	avC17#44	0.983974	$mt2	$W=3e-07
++ $X=41.89 $Y=0.8
+Re82	avC17#44	avC17#19	10.704765	$mt2	$W=3e-07
++ $X=21.79 $Y=0.8
+Re83	avC17#40	avC17#30	2.116170	$mt2	$W=3e-07
++ $X=52.11 $Y=3.385
+Re84	avC17#41	avC17#27	2.474186	$mt2	$W=3e-07
++ $X=50.725 $Y=3.08
+Re85	avC17#42	avC17#28	2.480030	$mt2	$W=3e-07
++ $X=48.95 $Y=1.89
+Re86	avC17#43	avC17#24	2.480030	$mt2	$W=3e-07
++ $X=44.01 $Y=1.89
+Re87	avC17#44	avC17#50	0.491980	$mt2	$W=3e-07
++ $X=39.77 $Y=1.915
+Re88	avC17#50	avC17#22	2.678778	$mt2	$W=3e-07
++ $X=41.025 $Y=3.08
+Re89	avC22#27	avC22#42	2.000000	$mt2	$W=4e-07
++ $X=54.59 $Y=4.48
+Re90	avC21#32	avC21#30	4.559444	$mt2	$W=3e-07
++ $X=56.36 $Y=4.185
+Re91	avC17#34	avC17#31	4.673778	$mt2	$W=3e-07
++ $X=57.05 $Y=3.385
+Re92	avC27#9	avC27#7	4.340667	$mt2	$W=3e-07
++ $X=56.75 $Y=5.44
+Re93	avC27#10	avC27#17	2.560000	$mt2	$W=3e-07
++ $X=58.18 $Y=2.6
+Re94	avC23#13	avC23#19	2.372167	$mt2	$W=3e-07
++ $X=59.53 $Y=2.8475
+Re95	d0#2	d0#4	4.350000	$mt2	$W=3e-07
++ $X=60.91 $Y=3.845
+Re96	vdd#19	vdd#70	4.340667	$mt2	$W=3e-07
++ $X=60.91 $Y=5.89
+Re97	d0#11	d0#5	2.388500	$mt2	$W=3e-07
++ $X=62.29 $Y=3.9125
+Re98	avC24#13	avC24#19	2.220500	$mt2	$W=3e-07
++ $X=63.69 $Y=3.1725
+Re99	d1#2	d1#4	4.350000	$mt2	$W=3e-07
++ $X=65.07 $Y=3.845
+Re100	vdd#21	vdd#67	4.340667	$mt2	$W=3e-07
++ $X=65.07 $Y=5.89
+Re101	d1#9	d1#5	2.837111	$mt2	$W=3e-07	$X=67.1 $Y=4.59
+Re102	avC25#19	avC25#14	2.000000	$mt2	$W=4e-07
++ $X=67.85 $Y=3.695
+Re103	d2#2	d2#4	4.350000	$mt2	$W=3e-07
++ $X=69.23 $Y=3.845
+Re104	vdd#23	vdd#64	4.340667	$mt2	$W=3e-07
++ $X=69.23 $Y=5.89
+Re105	avC26#13	avC26#19	2.000000	$mt2	$W=4e-07
++ $X=72.01 $Y=3.695
+Re106	d2#9	d2#5	2.656278	$mt2	$W=3e-07
++ $X=72.74 $Y=3.4625
+Re107	d3#2	d3#4	4.350000	$mt2	$W=3e-07
++ $X=73.39 $Y=3.845
+Re108	vdd#25	vdd#61	4.340667	$mt2	$W=3e-07
++ $X=73.39 $Y=5.89
+Re109	d3#9	d3#5	2.203000	$mt2	$W=3e-07
++ $X=74.77 $Y=3.515
+Re110	avC27#18	avC27#13	2.000000	$mt2	$W=4e-07
++ $X=76.17 $Y=3.695
+Re111	d4#2	d4#4	4.350000	$mt2	$W=3e-07
++ $X=77.55 $Y=3.845
+Re112	vdd#27	vdd#58	4.340667	$mt2	$W=3e-07
++ $X=77.55 $Y=5.89
+Re113	d4#5	d4#10	2.310333	$mt2	$W=3e-07
++ $X=78.93 $Y=2.315
+Re114	avC28#13	avC28#19	2.000000	$mt2	$W=4e-07
++ $X=80.33 $Y=3.695
+Re115	avC29#18	avC29#19	0.523833	$mt2	$W=3e-07
++ $X=80.98 $Y=1.8725
+Re116	d5#2	d5#4	4.350000	$mt2	$W=3e-07
++ $X=81.71 $Y=3.845
+Re117	vdd#29	vdd#55	4.340667	$mt2	$W=3e-07
++ $X=81.71 $Y=5.89
+Re118	d5#5	d5#10	2.000000	$mt2	$W=4e-07
++ $X=83.09 $Y=3.03
+Re119	avC29#20	avC29#13	2.000000	$mt2	$W=4e-07
++ $X=84.49 $Y=3.695
+Re120	d6#2	d6#4	4.350000	$mt2	$W=3e-07
++ $X=85.87 $Y=3.845
+Re121	vdd#31	vdd#52	4.340667	$mt2	$W=3e-07
++ $X=85.87 $Y=5.89
+Re122	d6#5	d6#10	2.495833	$mt2	$W=3e-07
++ $X=87.25 $Y=1.9175
+Re123	avC30#13	avC30#19	2.864500	$mt2	$W=3e-07
++ $X=88.6 $Y=5.5975
+Re124	d7#2	d7#4	4.350000	$mt2	$W=3e-07
++ $X=90.03 $Y=3.845
+Re125	vdd#33	vdd#49	4.340667	$mt2	$W=3e-07
++ $X=90.03 $Y=5.89
+Re126	d0#13	d0#6	2.000000	$mt2	$W=4e-07
++ $X=94.65 $Y=7.24
+Re127	d0#13	d0#15	1.054044	$mt2	$W=3e-07	$X=94.2 $Y=7.24
+Re128	d1#11	d1#6	4.000000	$mt2	$W=4e-07
++ $X=94.65 $Y=6.54
+Re129	d2#6	d2#12	2.000000	$mt2	$W=4e-07
++ $X=94.65 $Y=5.525
+Re130	d3#11	d3#6	2.000000	$mt2	$W=4e-07
++ $X=94.65 $Y=4.525
+Re131	d4#6	d4#12	2.000000	$mt2	$W=4e-07
++ $X=94.65 $Y=3.52
+Re132	d5#11	d5#6	4.000000	$mt2	$W=4e-07
++ $X=94.65 $Y=2.515
+Re133	d6#6	d6#12	2.000000	$mt2	$W=4e-07
++ $X=94.65 $Y=1.505
+Re134	d7#8	d7#5	2.000000	$mt2	$W=4e-07	$X=94.65 $Y=0.8
+Re240	avC17#20	avC17#50	2.000000	$mt2	$W=4e-08
++ $X=39.77 $Y=3.08
+Re177	avC21#20	avC21#39	2.000000	$mt2	$W=4e-08
++ $X=20.01 $Y=3.78
+Re185	avC21#23	avC21#42	2.000000	$mt2	$W=4e-08
++ $X=24.95 $Y=3.78
+Re194	avC18#20	avC18#40	2.000000	$mt2	$W=4e-08
++ $X=29.89 $Y=3.78
+Rf1	vin1	vin1#6	0.035117	$mt1	$W=3e-07
++ $X=0.1495 $Y=4.3
+Rf2	vin2	vin2#6	0.035117	$mt1	$W=3e-07
++ $X=0.1495 $Y=3.59
+Rf3	vin3	vin3#6	0.035117	$mt1	$W=3e-07
++ $X=0.1495 $Y=2.9
+Rf4	vin1b	vin1b#6	0.035117	$mt1	$W=3e-07
++ $X=0.1495 $Y=2.21
+Rf5	vin2b	vin2b#6	0.035117	$mt1	$W=3e-07
++ $X=0.1495 $Y=1.48
+Rf6	vin3b	vin3b#6	0.035117	$mt1	$W=3e-07
++ $X=0.1495 $Y=0.75
+Rf7	vin3b#2	vin3b#8	5.160557	$mt1	$W=3e-07
++ $X=1.44 $Y=3.01
+Rf8	avC17#13	avC17#14	7.127750	$mt1	$W=4e-07
++ $X=2.43 $Y=4.3105
+Rf9	avC17#14	avC17#15	0.022750	$mt1	$W=4e-07
++ $X=2.43 $Y=3.9
+Rf10	avC17#13	avC17#14	7.000000	$mt1	$W=4e-07
++ $X=2.43 $Y=3.965
+Rf12	vdd#1	vdd#2	7.127750	$mt1	$W=4e-07
++ $X=3.21 $Y=4.3505
+Rf13	vdd#2	vdd#1	7.000000	$mt1	$W=4e-07
++ $X=3.21 $Y=4.695
+Rf14	avC17#16	avC17#17	7.128625	$mt1	$W=4e-07
++ $X=2.43 $Y=2.0095
+Rf16	avC17#17	avC17#19	0.304450	$mt1	$W=3e-07
++ $X=3.12 $Y=2.345
+Rf17	avC17#16	avC17#17	7.000000	$mt1	$W=4e-07
++ $X=2.43 $Y=2.36
+Rf18	vin2b#2	vin2b#8	5.160557	$mt1	$W=3e-07
++ $X=4.6 $Y=3.01
+Rf19	avC18#13	avC18#14	7.127750	$mt1	$W=4e-07
++ $X=5.59 $Y=4.3105
+Rf20	avC18#14	avC18#15	0.022750	$mt1	$W=4e-07
++ $X=5.59 $Y=3.9
+Rf21	avC18#13	avC18#14	7.000000	$mt1	$W=4e-07
++ $X=5.59 $Y=3.965
+Rf23	vdd#4	vdd#5	7.127750	$mt1	$W=4e-07
++ $X=6.37 $Y=4.3505
+Rf24	vdd#5	vdd#4	7.000000	$mt1	$W=4e-07
++ $X=6.37 $Y=4.695
+Rf25	avC18#16	avC18#17	7.128625	$mt1	$W=4e-07
++ $X=5.59 $Y=2.0095
+Rf27	avC18#17	avC18#19	0.304450	$mt1	$W=3e-07
++ $X=6.28 $Y=2.345
+Rf28	avC18#16	avC18#17	7.000000	$mt1	$W=4e-07
++ $X=5.59 $Y=2.36
+Rf29	vin1b#2	vin1b#8	5.160557	$mt1	$W=3e-07
++ $X=7.76 $Y=3.01
+Rf30	avC19#13	avC19#14	7.127750	$mt1	$W=4e-07
++ $X=8.75 $Y=4.3105
+Rf31	avC19#14	avC19#15	0.022750	$mt1	$W=4e-07
++ $X=8.75 $Y=3.9
+Rf32	avC19#13	avC19#14	7.000000	$mt1	$W=4e-07
++ $X=8.75 $Y=3.965
+Rf34	vdd#7	vdd#8	7.127750	$mt1	$W=4e-07
++ $X=9.53 $Y=4.3505
+Rf35	vdd#8	vdd#7	7.000000	$mt1	$W=4e-07
++ $X=9.53 $Y=4.695
+Rf36	avC19#16	avC19#17	7.128625	$mt1	$W=4e-07
++ $X=8.75 $Y=2.0095
+Rf38	avC19#17	avC19#19	0.304450	$mt1	$W=3e-07
++ $X=9.44 $Y=2.345
+Rf39	avC19#16	avC19#17	7.000000	$mt1	$W=4e-07
++ $X=8.75 $Y=2.36
+Rf40	vin3#2	vin3#8	5.160557	$mt1	$W=3e-07
++ $X=10.92 $Y=3.01
+Rf41	avC20#13	avC20#14	7.127750	$mt1	$W=4e-07
++ $X=11.91 $Y=4.3105
+Rf42	avC20#14	avC20#15	0.022750	$mt1	$W=4e-07
++ $X=11.91 $Y=3.9
+Rf43	avC20#13	avC20#14	7.000000	$mt1	$W=4e-07
++ $X=11.91 $Y=3.965
+Rf45	vdd#10	vdd#11	7.127750	$mt1	$W=4e-07
++ $X=12.69 $Y=4.3505
+Rf46	vdd#11	vdd#10	7.000000	$mt1	$W=4e-07
++ $X=12.69 $Y=4.695
+Rf47	avC20#16	avC20#17	7.128625	$mt1	$W=4e-07
++ $X=11.91 $Y=2.0095
+Rf49	avC20#17	avC20#19	0.304450	$mt1	$W=3e-07
++ $X=12.6 $Y=2.345
+Rf50	avC20#16	avC20#17	7.000000	$mt1	$W=4e-07
++ $X=11.91 $Y=2.36
+Rf51	vin2#2	vin2#8	5.160557	$mt1	$W=3e-07
++ $X=14.08 $Y=3.01
+Rf52	avC21#13	avC21#14	7.127750	$mt1	$W=4e-07
++ $X=15.07 $Y=4.3105
+Rf53	avC21#14	avC21#15	0.022750	$mt1	$W=4e-07
++ $X=15.07 $Y=3.9
+Rf54	avC21#13	avC21#14	7.000000	$mt1	$W=4e-07
++ $X=15.07 $Y=3.965
+Rf56	vdd#13	vdd#14	7.127750	$mt1	$W=4e-07
++ $X=15.85 $Y=4.3505
+Rf57	vdd#14	vdd#13	7.000000	$mt1	$W=4e-07
++ $X=15.85 $Y=4.695
+Rf58	avC21#16	avC21#17	7.128625	$mt1	$W=4e-07
++ $X=15.07 $Y=2.0095
+Rf60	avC21#17	avC21#19	0.304450	$mt1	$W=3e-07
++ $X=15.76 $Y=2.345
+Rf61	avC21#16	avC21#17	7.000000	$mt1	$W=4e-07
++ $X=15.07 $Y=2.36
+Rf62	vin1#2	vin1#8	5.160557	$mt1	$W=3e-07
++ $X=17.24 $Y=3.01
+Rf63	avC22#13	avC22#14	7.127750	$mt1	$W=4e-07
++ $X=18.23 $Y=4.3105
+Rf64	avC22#14	avC22#15	0.022750	$mt1	$W=4e-07
++ $X=18.23 $Y=3.9
+Rf65	avC22#13	avC22#14	7.000000	$mt1	$W=4e-07
++ $X=18.23 $Y=3.965
+Rf67	vdd#16	vdd#17	7.127750	$mt1	$W=4e-07
++ $X=19.01 $Y=4.3505
+Rf68	vdd#17	vdd#16	7.000000	$mt1	$W=4e-07
++ $X=19.01 $Y=4.695
+Rf69	avC22#16	avC22#17	7.128625	$mt1	$W=4e-07
++ $X=18.23 $Y=2.0095
+Rf71	avC22#17	avC22#19	0.304450	$mt1	$W=3e-07
++ $X=18.92 $Y=2.345
+Rf72	avC22#16	avC22#17	7.000000	$mt1	$W=4e-07
++ $X=18.23 $Y=2.36
+Rf73	avC22#2	avC22#21	5.358778	$mt1	$W=3e-07
++ $X=21.09 $Y=4.11
+Rf74	avC23#6	avC23#7	3.559062	$mt1	$W=4e-07
++ $X=21.39 $Y=5.7775
+Rf75	avC21#21	avC21#2	5.000000	$mt1	$W=4e-07
++ $X=21.775 $Y=4.64
+Rf76	avC20#2	avC20#22	5.000000	$mt1	$W=4e-07
++ $X=22.47 $Y=3.74
+Rf77	avC23#8	avC23#9	3.559062	$mt1	$W=4e-07
++ $X=22.95 $Y=5.5595
+Rf78	avC23#9	avC23#10	0.462903	$mt1	$W=3e-07
++ $X=23.3 $Y=5.39
+Rf79	avC23#10	avC23#11	2.220832	$mt1	$W=3e-07
++ $X=23.6 $Y=3.395
+Rf80	avC19#2	avC19#21	5.358778	$mt1	$W=3e-07
++ $X=26.03 $Y=4.11
+Rf81	avC24#6	avC24#7	3.559062	$mt1	$W=4e-07
++ $X=26.33 $Y=5.7775
+Rf82	avC21#24	avC21#5	5.000000	$mt1	$W=4e-07
++ $X=26.715 $Y=4.64
+Rf83	avC20#5	avC20#25	5.000000	$mt1	$W=4e-07
++ $X=27.41 $Y=3.74
+Rf84	avC24#8	avC24#9	3.559062	$mt1	$W=4e-07
++ $X=27.89 $Y=5.5595
+Rf85	avC24#9	avC24#10	0.462903	$mt1	$W=3e-07
++ $X=28.24 $Y=5.39
+Rf86	avC24#10	avC24#11	2.220832	$mt1	$W=3e-07
++ $X=28.54 $Y=3.395
+Rf87	avC22#5	avC22#23	5.358778	$mt1	$W=3e-07
++ $X=30.97 $Y=4.11
+Rf88	avC25#6	avC25#7	3.559062	$mt1	$W=4e-07
++ $X=31.27 $Y=5.7775
+Rf89	avC18#21	avC18#2	5.000000	$mt1	$W=4e-07
++ $X=31.655 $Y=4.64
+Rf90	avC20#8	avC20#28	5.000000	$mt1	$W=4e-07
++ $X=32.35 $Y=3.74
+Rf91	avC25#8	avC25#9	3.559062	$mt1	$W=4e-07
++ $X=32.83 $Y=5.5595
+Rf92	avC25#9	avC25#10	0.156125	$mt1	$W=3e-07
++ $X=33.18 $Y=5.39
+Rf93	avC25#10	avC25#11	2.512742	$mt1	$W=3e-07
++ $X=33.48 $Y=4.07
+Rf94	avC25#10	avC25#12	0.144459	$mt1	$W=3e-07
++ $X=33.78 $Y=5.15
+Rf95	avC18#23	avC18#24	0.140000	$mt1	$W=3e-07
++ $X=34.48 $Y=3.78
+Rf96	avC20#29	avC20#30	0.140000	$mt1	$W=3e-07
++ $X=34.48 $Y=3.03
+Rf97	avC19#5	avC19#23	5.358778	$mt1	$W=3e-07
++ $X=35.91 $Y=4.11
+Rf98	avC26#6	avC26#7	3.559062	$mt1	$W=4e-07
++ $X=36.21 $Y=5.7775
+Rf99	avC18#25	avC18#5	5.000000	$mt1	$W=4e-07
++ $X=36.595 $Y=4.64
+Rf100	avC20#11	avC20#32	5.000000	$mt1	$W=4e-07
++ $X=37.29 $Y=3.74
+Rf101	avC26#8	avC26#9	3.559062	$mt1	$W=4e-07
++ $X=37.77 $Y=5.5595
+Rf102	avC26#9	avC26#10	0.462903	$mt1	$W=3e-07
++ $X=38.12 $Y=5.39
+Rf103	avC26#10	avC26#11	2.220832	$mt1	$W=3e-07
++ $X=38.42 $Y=3.395
+Rf104	avC18#27	avC18#28	0.140000	$mt1	$W=3e-07
++ $X=39.42 $Y=3.73
+Rf105	avC19#8	avC19#25	5.358778	$mt1	$W=3e-07
++ $X=40.85 $Y=4.11
+Rf106	avC30#6	avC30#7	3.559062	$mt1	$W=4e-07
++ $X=41.15 $Y=5.7775
+Rf107	avC18#29	avC18#8	5.000000	$mt1	$W=4e-07
++ $X=41.535 $Y=4.64
+Rf108	avC17#2	avC17#22	5.000000	$mt1	$W=4e-07
++ $X=42.23 $Y=3.74
+Rf109	avC30#8	avC30#9	3.559062	$mt1	$W=4e-07
++ $X=42.71 $Y=5.5595
+Rf110	avC30#9	avC30#10	0.462903	$mt1	$W=3e-07
++ $X=43.06 $Y=5.39
+Rf111	avC30#10	avC30#11	2.220832	$mt1	$W=3e-07
++ $X=43.36 $Y=3.395
+Rf112	avC18#31	avC18#32	0.140000	$mt1	$W=3e-07
++ $X=44.36 $Y=3.73
+Rf113	avC17#23	avC17#24	0.140000	$mt1	$W=3e-07
++ $X=44.36 $Y=3.03
+Rf114	avC22#8	avC22#25	5.358778	$mt1	$W=3e-07
++ $X=45.79 $Y=4.11
+Rf115	avC29#6	avC29#7	3.559062	$mt1	$W=4e-07
++ $X=46.09 $Y=5.7775
+Rf116	avC18#33	avC18#11	5.000000	$mt1	$W=4e-07
++ $X=46.475 $Y=4.64
+Rf117	avC17#5	avC17#26	5.000000	$mt1	$W=4e-07
++ $X=47.17 $Y=3.74
+Rf118	avC29#8	avC29#9	3.559062	$mt1	$W=4e-07
++ $X=47.65 $Y=5.5595
+Rf119	avC29#9	avC29#10	0.462903	$mt1	$W=3e-07
++ $X=48 $Y=5.39
+Rf120	avC29#10	avC29#11	2.220832	$mt1	$W=3e-07
++ $X=48.3 $Y=3.395
+Rf121	avC21#26	avC21#27	0.140000	$mt1	$W=3e-07
++ $X=49.3 $Y=3.83
+Rf122	avC17#27	avC17#28	0.140000	$mt1	$W=3e-07
++ $X=49.3 $Y=3.03
+Rf123	avC19#11	avC19#27	5.358778	$mt1	$W=3e-07
++ $X=50.73 $Y=4.11
+Rf124	avC28#6	avC28#7	3.559062	$mt1	$W=4e-07
++ $X=51.03 $Y=5.7775
+Rf125	avC21#28	avC21#8	5.000000	$mt1	$W=4e-07
++ $X=51.415 $Y=4.64
+Rf126	avC17#8	avC17#30	5.000000	$mt1	$W=4e-07
++ $X=52.11 $Y=3.74
+Rf127	avC28#8	avC28#9	3.559062	$mt1	$W=4e-07
++ $X=52.59 $Y=5.5595
+Rf128	avC28#9	avC28#10	0.462903	$mt1	$W=3e-07
++ $X=52.94 $Y=5.39
+Rf129	avC28#10	avC28#11	2.220832	$mt1	$W=3e-07
++ $X=53.24 $Y=3.395
+Rf130	avC21#30	avC21#31	0.140000	$mt1	$W=3e-07
++ $X=54.24 $Y=3.83
+Rf131	avC17#31	avC17#32	0.140000	$mt1	$W=3e-07
++ $X=54.24 $Y=3.03
+Rf132	avC22#11	avC22#27	5.358778	$mt1	$W=3e-07
++ $X=55.67 $Y=4.11
+Rf133	avC27#6	avC27#7	3.559062	$mt1	$W=4e-07
++ $X=55.97 $Y=5.7775
+Rf134	avC21#32	avC21#11	5.000000	$mt1	$W=4e-07
++ $X=56.355 $Y=4.64
+Rf135	avC17#11	avC17#34	5.000000	$mt1	$W=4e-07
++ $X=57.05 $Y=3.74
+Rf136	avC27#8	avC27#9	3.559062	$mt1	$W=4e-07
++ $X=57.53 $Y=5.5595
+Rf137	avC27#9	avC27#10	0.462903	$mt1	$W=3e-07
++ $X=57.88 $Y=5.39
+Rf138	avC27#10	avC27#11	2.220832	$mt1	$W=3e-07
++ $X=58.18 $Y=3.395
+Rf139	avC23#2	avC23#13	5.160557	$mt1	$W=3e-07
++ $X=59.92 $Y=3.695
+Rf140	d0#1	d0#2	1.874250	$mt1	$W=4e-07
++ $X=60.91 $Y=5.355
+Rf141	vdd#19	vdd#20	1.843625	$mt1	$W=4e-07
++ $X=61.69 $Y=5.355
+Rf142	d0#3	d0#4	1.874250	$mt1	$W=4e-07
++ $X=60.91 $Y=2.707
+Rf143	d0#4	d0#5	0.302023	$mt1	$W=3e-07	$X=61.6 $Y=3.03
+Rf144	avC24#2	avC24#13	5.160557	$mt1	$W=3e-07
++ $X=64.08 $Y=3.695
+Rf145	d1#1	d1#2	1.874250	$mt1	$W=4e-07
++ $X=65.07 $Y=5.355
+Rf146	vdd#21	vdd#22	1.843625	$mt1	$W=4e-07
++ $X=65.85 $Y=5.355
+Rf147	d1#3	d1#4	1.874250	$mt1	$W=4e-07
++ $X=65.07 $Y=2.707
+Rf148	d1#4	d1#5	0.302023	$mt1	$W=3e-07
++ $X=65.76 $Y=3.03
+Rf149	avC25#2	avC25#14	5.160557	$mt1	$W=3e-07
++ $X=68.24 $Y=3.695
+Rf150	d2#1	d2#2	1.874250	$mt1	$W=4e-07
++ $X=69.23 $Y=5.355
+Rf151	vdd#23	vdd#24	1.843625	$mt1	$W=4e-07
++ $X=70.01 $Y=5.355
+Rf152	d2#3	d2#4	1.874250	$mt1	$W=4e-07
++ $X=69.23 $Y=2.707
+Rf153	d2#4	d2#5	0.302023	$mt1	$W=3e-07
++ $X=69.92 $Y=3.03
+Rf154	avC26#2	avC26#13	5.160557	$mt1	$W=3e-07
++ $X=72.4 $Y=3.695
+Rf155	d3#1	d3#2	1.874250	$mt1	$W=4e-07
++ $X=73.39 $Y=5.355
+Rf156	vdd#25	vdd#26	1.843625	$mt1	$W=4e-07
++ $X=74.17 $Y=5.355
+Rf157	d3#3	d3#4	1.874250	$mt1	$W=4e-07
++ $X=73.39 $Y=2.707
+Rf158	d3#4	d3#5	0.302023	$mt1	$W=3e-07
++ $X=74.08 $Y=3.03
+Rf159	avC27#2	avC27#13	5.160557	$mt1	$W=3e-07
++ $X=76.56 $Y=3.695
+Rf160	d4#1	d4#2	1.874250	$mt1	$W=4e-07
++ $X=77.55 $Y=5.355
+Rf161	vdd#27	vdd#28	1.843625	$mt1	$W=4e-07
++ $X=78.33 $Y=5.355
+Rf162	d4#3	d4#4	1.874250	$mt1	$W=4e-07
++ $X=77.55 $Y=2.707
+Rf163	d4#4	d4#5	0.302023	$mt1	$W=3e-07
++ $X=78.24 $Y=3.03
+Rf164	avC28#2	avC28#13	5.160557	$mt1	$W=3e-07
++ $X=80.72 $Y=3.695
+Rf165	d5#1	d5#2	1.874250	$mt1	$W=4e-07
++ $X=81.71 $Y=5.355
+Rf166	vdd#29	vdd#30	1.843625	$mt1	$W=4e-07
++ $X=82.49 $Y=5.355
+Rf167	d5#3	d5#4	1.874250	$mt1	$W=4e-07
++ $X=81.71 $Y=2.707
+Rf168	d5#4	d5#5	0.302023	$mt1	$W=3e-07	$X=82.4 $Y=3.03
+Rf169	avC29#2	avC29#13	5.160557	$mt1	$W=3e-07
++ $X=84.88 $Y=3.695
+Rf170	d6#1	d6#2	1.874250	$mt1	$W=4e-07
++ $X=85.87 $Y=5.355
+Rf171	vdd#31	vdd#32	1.843625	$mt1	$W=4e-07
++ $X=86.65 $Y=5.355
+Rf172	d6#3	d6#4	1.874250	$mt1	$W=4e-07
++ $X=85.87 $Y=2.707
+Rf173	d6#4	d6#5	0.302023	$mt1	$W=3e-07
++ $X=86.56 $Y=3.03
+Rf174	avC30#2	avC30#13	5.160557	$mt1	$W=3e-07
++ $X=89.04 $Y=3.695
+Rf175	d7#1	d7#2	1.874250	$mt1	$W=4e-07
++ $X=90.03 $Y=5.355
+Rf176	vdd#33	vdd#34	1.843625	$mt1	$W=4e-07
++ $X=90.81 $Y=5.355
+Rf177	d0#6	d0#7	0.003182	$mt1	$W=5.5e-07
++ $X=94.65 $Y=7.24
+Rf178	d0#8	d0	0.003182	$mt1	$W=5.5e-07
++ $X=94.8495 $Y=7.2775
+Rf179	d0#7	d0#8	0.034913	$mt1	$W=4e-07
++ $X=94.7495 $Y=7.265
+Rf180	d1	d1#6	0.034913	$mt1	$W=4e-07	$X=94.7 $Y=6.54
+Rf181	d2	d2#6	0.034913	$mt1	$W=4e-07
++ $X=94.7 $Y=5.525
+Rf182	d3	d3#6	0.034913	$mt1	$W=4e-07
++ $X=94.7 $Y=4.525
+Rf183	d4	d4#6	0.034913	$mt1	$W=4e-07	$X=94.7 $Y=3.52
+Rf184	d5	d5#6	0.034913	$mt1	$W=4e-07
++ $X=94.7 $Y=2.515
+Rf185	d6	d6#6	0.034913	$mt1	$W=4e-07
++ $X=94.7 $Y=1.505
+Rf186	d7#3	d7#4	1.874250	$mt1	$W=4e-07
++ $X=90.03 $Y=2.707
+Rf187	d7#4	d7#5	1.518844	$mt1	$W=3e-07
++ $X=90.77 $Y=3.03
+Rf188	d7#5	d7	0.034913	$mt1	$W=4e-07	$X=94.7 $Y=0.8
+Rf189	vdd#35	vdd#36	1.319746	$mt1	$W=3e-07
++ $X=92.2255 $Y=7.89
+Rf190	vdd#36	vdd#37	0.859060	$mt1	$W=3e-07
++ $X=87.95 $Y=7.89
+Rf191	vdd#37	vdd#38	0.859060	$mt1	$W=3e-07
++ $X=83.79 $Y=7.89
+Rf192	vdd#38	vdd#39	0.859060	$mt1	$W=3e-07
++ $X=79.63 $Y=7.89
+Rf193	vdd#39	vdd#40	0.859060	$mt1	$W=3e-07
++ $X=75.47 $Y=7.89
+Rf194	vdd#40	vdd#41	0.859060	$mt1	$W=3e-07
++ $X=71.31 $Y=7.89
+Rf195	vdd#41	vdd#42	0.859060	$mt1	$W=3e-07
++ $X=67.15 $Y=7.89
+Rf196	vdd#42	vdd#43	0.859060	$mt1	$W=3e-07
++ $X=62.99 $Y=7.89
+Rf197	vdd#43	vdd#44	0.694888	$mt1	$W=3e-07
++ $X=58.14 $Y=7.89
+Rf198	vdd#44	vdd#46	0.064452	$mt1	$W=4e-07
++ $X=56.75 $Y=7.59
+Rf199	vdd#46	vdd#47	0.265125	$mt1	$W=4e-07
++ $X=56.045 $Y=7.24
+Rf200	vdd#36	vdd#48	0.084856	$mt1	$W=4e-07
++ $X=89.25 $Y=7.54
+Rf201	vdd#48	vdd#49	0.224821	$mt1	$W=4e-07
++ $X=89.25 $Y=6.6275
+Rf202	vdd#49	vdd#50	1.843625	$mt1	$W=4e-07
++ $X=89.25 $Y=5.355
+Rf203	vdd#37	vdd#51	0.084856	$mt1	$W=4e-07
++ $X=85.09 $Y=7.54
+Rf204	vdd#51	vdd#52	0.224821	$mt1	$W=4e-07
++ $X=85.09 $Y=6.6275
+Rf205	vdd#52	vdd#53	1.843625	$mt1	$W=4e-07
++ $X=85.09 $Y=5.355
+Rf206	vdd#38	vdd#54	0.084856	$mt1	$W=4e-07
++ $X=80.93 $Y=7.54
+Rf207	vdd#54	vdd#55	0.224821	$mt1	$W=4e-07
++ $X=80.93 $Y=6.6275
+Rf208	vdd#55	vdd#56	1.843625	$mt1	$W=4e-07
++ $X=80.93 $Y=5.355
+Rf209	vdd#39	vdd#57	0.084856	$mt1	$W=4e-07
++ $X=76.77 $Y=7.54
+Rf210	vdd#57	vdd#58	0.224821	$mt1	$W=4e-07
++ $X=76.77 $Y=6.6275
+Rf211	vdd#58	vdd#59	1.843625	$mt1	$W=4e-07
++ $X=76.77 $Y=5.355
+Rf212	vdd#40	vdd#60	0.084856	$mt1	$W=4e-07
++ $X=72.61 $Y=7.54
+Rf213	vdd#60	vdd#61	0.224821	$mt1	$W=4e-07
++ $X=72.61 $Y=6.6275
+Rf214	vdd#61	vdd#62	1.843625	$mt1	$W=4e-07
++ $X=72.61 $Y=5.355
+Rf215	vdd#41	vdd#63	0.084856	$mt1	$W=4e-07
++ $X=68.45 $Y=7.54
+Rf216	vdd#63	vdd#64	0.224821	$mt1	$W=4e-07
++ $X=68.45 $Y=6.6275
+Rf217	vdd#64	vdd#65	1.843625	$mt1	$W=4e-07
++ $X=68.45 $Y=5.355
+Rf218	vdd#42	vdd#66	0.084856	$mt1	$W=4e-07
++ $X=64.29 $Y=7.54
+Rf219	vdd#66	vdd#67	0.224821	$mt1	$W=4e-07
++ $X=64.29 $Y=6.6275
+Rf220	vdd#67	vdd#68	1.843625	$mt1	$W=4e-07
++ $X=64.29 $Y=5.355
+Rf221	vdd#43	vdd#69	0.084856	$mt1	$W=4e-07
++ $X=60.13 $Y=7.54
+Rf222	vdd#69	vdd#70	0.224821	$mt1	$W=4e-07
++ $X=60.13 $Y=6.6275
+Rf223	vdd#70	vdd#71	1.843625	$mt1	$W=4e-07
++ $X=60.13 $Y=5.355
+Rf224	vdd#46	vdd#72	3.732802	$mt1	$W=4e-07
++ $X=56.75 $Y=6.6775
+Rf225	vdd#47	vdd#73	3.755938	$mt1	$W=4e-07
++ $X=55.19 $Y=6.6775
+Rf226	vdd#48	vdd#74	1.857864	$mt1	$W=4e-07
++ $X=89.64 $Y=7.19
+Rf227	vdd#51	vdd#75	1.857864	$mt1	$W=4e-07
++ $X=85.48 $Y=7.19
+Rf228	vdd#54	vdd#76	1.857864	$mt1	$W=4e-07
++ $X=81.32 $Y=7.19
+Rf229	vdd#57	vdd#77	1.857864	$mt1	$W=4e-07
++ $X=77.16 $Y=7.19
+Rf230	vdd#60	vdd#78	1.857864	$mt1	$W=4e-07	$X=73 $Y=7.19
+Rf231	vdd#63	vdd#79	1.857864	$mt1	$W=4e-07
++ $X=68.84 $Y=7.19
+Rf232	vdd#66	vdd#80	1.857864	$mt1	$W=4e-07
++ $X=64.68 $Y=7.19
+Rf233	vdd#69	vdd#81	1.857864	$mt1	$W=4e-07
++ $X=60.52 $Y=7.19
+Rf234	vdd#47	vdd#82	0.087588	$mt1	$W=4e-07
++ $X=55.19 $Y=7.59
+Rf235	vdd#82	vdd#83	0.780716	$mt1	$W=3e-07	$X=53.5 $Y=7.89
+Rf236	vdd#83	vdd#85	0.064452	$mt1	$W=4e-07
++ $X=51.81 $Y=7.59
+Rf237	vdd#85	vdd#86	3.732802	$mt1	$W=4e-07
++ $X=51.81 $Y=6.6775
+Rf238	vdd#82	vdd#87	0.178025	$mt1	$W=3e-07
++ $X=55.39 $Y=7.89
+Rf239	vdd#85	vdd#88	0.265125	$mt1	$W=4e-07
++ $X=51.105 $Y=7.24
+Rf240	vdd#88	vdd#89	3.755938	$mt1	$W=4e-07
++ $X=50.25 $Y=6.6775
+Rf241	vdd#87	vdd#44	0.178025	$mt1	$W=3e-07
++ $X=56.55 $Y=7.89
+Rf242	vdd#88	vdd#90	0.087588	$mt1	$W=4e-07
++ $X=50.25 $Y=7.59
+Rf243	vdd#90	vdd	0.637691	$mt1	$W=3e-07
++ $X=48.7755 $Y=7.89
+Rf244	vdd	vdd#91	0.143025	$mt1	$W=3e-07
++ $X=47.285 $Y=7.89
+Rf245	vdd#91	vdd#93	0.064452	$mt1	$W=4e-07
++ $X=46.87 $Y=7.59
+Rf246	vdd#93	vdd#94	3.732802	$mt1	$W=4e-07
++ $X=46.87 $Y=6.6775
+Rf247	vdd#90	vdd#95	0.178025	$mt1	$W=3e-07
++ $X=50.45 $Y=7.89
+Rf248	vdd#93	vdd#96	0.265125	$mt1	$W=4e-07
++ $X=46.165 $Y=7.24
+Rf249	vdd#96	vdd#97	3.755938	$mt1	$W=4e-07
++ $X=45.31 $Y=6.6775
+Rf250	vdd#95	vdd#83	0.178025	$mt1	$W=3e-07
++ $X=51.61 $Y=7.89
+Rf251	vdd#96	vdd#98	0.087588	$mt1	$W=4e-07
++ $X=45.31 $Y=7.59
+Rf252	vdd#98	vdd#99	0.780716	$mt1	$W=3e-07
++ $X=43.62 $Y=7.89
+Rf253	vdd#99	vdd#101	0.064452	$mt1	$W=4e-07
++ $X=41.93 $Y=7.59
+Rf254	vdd#101	vdd#102	3.732802	$mt1	$W=4e-07
++ $X=41.93 $Y=6.6775
+Rf255	vdd#98	vdd#103	0.178025	$mt1	$W=3e-07
++ $X=45.51 $Y=7.89
+Rf256	vdd#101	vdd#104	0.265125	$mt1	$W=4e-07
++ $X=41.225 $Y=7.24
+Rf257	vdd#104	vdd#105	3.755938	$mt1	$W=4e-07
++ $X=40.37 $Y=6.6775
+Rf258	vdd#103	vdd#91	0.178025	$mt1	$W=3e-07
++ $X=46.67 $Y=7.89
+Rf259	vdd#104	vdd#106	0.087588	$mt1	$W=4e-07
++ $X=40.37 $Y=7.59
+Rf260	vdd#106	vdd#107	0.780716	$mt1	$W=3e-07
++ $X=38.68 $Y=7.89
+Rf261	vdd#107	vdd#109	0.064452	$mt1	$W=4e-07
++ $X=36.99 $Y=7.59
+Rf262	vdd#109	vdd#110	3.732802	$mt1	$W=4e-07
++ $X=36.99 $Y=6.6775
+Rf263	vdd#106	vdd#111	0.178025	$mt1	$W=3e-07
++ $X=40.57 $Y=7.89
+Rf264	vdd#109	vdd#112	0.265125	$mt1	$W=4e-07
++ $X=36.285 $Y=7.24
+Rf265	vdd#112	vdd#113	3.755938	$mt1	$W=4e-07
++ $X=35.43 $Y=6.6775
+Rf266	vdd#111	vdd#99	0.178025	$mt1	$W=3e-07
++ $X=41.73 $Y=7.89
+Rf267	vdd#112	vdd#114	0.087588	$mt1	$W=4e-07
++ $X=35.43 $Y=7.59
+Rf268	vdd#114	vdd#115	0.780716	$mt1	$W=3e-07
++ $X=33.74 $Y=7.89
+Rf269	vdd#115	vdd#117	0.064452	$mt1	$W=4e-07
++ $X=32.05 $Y=7.59
+Rf270	vdd#117	vdd#118	3.732802	$mt1	$W=4e-07
++ $X=32.05 $Y=6.6775
+Rf271	vdd#114	vdd#119	0.178025	$mt1	$W=3e-07
++ $X=35.63 $Y=7.89
+Rf272	vdd#117	vdd#120	0.265125	$mt1	$W=4e-07
++ $X=31.345 $Y=7.24
+Rf273	vdd#120	vdd#121	3.755938	$mt1	$W=4e-07
++ $X=30.49 $Y=6.6775
+Rf274	vdd#119	vdd#107	0.178025	$mt1	$W=3e-07
++ $X=36.79 $Y=7.89
+Rf275	vdd#120	vdd#122	0.087588	$mt1	$W=4e-07
++ $X=30.49 $Y=7.59
+Rf276	vdd#122	vdd#123	0.780716	$mt1	$W=3e-07
++ $X=28.8 $Y=7.89
+Rf277	vdd#123	vdd#125	0.064452	$mt1	$W=4e-07
++ $X=27.11 $Y=7.59
+Rf278	vdd#125	vdd#126	3.732802	$mt1	$W=4e-07
++ $X=27.11 $Y=6.6775
+Rf279	vdd#122	vdd#127	0.178025	$mt1	$W=3e-07
++ $X=30.69 $Y=7.89
+Rf280	vdd#125	vdd#128	0.265125	$mt1	$W=4e-07
++ $X=26.405 $Y=7.24
+Rf281	vdd#128	vdd#129	3.755938	$mt1	$W=4e-07
++ $X=25.55 $Y=6.6775
+Rf282	vdd#127	vdd#115	0.178025	$mt1	$W=3e-07
++ $X=31.85 $Y=7.89
+Rf283	vdd#128	vdd#130	0.087588	$mt1	$W=4e-07
++ $X=25.55 $Y=7.59
+Rf284	vdd#130	vdd#131	0.780716	$mt1	$W=3e-07
++ $X=23.86 $Y=7.89
+Rf285	vdd#131	vdd#133	0.064452	$mt1	$W=4e-07
++ $X=22.17 $Y=7.59
+Rf286	vdd#133	vdd#134	3.732802	$mt1	$W=4e-07
++ $X=22.17 $Y=6.6775
+Rf287	vdd#130	vdd#135	0.178025	$mt1	$W=3e-07
++ $X=25.75 $Y=7.89
+Rf288	vdd#133	vdd#136	0.265125	$mt1	$W=4e-07
++ $X=21.465 $Y=7.24
+Rf289	vdd#136	vdd#137	3.755938	$mt1	$W=4e-07
++ $X=20.61 $Y=6.6775
+Rf290	vdd#135	vdd#123	0.178025	$mt1	$W=3e-07
++ $X=26.91 $Y=7.89
+Rf291	vdd#136	vdd#138	0.087588	$mt1	$W=4e-07
++ $X=20.61 $Y=7.59
+Rf292	vdd#138	vdd#139	0.339554	$mt1	$W=3e-07
++ $X=20.11 $Y=7.89
+Rf293	vdd#139	vdd#140	0.124180	$mt1	$W=4e-07
++ $X=17.45 $Y=6.17
+Rf294	vdd#140	vdd#141	0.194196	$mt1	$W=4e-07
++ $X=17.45 $Y=5.2575
+Rf296	vdd#141	vdd#142	7.127750	$mt1	$W=4e-07
++ $X=17.45 $Y=4.3505
+Rf297	vdd#138	vdd#144	0.178025	$mt1	$W=3e-07
++ $X=20.81 $Y=7.89
+Rf298	vdd#139	vdd#145	0.128117	$mt1	$W=1.72e-06
++ $X=15.87 $Y=7.18
+Rf299	vdd#145	vdd#146	0.124180	$mt1	$W=4e-07
++ $X=14.29 $Y=6.17
+Rf300	vdd#146	vdd#147	0.194196	$mt1	$W=4e-07
++ $X=14.29 $Y=5.2575
+Rf302	vdd#147	vdd#148	7.127750	$mt1	$W=4e-07
++ $X=14.29 $Y=4.3505
+Rf303	vdd#140	vdd#150	1.857864	$mt1	$W=4e-07
++ $X=17.84 $Y=5.82
+Rf304	vdd#144	vdd#131	0.178025	$mt1	$W=3e-07
++ $X=21.97 $Y=7.89
+Rf305	vdd#145	vdd#151	0.128117	$mt1	$W=1.72e-06
++ $X=12.71 $Y=7.18
+Rf306	vdd#151	vdd#152	0.124180	$mt1	$W=4e-07
++ $X=11.13 $Y=6.17
+Rf307	vdd#152	vdd#153	0.194196	$mt1	$W=4e-07
++ $X=11.13 $Y=5.2575
+Rf309	vdd#153	vdd#154	7.127750	$mt1	$W=4e-07
++ $X=11.13 $Y=4.3505
+Rf310	vdd#146	vdd#156	1.857864	$mt1	$W=4e-07
++ $X=14.68 $Y=5.82
+Rf311	vdd#151	vdd#157	0.128117	$mt1	$W=1.72e-06
++ $X=9.55 $Y=7.18
+Rf312	vdd#157	vdd#158	0.124180	$mt1	$W=4e-07
++ $X=7.97 $Y=6.17
+Rf313	vdd#158	vdd#159	0.194196	$mt1	$W=4e-07
++ $X=7.97 $Y=5.2575
+Rf315	vdd#159	vdd#160	7.127750	$mt1	$W=4e-07
++ $X=7.97 $Y=4.3505
+Rf316	vdd#152	vdd#162	1.857864	$mt1	$W=4e-07
++ $X=11.52 $Y=5.82
+Rf317	vdd#157	vdd#163	0.128117	$mt1	$W=1.72e-06
++ $X=6.39 $Y=7.18
+Rf318	vdd#163	vdd#164	0.124180	$mt1	$W=4e-07
++ $X=4.81 $Y=6.17
+Rf319	vdd#164	vdd#165	0.194196	$mt1	$W=4e-07
++ $X=4.81 $Y=5.2575
+Rf321	vdd#165	vdd#166	7.127750	$mt1	$W=4e-07
++ $X=4.81 $Y=4.3505
+Rf322	vdd#158	vdd#168	1.857864	$mt1	$W=4e-07
++ $X=8.36 $Y=5.82
+Rf323	vdd#163	vdd#169	0.128117	$mt1	$W=1.72e-06
++ $X=3.23 $Y=7.18
+Rf324	vdd#169	vdd#170	0.124180	$mt1	$W=4e-07
++ $X=1.65 $Y=6.17
+Rf325	vdd#170	vdd#171	0.194196	$mt1	$W=4e-07
++ $X=1.65 $Y=5.2575
+Rf327	vdd#171	vdd#172	7.127750	$mt1	$W=4e-07
++ $X=1.65 $Y=4.3505
+Rf328	vdd#164	vdd#174	1.857864	$mt1	$W=4e-07
++ $X=5.2 $Y=5.82
+Rf329	vdd#169	vdd#175	0.251947	$mt1	$W=3e-07
++ $X=0.425 $Y=7.89
+Rf330	vdd#170	vdd#176	1.857864	$mt1	$W=4e-07
++ $X=2.04 $Y=5.82
+Rf331	vdd#45	vdd#46	2.333333	$mt1	$W=4e-07
++ $X=56.895 $Y=7.24
+Rf332	vdd#45	vdd#47	7.000000	$mt1	$W=4e-07
++ $X=55.38 $Y=7.24
+Rf333	vdd#84	vdd#85	2.333333	$mt1	$W=4e-07
++ $X=51.955 $Y=7.24
+Rf334	vdd#84	vdd#88	7.000000	$mt1	$W=4e-07
++ $X=50.44 $Y=7.24
+Rf335	vdd#92	vdd#93	2.333333	$mt1	$W=4e-07
++ $X=47.015 $Y=7.24
+Rf336	vdd#92	vdd#96	7.000000	$mt1	$W=4e-07	$X=45.5 $Y=7.24
+Rf337	vdd#100	vdd#101	2.333333	$mt1	$W=4e-07
++ $X=42.075 $Y=7.24
+Rf338	vdd#100	vdd#104	7.000000	$mt1	$W=4e-07
++ $X=40.56 $Y=7.24
+Rf339	vdd#108	vdd#109	2.333333	$mt1	$W=4e-07
++ $X=37.135 $Y=7.24
+Rf340	vdd#108	vdd#112	7.000000	$mt1	$W=4e-07
++ $X=35.62 $Y=7.24
+Rf341	vdd#116	vdd#117	2.333333	$mt1	$W=4e-07
++ $X=32.195 $Y=7.24
+Rf342	vdd#116	vdd#120	7.000000	$mt1	$W=4e-07
++ $X=30.68 $Y=7.24
+Rf343	vdd#124	vdd#125	2.333333	$mt1	$W=4e-07
++ $X=27.255 $Y=7.24
+Rf344	vdd#124	vdd#128	7.000000	$mt1	$W=4e-07
++ $X=25.74 $Y=7.24
+Rf345	vdd#132	vdd#133	2.333333	$mt1	$W=4e-07
++ $X=22.315 $Y=7.24
+Rf346	vdd#132	vdd#136	7.000000	$mt1	$W=4e-07
++ $X=20.8 $Y=7.24
+Rf347	vdd#142	vdd#141	7.000000	$mt1	$W=4e-07
++ $X=17.45 $Y=4.695
+Rf348	vdd#148	vdd#147	7.000000	$mt1	$W=4e-07
++ $X=14.29 $Y=4.695
+Rf349	vdd#154	vdd#153	7.000000	$mt1	$W=4e-07
++ $X=11.13 $Y=4.695
+Rf350	vdd#160	vdd#159	7.000000	$mt1	$W=4e-07
++ $X=7.97 $Y=4.695
+Rf351	vdd#166	vdd#165	7.000000	$mt1	$W=4e-07
++ $X=4.81 $Y=4.695
+Rf352	vdd#172	vdd#171	7.000000	$mt1	$W=4e-07
++ $X=1.65 $Y=4.695
+Rf353	gnd#1	gnd#2	1.238150	$mt1	$W=3e-07
++ $X=92.6155 $Y=0.15
+Rf354	gnd#2	gnd#3	0.945866	$mt1	$W=3e-07
++ $X=87.56 $Y=0.15
+Rf355	gnd#3	gnd#4	0.945866	$mt1	$W=3e-07	$X=83.4 $Y=0.15
+Rf356	gnd#4	gnd#5	0.945866	$mt1	$W=3e-07
++ $X=79.24 $Y=0.15
+Rf357	gnd#5	gnd#6	0.945866	$mt1	$W=3e-07
++ $X=75.08 $Y=0.15
+Rf358	gnd#6	gnd#7	0.945866	$mt1	$W=3e-07
++ $X=70.92 $Y=0.15
+Rf359	gnd#7	gnd#8	0.945866	$mt1	$W=3e-07
++ $X=66.76 $Y=0.15
+Rf360	gnd#8	gnd#9	0.945866	$mt1	$W=3e-07	$X=62.6 $Y=0.15
+Rf361	gnd#9	gnd#10	1.114720	$mt1	$W=3e-07
++ $X=57.975 $Y=0.15
+Rf362	gnd#10	gnd#11	1.136574	$mt1	$W=3e-07
++ $X=53.185 $Y=0.15
+Rf363	gnd#11	gnd	0.742120	$mt1	$W=3e-07
++ $X=48.9255 $Y=0.15
+Rf364	gnd	gnd#12	0.394454	$mt1	$W=3e-07
++ $X=46.82 $Y=0.15
+Rf365	gnd#12	gnd#13	1.136574	$mt1	$W=3e-07
++ $X=43.305 $Y=0.15
+Rf366	gnd#13	gnd#14	1.136574	$mt1	$W=3e-07
++ $X=38.365 $Y=0.15
+Rf367	gnd#14	gnd#15	1.136574	$mt1	$W=3e-07
++ $X=33.425 $Y=0.15
+Rf368	gnd#15	gnd#16	1.136574	$mt1	$W=3e-07
++ $X=28.485 $Y=0.15
+Rf369	gnd#16	gnd#17	1.136574	$mt1	$W=3e-07
++ $X=23.545 $Y=0.15
+Rf370	gnd#17	gnd#19	0.652445	$mt1	$W=3e-07
++ $X=19.57 $Y=0.15
+Rf371	gnd#19	gnd#20	0.078000	$mt1	$W=7e-07
++ $X=17.8605 $Y=0.35
+Rf372	gnd#20	gnd#22	0.525325	$mt1	$W=3e-07
++ $X=16.26 $Y=0.15
+Rf373	gnd#22	gnd#23	0.078000	$mt1	$W=7e-07
++ $X=14.7005 $Y=0.35
+Rf374	gnd#23	gnd#25	0.525325	$mt1	$W=3e-07	$X=13.1 $Y=0.15
+Rf375	gnd#25	gnd#26	0.078000	$mt1	$W=7e-07
++ $X=11.5405 $Y=0.35
+Rf376	gnd#26	gnd#28	0.525325	$mt1	$W=3e-07	$X=9.94 $Y=0.15
+Rf377	gnd#28	gnd#29	0.078000	$mt1	$W=7e-07
++ $X=8.3805 $Y=0.35
+Rf378	gnd#29	gnd#31	0.525325	$mt1	$W=3e-07	$X=6.78 $Y=0.15
+Rf379	gnd#31	gnd#32	0.078000	$mt1	$W=7e-07
++ $X=5.2205 $Y=0.35
+Rf380	gnd#32	gnd#34	0.525325	$mt1	$W=3e-07	$X=3.62 $Y=0.15
+Rf381	gnd#34	gnd#35	0.078000	$mt1	$W=7e-07
++ $X=2.0605 $Y=0.35
+Rf382	gnd#35	gnd#36	0.358333	$mt1	$W=3e-07
++ $X=0.725 $Y=0.15
+Rf383	gnd#2	gnd#38	0.011894	$mt1	$W=1.18e-06
++ $X=89.64 $Y=0.32
+Rf385	gnd#38	gnd#40	2.059082	$mt1	$W=4e-07
++ $X=89.25 $Y=1.0625
+Rf386	gnd#3	gnd#42	0.011894	$mt1	$W=1.18e-06
++ $X=85.48 $Y=0.32
+Rf388	gnd#42	gnd#44	2.059082	$mt1	$W=4e-07
++ $X=85.09 $Y=1.0625
+Rf389	gnd#4	gnd#46	0.011894	$mt1	$W=1.18e-06
++ $X=81.32 $Y=0.32
+Rf391	gnd#46	gnd#48	2.059082	$mt1	$W=4e-07
++ $X=80.93 $Y=1.0625
+Rf392	gnd#5	gnd#50	0.011894	$mt1	$W=1.18e-06
++ $X=77.16 $Y=0.32
+Rf394	gnd#50	gnd#52	2.059082	$mt1	$W=4e-07
++ $X=76.77 $Y=1.0625
+Rf395	gnd#6	gnd#54	0.011894	$mt1	$W=1.18e-06	$X=73 $Y=0.32
+Rf397	gnd#54	gnd#56	2.059082	$mt1	$W=4e-07
++ $X=72.61 $Y=1.0625
+Rf398	gnd#7	gnd#58	0.011894	$mt1	$W=1.18e-06
++ $X=68.84 $Y=0.32
+Rf400	gnd#58	gnd#60	2.059082	$mt1	$W=4e-07
++ $X=68.45 $Y=1.0625
+Rf401	gnd#8	gnd#62	0.011894	$mt1	$W=1.18e-06
++ $X=64.68 $Y=0.32
+Rf403	gnd#62	gnd#64	2.059082	$mt1	$W=4e-07
++ $X=64.29 $Y=1.0625
+Rf404	gnd#9	gnd#66	0.011894	$mt1	$W=1.18e-06
++ $X=60.52 $Y=0.32
+Rf406	gnd#66	gnd#68	2.059082	$mt1	$W=4e-07
++ $X=60.13 $Y=1.0625
+Rf407	gnd#10	gnd#70	0.019226	$mt1	$W=7.3e-07
++ $X=55.655 $Y=0.32
+Rf408	gnd#70	gnd#71	2.053897	$mt1	$W=4e-07
++ $X=55.49 $Y=1.0625
+Rf409	gnd#11	gnd#73	0.019226	$mt1	$W=7.3e-07
++ $X=50.715 $Y=0.32
+Rf410	gnd#73	gnd#74	2.053897	$mt1	$W=4e-07
++ $X=50.55 $Y=1.0625
+Rf411	gnd#12	gnd#76	0.019226	$mt1	$W=7.3e-07
++ $X=45.775 $Y=0.32
+Rf412	gnd#76	gnd#77	2.053897	$mt1	$W=4e-07
++ $X=45.61 $Y=1.0625
+Rf413	gnd#13	gnd#79	0.019226	$mt1	$W=7.3e-07
++ $X=40.835 $Y=0.32
+Rf414	gnd#79	gnd#80	2.053897	$mt1	$W=4e-07
++ $X=40.67 $Y=1.0625
+Rf415	gnd#14	gnd#82	0.019226	$mt1	$W=7.3e-07
++ $X=35.895 $Y=0.32
+Rf416	gnd#82	gnd#83	2.053897	$mt1	$W=4e-07
++ $X=35.73 $Y=1.0625
+Rf417	gnd#15	gnd#85	0.019226	$mt1	$W=7.3e-07
++ $X=30.955 $Y=0.32
+Rf418	gnd#85	gnd#86	2.053897	$mt1	$W=4e-07
++ $X=30.79 $Y=1.0625
+Rf419	gnd#16	gnd#88	0.019226	$mt1	$W=7.3e-07
++ $X=26.015 $Y=0.32
+Rf420	gnd#88	gnd#89	2.053897	$mt1	$W=4e-07
++ $X=25.85 $Y=1.0625
+Rf421	gnd#17	gnd#91	0.019226	$mt1	$W=7.3e-07
++ $X=21.075 $Y=0.32
+Rf422	gnd#91	gnd#92	2.053897	$mt1	$W=4e-07
++ $X=20.91 $Y=1.0625
+Rf423	gnd#20	gnd#94	0.196875	$mt1	$W=4e-07
++ $X=17.45 $Y=1.0625
+Rf424	gnd#94	gnd#93	7.128625	$mt1	$W=4e-07
++ $X=17.45 $Y=1.992
+Rf425	gnd#23	gnd#96	0.196875	$mt1	$W=4e-07
++ $X=14.29 $Y=1.0625
+Rf426	gnd#96	gnd#95	7.128625	$mt1	$W=4e-07
++ $X=14.29 $Y=1.992
+Rf427	gnd#26	gnd#98	0.196875	$mt1	$W=4e-07
++ $X=11.13 $Y=1.0625
+Rf428	gnd#98	gnd#97	7.128625	$mt1	$W=4e-07
++ $X=11.13 $Y=1.992
+Rf429	gnd#29	gnd#100	0.196875	$mt1	$W=4e-07
++ $X=7.97 $Y=1.0625
+Rf430	gnd#100	gnd#99	7.128625	$mt1	$W=4e-07
++ $X=7.97 $Y=1.992
+Rf431	gnd#32	gnd#102	0.196875	$mt1	$W=4e-07
++ $X=4.81 $Y=1.0625
+Rf432	gnd#102	gnd#101	7.128625	$mt1	$W=4e-07
++ $X=4.81 $Y=1.992
+Rf433	gnd#35	gnd#104	0.196875	$mt1	$W=4e-07
++ $X=1.65 $Y=1.0625
+Rf434	gnd#104	gnd#103	7.128625	$mt1	$W=4e-07
++ $X=1.65 $Y=1.992
+Rf435	gnd#18	gnd#19	7.000000	$mt1	$W=3e-07	$X=18.23 $Y=0.5
+Rf436	gnd#18	gnd#20	7.000000	$mt1	$W=7e-07	$X=17.45 $Y=0.5
+Rf437	gnd#21	gnd#22	7.000000	$mt1	$W=3e-07	$X=15.07 $Y=0.5
+Rf438	gnd#21	gnd#23	7.000000	$mt1	$W=7e-07	$X=14.29 $Y=0.5
+Rf439	gnd#24	gnd#25	7.000000	$mt1	$W=3e-07	$X=11.91 $Y=0.5
+Rf440	gnd#24	gnd#26	7.000000	$mt1	$W=7e-07	$X=11.13 $Y=0.5
+Rf441	gnd#27	gnd#28	7.000000	$mt1	$W=3e-07	$X=8.75 $Y=0.5
+Rf442	gnd#27	gnd#29	7.000000	$mt1	$W=7e-07	$X=7.97 $Y=0.5
+Rf443	gnd#30	gnd#31	7.000000	$mt1	$W=3e-07	$X=5.59 $Y=0.5
+Rf444	gnd#30	gnd#32	7.000000	$mt1	$W=7e-07	$X=4.81 $Y=0.5
+Rf445	gnd#33	gnd#34	7.000000	$mt1	$W=3e-07	$X=2.43 $Y=0.5
+Rf446	gnd#33	gnd#35	7.000000	$mt1	$W=7e-07	$X=1.65 $Y=0.5
+Rf447	gnd#37	gnd#38	7.000000	$mt1	$W=1.18e-06	$X=90.03 $Y=0.5
+Rf448	gnd#37	gnd#38	7.000000	$mt1	$W=1.18e-06	$X=89.25 $Y=0.5
+Rf449	gnd#41	gnd#42	7.000000	$mt1	$W=1.18e-06	$X=85.87 $Y=0.5
+Rf450	gnd#41	gnd#42	7.000000	$mt1	$W=1.18e-06	$X=85.09 $Y=0.5
+Rf451	gnd#45	gnd#46	7.000000	$mt1	$W=1.18e-06	$X=81.71 $Y=0.5
+Rf452	gnd#45	gnd#46	7.000000	$mt1	$W=1.18e-06	$X=80.93 $Y=0.5
+Rf453	gnd#49	gnd#50	7.000000	$mt1	$W=1.18e-06	$X=77.55 $Y=0.5
+Rf454	gnd#49	gnd#50	7.000000	$mt1	$W=1.18e-06	$X=76.77 $Y=0.5
+Rf455	gnd#53	gnd#54	7.000000	$mt1	$W=1.18e-06	$X=73.39 $Y=0.5
+Rf456	gnd#53	gnd#54	7.000000	$mt1	$W=1.18e-06	$X=72.61 $Y=0.5
+Rf457	gnd#57	gnd#58	7.000000	$mt1	$W=1.18e-06	$X=69.23 $Y=0.5
+Rf458	gnd#57	gnd#58	7.000000	$mt1	$W=1.18e-06	$X=68.45 $Y=0.5
+Rf459	gnd#61	gnd#62	7.000000	$mt1	$W=1.18e-06	$X=65.07 $Y=0.5
+Rf460	gnd#61	gnd#62	7.000000	$mt1	$W=1.18e-06	$X=64.29 $Y=0.5
+Rf461	gnd#65	gnd#66	7.000000	$mt1	$W=1.18e-06	$X=60.91 $Y=0.5
+Rf462	gnd#65	gnd#66	7.000000	$mt1	$W=1.18e-06	$X=60.13 $Y=0.5
+Rf463	gnd#69	gnd#70	7.000000	$mt1	$W=7.3e-07
++ $X=55.655 $Y=0.5
+Rf464	gnd#72	gnd#73	7.000000	$mt1	$W=7.3e-07
++ $X=50.715 $Y=0.5
+Rf465	gnd#75	gnd#76	7.000000	$mt1	$W=7.3e-07
++ $X=45.775 $Y=0.5
+Rf466	gnd#78	gnd#79	7.000000	$mt1	$W=7.3e-07
++ $X=40.835 $Y=0.5
+Rf467	gnd#81	gnd#82	7.000000	$mt1	$W=7.3e-07
++ $X=35.895 $Y=0.5
+Rf468	gnd#84	gnd#85	7.000000	$mt1	$W=7.3e-07
++ $X=30.955 $Y=0.5
+Rf469	gnd#87	gnd#88	7.000000	$mt1	$W=7.3e-07
++ $X=26.015 $Y=0.5
+Rf470	gnd#90	gnd#91	7.000000	$mt1	$W=7.3e-07
++ $X=21.075 $Y=0.5
+Rf471	gnd#93	gnd#94	7.000000	$mt1	$W=4e-07
++ $X=17.45 $Y=1.625
+Rf472	gnd#95	gnd#96	7.000000	$mt1	$W=4e-07
++ $X=14.29 $Y=1.625
+Rf473	gnd#97	gnd#98	7.000000	$mt1	$W=4e-07
++ $X=11.13 $Y=1.625
+Rf474	gnd#99	gnd#100	7.000000	$mt1	$W=4e-07
++ $X=7.97 $Y=1.625
+Rf475	gnd#101	gnd#102	7.000000	$mt1	$W=4e-07
++ $X=4.81 $Y=1.625
+Rf476	gnd#103	gnd#104	7.000000	$mt1	$W=4e-07
++ $X=1.65 $Y=1.625
+Rg1	vin3b#1	vin3b#2	43.120010	$poly	$W=1.8e-07
++ $X=2.533 $Y=3.37
+Rg3	vin3b#2	vin3b#4	19.170982	$poly	$W=1.8e-07
++ $X=2.04 $Y=2.76
+Rg4	vin3b#2	vin3b#5	19.379314	$poly	$W=1.8e-07
++ $X=2.04 $Y=3.5625
+Rg5	vin2b#1	vin2b#2	43.120010	$poly	$W=1.8e-07
++ $X=5.693 $Y=3.37
+Rg7	vin2b#2	vin2b#4	19.170982	$poly	$W=1.8e-07
++ $X=5.2 $Y=2.76
+Rg8	vin2b#2	vin2b#5	19.379314	$poly	$W=1.8e-07
++ $X=5.2 $Y=3.5625
+Rg9	vin1b#1	vin1b#2	43.120010	$poly	$W=1.8e-07
++ $X=8.853 $Y=3.37
+Rg11	vin1b#2	vin1b#4	19.170982	$poly	$W=1.8e-07
++ $X=8.36 $Y=2.76
+Rg12	vin1b#2	vin1b#5	19.379314	$poly	$W=1.8e-07
++ $X=8.36 $Y=3.5625
+Rg13	vin3#1	vin3#2	43.120010	$poly	$W=1.8e-07
++ $X=12.013 $Y=3.37
+Rg15	vin3#2	vin3#4	19.170982	$poly	$W=1.8e-07
++ $X=11.52 $Y=2.76
+Rg16	vin3#2	vin3#5	19.379314	$poly	$W=1.8e-07
++ $X=11.52 $Y=3.5625
+Rg17	vin2#1	vin2#2	43.120010	$poly	$W=1.8e-07
++ $X=15.173 $Y=3.37
+Rg19	vin2#2	vin2#4	19.170982	$poly	$W=1.8e-07
++ $X=14.68 $Y=2.76
+Rg20	vin2#2	vin2#5	19.379314	$poly	$W=1.8e-07
++ $X=14.68 $Y=3.5625
+Rg21	vin1#1	vin1#2	43.120010	$poly	$W=1.8e-07
++ $X=18.333 $Y=3.37
+Rg23	vin1#2	vin1#4	19.170982	$poly	$W=1.8e-07
++ $X=17.84 $Y=2.76
+Rg24	vin1#2	vin1#5	19.379314	$poly	$W=1.8e-07
++ $X=17.84 $Y=3.5625
+Rg25	avC22	avC22#2	14.595478	$poly	$W=1.8e-07
++ $X=21.3 $Y=3.3395
+Rg26	avC22#2	avC22#3	52.024025	$poly	$W=1.8e-07
++ $X=21 $Y=4.59
+Rg27	avC21	avC21#2	13.147852	$poly	$W=1.8e-07
++ $X=21.78 $Y=5.0405
+Rg28	avC21#2	avC21#3	50.647854	$poly	$W=1.8e-07
++ $X=21.78 $Y=3.79
+Rg29	avC20	avC20#2	52.024021	$poly	$W=1.8e-07
++ $X=22.56 $Y=4.5905
+Rg30	avC20#2	avC20#3	14.595478	$poly	$W=1.8e-07
++ $X=22.26 $Y=3.34
+Rg31	avC19	avC19#2	14.595478	$poly	$W=1.8e-07
++ $X=26.24 $Y=3.3395
+Rg32	avC19#2	avC19#3	52.024025	$poly	$W=1.8e-07
++ $X=25.94 $Y=4.59
+Rg33	avC21#4	avC21#5	13.147852	$poly	$W=1.8e-07
++ $X=26.72 $Y=5.0405
+Rg34	avC21#5	avC21#6	50.647854	$poly	$W=1.8e-07
++ $X=26.72 $Y=3.79
+Rg35	avC20#4	avC20#5	52.024021	$poly	$W=1.8e-07
++ $X=27.5 $Y=4.5905
+Rg36	avC20#5	avC20#6	14.595478	$poly	$W=1.8e-07
++ $X=27.2 $Y=3.34
+Rg37	avC22#4	avC22#5	14.595478	$poly	$W=1.8e-07
++ $X=31.18 $Y=3.3395
+Rg38	avC22#5	avC22#6	52.024025	$poly	$W=1.8e-07
++ $X=30.88 $Y=4.59
+Rg39	avC18	avC18#2	13.147852	$poly	$W=1.8e-07
++ $X=31.66 $Y=5.0405
+Rg40	avC18#2	avC18#3	50.647854	$poly	$W=1.8e-07
++ $X=31.66 $Y=3.79
+Rg41	avC20#7	avC20#8	52.024021	$poly	$W=1.8e-07
++ $X=32.44 $Y=4.5905
+Rg42	avC20#8	avC20#9	14.595478	$poly	$W=1.8e-07
++ $X=32.14 $Y=3.34
+Rg43	avC19#4	avC19#5	14.595478	$poly	$W=1.8e-07
++ $X=36.12 $Y=3.3395
+Rg44	avC19#5	avC19#6	52.024025	$poly	$W=1.8e-07
++ $X=35.82 $Y=4.59
+Rg45	avC18#4	avC18#5	13.147852	$poly	$W=1.8e-07
++ $X=36.6 $Y=5.0405
+Rg46	avC18#5	avC18#6	50.647854	$poly	$W=1.8e-07
++ $X=36.6 $Y=3.79
+Rg47	avC20#10	avC20#11	52.024021	$poly	$W=1.8e-07
++ $X=37.38 $Y=4.5905
+Rg48	avC20#11	avC20#12	14.595478	$poly	$W=1.8e-07
++ $X=37.08 $Y=3.34
+Rg49	avC19#7	avC19#8	14.595478	$poly	$W=1.8e-07
++ $X=41.06 $Y=3.3395
+Rg50	avC19#8	avC19#9	52.024025	$poly	$W=1.8e-07
++ $X=40.76 $Y=4.59
+Rg51	avC18#7	avC18#8	13.147852	$poly	$W=1.8e-07
++ $X=41.54 $Y=5.0405
+Rg52	avC18#8	avC18#9	50.647854	$poly	$W=1.8e-07
++ $X=41.54 $Y=3.79
+Rg53	avC17	avC17#2	52.024021	$poly	$W=1.8e-07
++ $X=42.32 $Y=4.5905
+Rg54	avC17#2	avC17#3	14.595478	$poly	$W=1.8e-07
++ $X=42.02 $Y=3.34
+Rg55	avC22#7	avC22#8	14.595478	$poly	$W=1.8e-07
++ $X=46 $Y=3.3395
+Rg56	avC22#8	avC22#9	52.024025	$poly	$W=1.8e-07
++ $X=45.7 $Y=4.59
+Rg57	avC18#10	avC18#11	13.147852	$poly	$W=1.8e-07
++ $X=46.48 $Y=5.0405
+Rg58	avC18#11	avC18#12	50.647854	$poly	$W=1.8e-07
++ $X=46.48 $Y=3.79
+Rg59	avC17#4	avC17#5	52.024021	$poly	$W=1.8e-07
++ $X=47.26 $Y=4.5905
+Rg60	avC17#5	avC17#6	14.595478	$poly	$W=1.8e-07
++ $X=46.96 $Y=3.34
+Rg61	avC19#10	avC19#11	14.595478	$poly	$W=1.8e-07
++ $X=50.94 $Y=3.3395
+Rg62	avC19#11	avC19#12	52.024025	$poly	$W=1.8e-07
++ $X=50.64 $Y=4.59
+Rg63	avC21#7	avC21#8	13.147852	$poly	$W=1.8e-07
++ $X=51.42 $Y=5.0405
+Rg64	avC21#8	avC21#9	50.647854	$poly	$W=1.8e-07
++ $X=51.42 $Y=3.79
+Rg65	avC17#7	avC17#8	52.024021	$poly	$W=1.8e-07
++ $X=52.2 $Y=4.5905
+Rg66	avC17#8	avC17#9	14.595478	$poly	$W=1.8e-07
++ $X=51.9 $Y=3.34
+Rg67	avC22#10	avC22#11	14.595478	$poly	$W=1.8e-07
++ $X=55.88 $Y=3.3395
+Rg68	avC22#11	avC22#12	52.024025	$poly	$W=1.8e-07
++ $X=55.58 $Y=4.59
+Rg69	avC21#10	avC21#11	13.147852	$poly	$W=1.8e-07
++ $X=56.36 $Y=5.0405
+Rg70	avC21#11	avC21#12	50.647854	$poly	$W=1.8e-07
++ $X=56.36 $Y=3.79
+Rg71	avC17#10	avC17#11	52.024021	$poly	$W=1.8e-07
++ $X=57.14 $Y=4.5905
+Rg72	avC17#11	avC17#12	14.595478	$poly	$W=1.8e-07
++ $X=56.84 $Y=3.34
+Rg73	avC23	avC23#2	42.911678	$poly	$W=1.8e-07
++ $X=61.0105 $Y=4.055
+Rg75	avC23#2	avC23#4	19.170982	$poly	$W=1.8e-07
++ $X=60.52 $Y=3.445
+Rg76	avC23#2	avC23#5	19.170982	$poly	$W=1.8e-07
++ $X=60.52 $Y=4.245
+Rg77	avC24	avC24#2	42.911678	$poly	$W=1.8e-07
++ $X=65.1705 $Y=4.055
+Rg79	avC24#2	avC24#4	19.170982	$poly	$W=1.8e-07
++ $X=64.68 $Y=3.445
+Rg80	avC24#2	avC24#5	19.170982	$poly	$W=1.8e-07
++ $X=64.68 $Y=4.245
+Rg81	avC25	avC25#2	42.911678	$poly	$W=1.8e-07
++ $X=69.3305 $Y=4.055
+Rg83	avC25#2	avC25#4	19.170982	$poly	$W=1.8e-07
++ $X=68.84 $Y=3.445
+Rg84	avC25#2	avC25#5	19.170982	$poly	$W=1.8e-07
++ $X=68.84 $Y=4.245
+Rg85	avC26	avC26#2	42.911678	$poly	$W=1.8e-07
++ $X=73.4905 $Y=4.055
+Rg87	avC26#2	avC26#4	19.170982	$poly	$W=1.8e-07
++ $X=73 $Y=3.445
+Rg88	avC26#2	avC26#5	19.170982	$poly	$W=1.8e-07
++ $X=73 $Y=4.245
+Rg89	avC27	avC27#2	42.911678	$poly	$W=1.8e-07
++ $X=77.6505 $Y=4.055
+Rg91	avC27#2	avC27#4	19.170982	$poly	$W=1.8e-07
++ $X=77.16 $Y=3.445
+Rg92	avC27#2	avC27#5	19.170982	$poly	$W=1.8e-07
++ $X=77.16 $Y=4.245
+Rg93	avC28	avC28#2	42.911678	$poly	$W=1.8e-07
++ $X=81.8105 $Y=4.055
+Rg95	avC28#2	avC28#4	19.170982	$poly	$W=1.8e-07
++ $X=81.32 $Y=3.445
+Rg96	avC28#2	avC28#5	19.170982	$poly	$W=1.8e-07
++ $X=81.32 $Y=4.245
+Rg97	avC29	avC29#2	42.911678	$poly	$W=1.8e-07
++ $X=85.9705 $Y=4.055
+Rg99	avC29#2	avC29#4	19.170982	$poly	$W=1.8e-07
++ $X=85.48 $Y=3.445
+Rg100	avC29#2	avC29#5	19.170982	$poly	$W=1.8e-07
++ $X=85.48 $Y=4.245
+Rg101	avC30	avC30#2	42.911678	$poly	$W=1.8e-07
++ $X=90.1305 $Y=4.055
+Rg103	avC30#2	avC30#4	19.170982	$poly	$W=1.8e-07
++ $X=89.64 $Y=3.445
+Rg104	avC30#2	avC30#5	19.170982	$poly	$W=1.8e-07
++ $X=89.64 $Y=4.245
 *
 *       CAPACITOR CARDS
 *
 *
-C1	vdd	gnd	1.39921e-17	$X=39.65 $Y=5.7025
-C2	vin1	gnd	9.56706e-17	$X=11.8455 $Y=1.592
-C3	vin2	gnd	1.77621e-16	$X=12.3285 $Y=1.0885
-C4	vin3	gnd	1.84569e-16	$X=12.3285 $Y=0.6015
-C5	d0	gnd	3.78088e-16	$X=55.2225 $Y=2.8455
-C6	d1	gnd	2.04399e-16	$X=61.8505 $Y=3.6365
-C7	d2	gnd	2.58289e-16	$X=60.533 $Y=2.9625
-C8	d3	gnd	1.07217e-16	$X=71.3985 $Y=3.951
-C9	d4	gnd	1.2902e-16	$X=66.2085 $Y=1.875
-C10	d5	gnd	1.53999e-16	$X=65.45 $Y=1.366
-C11	d6	gnd	4.09505e-16	$X=55.897 $Y=0.6485
-C12	d7	gnd	6.57595e-16	$X=51.53 $Y=0.332
-C13	avC14	gnd	9.49731e-17	$X=24.1605 $Y=3.604
-C14	avC15	gnd	1.60373e-16	$X=25.991 $Y=3.2095
-C15	avC16	gnd	2.12484e-16	$X=27.903 $Y=2.766
-C16	avC17	gnd	1.09966e-16	$X=27.848 $Y=2.5
-C17	avC18	gnd	1.10259e-16	$X=32.2705 $Y=2.5
-C18	avC19	gnd	1.10259e-16	$X=36.6925 $Y=2.5
-C19	avC20	gnd	1.13067e-16	$X=41.115 $Y=2.5
-C20	avC21	gnd	1.13909e-16	$X=45.537 $Y=2.5
-C21	avC22	gnd	1.15659e-16	$X=49.959 $Y=2.5
-C22	avC23	gnd	1.18173e-16	$X=54.3815 $Y=2.5
-C23	avC24	gnd	1.18759e-16	$X=58.8035 $Y=2.5
-C24	avC24#5	gnd	1.03924e-16	$X=60.974 $Y=2.806
-C25	vin3#17	gnd	2.20092e-16	$X=55.751 $Y=2.766
-C26	vin2#17	gnd	1.64284e-16	$X=57.24 $Y=3.2095
-C27	vin1#20	gnd	9.45074e-17	$X=58.4325 $Y=3.604
-C28	avC23#5	gnd	1.19341e-16	$X=56.1495 $Y=2.806
-C29	vin3#14	gnd	2.20993e-16	$X=51.773 $Y=2.766
-C30	vin2#14	gnd	1.64811e-16	$X=52.776 $Y=3.2095
-C31	avC14#13	gnd	1.00959e-16	$X=53.5365 $Y=3.604
-C32	avC22#5	gnd	1.14786e-16	$X=51.3255 $Y=2.806
-C33	vin3#11	gnd	2.2118e-16	$X=47.7945 $Y=2.766
-C34	avC15#10	gnd	1.62651e-16	$X=48.312 $Y=3.2095
-C35	vin1#16	gnd	9.39183e-17	$X=48.6405 $Y=3.604
-C36	avC21#5	gnd	1.16482e-16	$X=46.5015 $Y=2.806
-C37	vin3#8	gnd	2.20542e-16	$X=43.816 $Y=2.766
-C38	avC15#7	gnd	1.62291e-16	$X=43.8475 $Y=3.2095
-C39	avC14#9	gnd	9.45191e-17	$X=43.7445 $Y=3.604
-C40	avC20#5	gnd	1.04983e-16	$X=41.677 $Y=2.806
-C41	avC16#10	gnd	2.12762e-16	$X=39.838 $Y=2.766
-C42	vin2#11	gnd	1.65167e-16	$X=39.3835 $Y=3.2095
-C43	vin1#12	gnd	9.49151e-17	$X=38.8485 $Y=3.604
-C44	avC19#5	gnd	1.17102e-16	$X=36.853 $Y=2.806
-C45	avC16#7	gnd	2.12527e-16	$X=35.8595 $Y=2.766
-C46	vin2#8	gnd	1.65167e-16	$X=34.919 $Y=3.2095
-C47	avC14#5	gnd	9.50614e-17	$X=33.9525 $Y=3.604
-C48	avC18#5	gnd	9.87846e-17	$X=32.0285 $Y=2.806
-C49	avC16#4	gnd	2.12527e-16	$X=31.881 $Y=2.766
-C50	avC15#4	gnd	1.63273e-16	$X=30.455 $Y=3.2095
-C51	vin1#8	gnd	9.50614e-17	$X=29.0565 $Y=3.604
-C52	avC17#5	gnd	1.16914e-16	$X=27.2045 $Y=2.806
-C53	vin3#5	gnd	1.11428e-16	$X=22.3805 $Y=2.806
-C54	vin3#1	gnd	1.08698e-16	$X=23.426 $Y=2.5
-C55	vin2#5	gnd	9.88063e-17	$X=19.9025 $Y=2.806
-C56	vin2#1	gnd	1.10173e-16	$X=21.155 $Y=2.5
-C57	vin1#5	gnd	9.99582e-17	$X=17.425 $Y=2.806
-C58	vin1#1	gnd	1.3456e-16	$X=18.884 $Y=2.5
-C59	avC24#7	gnd	7.08134e-17	$X=60.5785 $Y=1.138
-C60	avC24#4	gnd	4.70619e-17	$X=62.298 $Y=1.1355
-C61	vin3#19	gnd	9.35456e-17	$X=58.0685 $Y=1.1385
-C62	vin2#19	gnd	1.87839e-16	$X=55.7885 $Y=1.1415
-C63	vin1#23	gnd	2.19436e-16	$X=54.375 $Y=1.1435
-C64	avC23#7	gnd	6.95893e-17	$X=55.8045 $Y=1.138
-C65	avC23#4	gnd	5.50078e-17	$X=57.0525 $Y=1.1355
-C66	vin3#16	gnd	9.3386e-17	$X=53.416 $Y=1.1385
-C67	vin2#16	gnd	1.87812e-16	$X=51.661 $Y=1.1415
-C68	avC14#16	gnd	2.20098e-16	$X=50.559 $Y=1.1435
-C69	avC22#7	gnd	7.00042e-17	$X=51.031 $Y=1.138
-C70	avC22#4	gnd	5.3865e-17	$X=51.8065 $Y=1.1355
-C71	vin3#13	gnd	9.74277e-17	$X=48.7635 $Y=1.1385
-C72	avC15#12	gnd	1.93069e-16	$X=47.534 $Y=1.1415
-C73	vin1#19	gnd	2.19575e-16	$X=46.743 $Y=1.1435
-C74	avC21#7	gnd	6.95893e-17	$X=46.257 $Y=1.138
-C75	avC21#4	gnd	5.24437e-17	$X=46.561 $Y=1.1355
-C76	vin3#10	gnd	9.74289e-17	$X=44.1115 $Y=1.1385
-C77	avC15#9	gnd	1.93069e-16	$X=43.407 $Y=1.1415
-C78	avC14#12	gnd	2.20486e-16	$X=42.927 $Y=1.1435
-C79	avC20#7	gnd	6.96805e-17	$X=41.483 $Y=1.138
-C80	avC20#4	gnd	5.43594e-17	$X=41.315 $Y=1.1355
-C81	avC16#12	gnd	1.02211e-16	$X=39.459 $Y=1.1385
-C82	vin2#13	gnd	1.90528e-16	$X=39.28 $Y=1.1415
-C83	vin1#15	gnd	2.1893e-16	$X=39.111 $Y=1.1435
-C84	avC19#7	gnd	6.96175e-17	$X=36.7095 $Y=1.138
-C85	avC19#4	gnd	5.32885e-17	$X=36.0695 $Y=1.1355
-C86	avC16#9	gnd	1.02211e-16	$X=34.807 $Y=1.1385
-C87	vin2#10	gnd	1.90528e-16	$X=35.153 $Y=1.1415
-C88	avC14#8	gnd	2.19375e-16	$X=35.2955 $Y=1.1435
-C89	avC18#7	gnd	7.00324e-17	$X=31.9355 $Y=1.138
-C90	avC18#4	gnd	6.15449e-17	$X=30.8235 $Y=1.1355
-C91	avC16#6	gnd	1.04381e-16	$X=30.1545 $Y=1.1385
-C92	avC15#6	gnd	1.93546e-16	$X=31.026 $Y=1.1415
-C93	vin1#11	gnd	2.1893e-16	$X=31.4795 $Y=1.1435
-C94	avC17#7	gnd	6.96175e-17	$X=27.162 $Y=1.138
-C95	avC17#4	gnd	5.32885e-17	$X=25.578 $Y=1.1355
-C96	avC16#3	gnd	1.04342e-16	$X=25.5025 $Y=1.1385
-C97	avC15#3	gnd	1.92174e-16	$X=26.899 $Y=1.1415
-C98	avC14#4	gnd	2.18264e-16	$X=27.6635 $Y=1.1435
-C99	vin3#7	gnd	6.71613e-17	$X=22.388 $Y=1.138
-C100	vin3#4	gnd	5.09101e-17	$X=20.332 $Y=1.1355
-C101	vin2#7	gnd	7.59225e-17	$X=19.936 $Y=1.138
-C102	vin2#4	gnd	5.50579e-17	$X=17.638 $Y=1.1355
-C103	vin1#7	gnd	7.53172e-17	$X=17.4845 $Y=1.138
-C104	vin1#4	gnd	5.4255e-17	$X=14.944 $Y=1.1355
-C105	d3#21	gnd	1.43156e-14	$X=41.8895 $Y=0.4145
-C106	d5#21	gnd	4.25618e-15	$X=43.9875 $Y=0.4355
-C107	d1#21	gnd	1.20983e-14	$X=41.683 $Y=0.3775
-C108	d5#19	gnd	4.76685e-15	$X=42.152 $Y=0.4645
-C109	d3#19	gnd	8.89652e-15	$X=40.269 $Y=0.3705
-C110	d1#19	gnd	6.04068e-15	$X=39.4925 $Y=0.3205
-C111	d3#17	gnd	2.14605e-17	$X=66.9955 $Y=3.1125
-C112	d4#16	gnd	3.18078e-15	$X=42.9295 $Y=0.3645
-C113	d5#17	gnd	5.48915e-17	$X=66.22 $Y=1.436
-C114	d2#16	gnd	5.73174e-15	$X=41.955 $Y=0.381
-C115	d1#17	gnd	5.19317e-17	$X=66.0845 $Y=3.9785
-C116	d6#16	gnd	8.03728e-16	$X=46.6765 $Y=0.7045
-C117	d0#17	gnd	5.76303e-15	$X=40.8985 $Y=0.3405
-C118	d6#15	gnd	7.86881e-16	$X=46.158 $Y=0.7535
-C119	d5#15	gnd	8.31615e-17	$X=53.9085 $Y=2.236
-C120	d4#15	gnd	2.50461e-15	$X=40.991 $Y=0.387
-C121	d3#15	gnd	3.14598e-17	$X=42.6405 $Y=2.236
-C122	d2#15	gnd	4.40178e-15	$X=39.8105 $Y=0.338
-C123	d1#15	gnd	2.80601e-17	$X=31.3725 $Y=2.236
-C124	d0#15	gnd	4.54666e-15	$X=39.2355 $Y=0.3015
-C125	d3#13	gnd	1.78467e-17	$X=66.9955 $Y=3.1125
-C126	d4#12	gnd	8.42152e-17	$X=66.293 $Y=1.923
-C127	d5#13	gnd	6.54753e-17	$X=66.22 $Y=1.436
-C128	d2#12	gnd	1.19644e-16	$X=66.0915 $Y=3.349
-C129	d1#13	gnd	4.83796e-17	$X=66.0845 $Y=3.9785
-C130	d6#12	gnd	4.45356e-17	$X=65.8025 $Y=2.236
-C131	d0#13	gnd	5.82239e-17	$X=65.455 $Y=3.5575
-C132	vin1#58	gnd	1.04536e-15	$X=43.046 $Y=0.497
-C133	d6#11	gnd	4.2941e-17	$X=59.5425 $Y=2.236
-C134	avC14#51	gnd	1.03367e-15	$X=42.562 $Y=0.671
-C135	d5#11	gnd	3.29346e-17	$X=53.9085 $Y=2.236
-C136	vin1#56	gnd	3.69816e-16	$X=44.3125 $Y=1.3675
-C137	d4#11	gnd	4.83218e-17	$X=48.2745 $Y=2.236
-C138	avC14#49	gnd	1.76843e-16	$X=43.0015 $Y=2.382
-C139	d3#11	gnd	3.28904e-17	$X=42.6405 $Y=2.236
-C140	vin1#54	gnd	3.58232e-16	$X=39.375 $Y=1.3675
-C141	d2#11	gnd	4.49124e-17	$X=37.0065 $Y=2.236
-C142	avC14#47	gnd	1.30965e-16	$X=34.8955 $Y=2.382
-C143	d1#11	gnd	2.83855e-17	$X=31.3725 $Y=2.236
-C144	vin1#52	gnd	3.26863e-16	$X=34.437 $Y=1.3675
-C145	d0#11	gnd	4.50213e-17	$X=25.7385 $Y=2.236
-C146	avC14#46	gnd	4.39214e-17	$X=23.0735 $Y=3.0325
-C147	avC14#43	gnd	4.06652e-16	$X=34.769 $Y=0.6485
-C148	vin1#51	gnd	8.88184e-16	$X=36.3495 $Y=0.2765
-C149	d3#9	gnd	5.55634e-17	$X=66.9955 $Y=3.1125
-C150	d4#8	gnd	1.20875e-16	$X=66.293 $Y=1.923
-C151	d5#9	gnd	8.21483e-17	$X=66.22 $Y=1.436
-C152	d2#8	gnd	1.16354e-16	$X=66.0915 $Y=3.349
-C153	d1#9	gnd	7.79815e-17	$X=66.0845 $Y=3.9785
-C154	d6#8	gnd	5.15886e-17	$X=65.8025 $Y=2.236
-C155	d0#9	gnd	7.17388e-17	$X=65.455 $Y=3.5575
-C156	vin2#47	gnd	6.87948e-16	$X=45.2065 $Y=0.521
-C157	vin1#48	gnd	4.96614e-17	$X=61.059 $Y=3.227
-C158	d6#7	gnd	4.53943e-17	$X=59.5425 $Y=2.236
-C159	vin2#45	gnd	1.49519e-16	$X=48.974 $Y=1.345
-C160	avC14#41	gnd	5.16317e-17	$X=55.425 $Y=3.227
-C161	d5#7	gnd	5.14068e-17	$X=53.9085 $Y=2.236
-C162	avC15#38	gnd	5.55252e-16	$X=42.8685 $Y=0.9835
-C163	vin1#46	gnd	7.43315e-17	$X=49.791 $Y=3.227
-C164	d4#7	gnd	4.65969e-17	$X=48.2745 $Y=2.236
-C165	avC15#36	gnd	7.99858e-17	$X=43.771 $Y=2.345
-C166	avC14#39	gnd	7.35987e-17	$X=44.157 $Y=3.227
-C167	d3#7	gnd	3.94552e-17	$X=42.6405 $Y=2.236
-C168	vin2#43	gnd	1.97455e-16	$X=39.5425 $Y=1.345
-C169	vin1#44	gnd	1.04108e-16	$X=38.523 $Y=3.227
-C170	d2#7	gnd	4.27619e-17	$X=37.0065 $Y=2.236
-C171	vin2#41	gnd	1.36459e-16	$X=36.3985 $Y=1.345
-C172	avC14#37	gnd	1.04661e-16	$X=32.889 $Y=3.227
-C173	d1#7	gnd	3.85829e-17	$X=31.3725 $Y=2.236
-C174	avC15#34	gnd	1.02613e-16	$X=30.4745 $Y=2.345
-C175	vin1#42	gnd	1.11091e-16	$X=27.255 $Y=3.227
-C176	d0#7	gnd	4.17451e-17	$X=25.7385 $Y=2.236
-C177	avC15#31	gnd	1.68271e-16	$X=28.7465 $Y=1.868
-C178	avC14#36	gnd	1.13861e-16	$X=21.621 $Y=3.227
-C179	avC15#30	gnd	3.31266e-16	$X=33.778 $Y=0.9145
-C180	vin2#38	gnd	1.17231e-16	$X=26.0105 $Y=1.0725
-C181	vin1#40	gnd	1.47949e-16	$X=18.7955 $Y=1.2425
-C182	vin2#37	gnd	5.45246e-16	$X=30.5765 $Y=0.4315
-C183	d3#5	gnd	1.70922e-16	$X=59.8275 $Y=2.3355
-C184	d4#5	gnd	1.76081e-16	$X=61.0995 $Y=1.572
-C185	d5#5	gnd	3.69883e-16	$X=56.599 $Y=0.963
-C186	d2#5	gnd	2.58782e-16	$X=57.2355 $Y=2.2415
-C187	d1#5	gnd	4.60175e-16	$X=53.5805 $Y=2.1955
-C188	d6#5	gnd	4.84591e-16	$X=52.52 $Y=0.866
-C189	d0#5	gnd	5.99241e-16	$X=49.955 $Y=1.5985
-C190	vin2#34	gnd	2.52824e-16	$X=52.052 $Y=1.621
-C191	d6#1	gnd	4.33539e-17	$X=59.5425 $Y=2.236
-C192	vin2#31	gnd	2.52834e-16	$X=48.894 $Y=1.621
-C193	d5#1	gnd	4.36739e-17	$X=53.9085 $Y=2.236
-C194	avC15#27	gnd	2.51579e-16	$X=45.7355 $Y=1.621
-C195	d4#1	gnd	5.38019e-17	$X=48.2745 $Y=2.236
-C196	avC15#24	gnd	2.56576e-16	$X=42.5775 $Y=1.621
-C197	d3#1	gnd	4.90153e-17	$X=42.6405 $Y=2.236
-C198	vin2#28	gnd	3.07972e-16	$X=39.4195 $Y=1.621
-C199	d2#1	gnd	4.88875e-17	$X=37.0065 $Y=2.236
-C200	vin2#25	gnd	3.06358e-16	$X=36.261 $Y=1.621
-C201	d1#1	gnd	4.69061e-17	$X=31.3725 $Y=2.236
-C202	avC15#21	gnd	3.02514e-16	$X=33.103 $Y=1.621
-C203	d0#1	gnd	4.86491e-17	$X=25.7385 $Y=2.236
-C204	avC15#18	gnd	2.1708e-16	$X=27.722 $Y=1.924
-C205	avC16#13	gnd	3.00447e-16	$X=32.6745 $Y=1.1795
-C206	avC15#13	gnd	4.4126e-17	$X=17.211 $Y=2.2325
-C207	avC14#17	gnd	4.14377e-17	$X=14.3175 $Y=2.2325
-C208	vin3#20	gnd	5.85118e-16	$X=32.656 $Y=0.2775
-C209	avC24#6	gnd	3.87343e-16	$X=50.3605 $Y=1.1015
-C210	vin3#18	gnd	5.53381e-16	$X=47.6835 $Y=0.852
-C211	vin2#18	gnd	3.28747e-16	$X=52.1585 $Y=1.7415
-C212	vin1#22	gnd	3.8707e-16	$X=49.1375 $Y=1.4355
-C213	avC23#6	gnd	3.90114e-16	$X=47.9605 $Y=1.1015
-C214	vin3#15	gnd	5.45124e-16	$X=45.7035 $Y=0.852
-C215	vin2#15	gnd	3.26216e-16	$X=49.0135 $Y=1.7415
-C216	avC14#15	gnd	3.84723e-16	$X=46.7075 $Y=1.4355
-C217	avC22#6	gnd	3.94917e-16	$X=45.5605 $Y=1.1015
-C218	vin3#12	gnd	5.45784e-16	$X=43.724 $Y=0.852
-C219	avC15#11	gnd	3.25044e-16	$X=45.868 $Y=1.7415
-C220	vin1#18	gnd	3.72432e-16	$X=44.277 $Y=1.4355
-C221	avC21#6	gnd	3.92077e-16	$X=43.16 $Y=1.1015
-C222	vin3#9	gnd	5.54268e-16	$X=41.744 $Y=0.852
-C223	avC15#8	gnd	3.24585e-16	$X=42.7225 $Y=1.7415
-C224	avC14#11	gnd	3.6472e-16	$X=41.847 $Y=1.4355
-C225	avC20#6	gnd	3.84088e-16	$X=40.76 $Y=1.1015
-C226	avC16#11	gnd	5.47202e-16	$X=39.7645 $Y=0.852
-C227	vin2#12	gnd	3.05447e-16	$X=39.577 $Y=1.7415
-C228	vin1#14	gnd	3.99335e-16	$X=39.4165 $Y=1.4355
-C229	avC19#6	gnd	3.86269e-16	$X=38.36 $Y=1.1015
-C230	avC16#8	gnd	5.45559e-16	$X=37.7845 $Y=0.852
-C231	vin2#9	gnd	3.17343e-16	$X=36.432 $Y=1.7415
-C232	avC14#7	gnd	3.89879e-16	$X=36.9865 $Y=1.4355
-C233	avC18#6	gnd	3.87142e-16	$X=35.96 $Y=1.1015
-C234	avC16#5	gnd	5.42983e-16	$X=35.8045 $Y=0.852
-C235	avC15#5	gnd	3.02917e-16	$X=33.2865 $Y=1.7415
-C236	vin1#10	gnd	3.95616e-16	$X=34.556 $Y=1.4355
-C237	avC17#6	gnd	3.91423e-16	$X=33.5595 $Y=1.1015
-C238	avC16#2	gnd	5.4058e-16	$X=33.825 $Y=0.852
-C239	avC15#2	gnd	3.07381e-16	$X=30.141 $Y=1.7415
-C240	avC14#3	gnd	5.11472e-16	$X=33.035 $Y=1.2985
-C241	vin3#6	gnd	4.07385e-16	$X=32.0095 $Y=1.007
-C242	vin3#3	gnd	4.5061e-16	$X=34.2285 $Y=0.609
-C243	vin2#6	gnd	4.16796e-16	$X=30.899 $Y=1.007
-C244	vin2#3	gnd	3.7985e-16	$X=31.811 $Y=0.7605
-C245	vin1#6	gnd	4.1108e-16	$X=29.3545 $Y=1.0445
-C246	vdd#2	gnd	9.36435e-16	$X=41.5185 $Y=0.4145
-C247	d7#3	gnd	1.85523e-16	$X=48.556 $Y=0.5305
-C248	vdd#7	gnd	1.00014e-16	$X=43.987 $Y=1.0605
-C249	avC24#14	gnd	4.02884e-16	$X=44.2885 $Y=0.403
-C250	vdd#14	gnd	7.12866e-16	$X=41.182 $Y=0.416
-C251	d6#4	gnd	2.50093e-16	$X=46.645 $Y=0.533
-C252	vdd#19	gnd	1.03282e-16	$X=42.955 $Y=1.0605
-C253	avC23#14	gnd	4.31398e-16	$X=43.2185 $Y=0.403
-C254	vdd#26	gnd	7.27329e-16	$X=40.835 $Y=0.416
-C255	d5#4	gnd	2.46993e-16	$X=44.6835 $Y=0.533
-C256	vdd#31	gnd	9.81358e-17	$X=41.9225 $Y=1.0605
-C257	avC22#14	gnd	4.32717e-16	$X=42.1485 $Y=0.403
-C258	vdd#38	gnd	6.95181e-16	$X=40.3405 $Y=0.3315
-C259	d4#4	gnd	2.4151e-16	$X=42.7215 $Y=0.533
-C260	vdd#43	gnd	9.81307e-17	$X=40.8905 $Y=1.0605
-C261	avC21#14	gnd	4.28705e-16	$X=41.0785 $Y=0.403
-C262	vdd#50	gnd	7.69779e-16	$X=40.14 $Y=0.415
-C263	d3#4	gnd	2.38617e-16	$X=40.76 $Y=0.533
-C264	vdd#55	gnd	2.13556e-16	$X=39.955 $Y=0.762
-C265	avC20#14	gnd	3.7323e-16	$X=40.0085 $Y=0.403
-C266	vdd#62	gnd	8.28579e-16	$X=39.793 $Y=0.416
-C267	d2#4	gnd	2.37767e-16	$X=38.798 $Y=0.533
-C268	vdd#67	gnd	1.04551e-16	$X=38.826 $Y=1.0605
-C269	avC19#14	gnd	3.69314e-16	$X=38.9385 $Y=0.403
-C270	vdd#74	gnd	8.28338e-16	$X=39.446 $Y=0.416
-C271	d1#4	gnd	2.3454e-16	$X=36.8365 $Y=0.533
-C272	vdd#79	gnd	1.04542e-16	$X=37.7935 $Y=1.0605
-C273	avC18#14	gnd	3.57241e-16	$X=37.8685 $Y=0.403
-C274	vdd#86	gnd	8.28466e-16	$X=39.0985 $Y=0.416
-C275	d0#4	gnd	2.28856e-16	$X=34.8745 $Y=0.533
-C276	vdd#91	gnd	1.04515e-16	$X=36.7615 $Y=1.0605
-C277	avC17#14	gnd	3.68192e-16	$X=36.7985 $Y=0.403
-C278	vdd#98	gnd	7.54252e-16	$X=38.7605 $Y=0.4145
-C279	avC16#16	gnd	2.45956e-16	$X=32.9085 $Y=0.533
-C280	vdd#103	gnd	6.56263e-16	$X=38.568 $Y=0.417
-C281	avC15#16	gnd	2.44491e-16	$X=31.9005 $Y=0.533
-C282	vdd#108	gnd	7.06644e-16	$X=38.3655 $Y=0.421
-C283	avC14#20	gnd	2.53006e-16	$X=30.8925 $Y=0.533
-C284	vdd#5	gnd	2.34282e-16	$X=50.7715 $Y=1.5455
-C285	d7#2	gnd	3.82803e-16	$X=49.146 $Y=1.2975
-C286	vdd#6	gnd	1.8482e-16	$X=50.3 $Y=1.5455
-C287	avC24#15	gnd	1.81691e-16	$X=49.0165 $Y=1.741
-C288	vdd#10	gnd	2.36969e-16	$X=49.5815 $Y=1.9165
-C289	avC24#12	gnd	3.18637e-16	$X=47.8655 $Y=1.5775
-C290	vdd#13	gnd	1.44305e-16	$X=49.1105 $Y=1.9165
-C291	vdd#17	gnd	2.10066e-16	$X=48.3255 $Y=1.5455
-C292	d6#3	gnd	3.79777e-16	$X=47.0615 $Y=1.3035
-C293	vdd#18	gnd	1.86874e-16	$X=47.854 $Y=1.5455
-C294	avC23#15	gnd	1.78695e-16	$X=46.776 $Y=1.741
-C295	vdd#22	gnd	2.33132e-16	$X=47.1355 $Y=1.9165
-C296	avC23#12	gnd	3.12451e-16	$X=45.8085 $Y=1.5775
-C297	vdd#25	gnd	1.42808e-16	$X=46.6645 $Y=1.9165
-C298	vdd#29	gnd	2.0144e-16	$X=45.8795 $Y=1.5455
-C299	d5#3	gnd	3.78722e-16	$X=44.928 $Y=1.3035
-C300	vdd#30	gnd	1.8725e-16	$X=45.4085 $Y=1.5455
-C301	avC22#15	gnd	1.78695e-16	$X=44.5355 $Y=1.741
-C302	vdd#34	gnd	2.33615e-16	$X=44.6895 $Y=1.9165
-C303	avC22#12	gnd	3.21705e-16	$X=43.752 $Y=1.5775
-C304	vdd#37	gnd	1.41675e-16	$X=44.2185 $Y=1.9165
-C305	vdd#40	gnd	2.01723e-16	$X=43.4335 $Y=1.5455
-C306	d4#3	gnd	3.76974e-16	$X=42.7945 $Y=1.3035
-C307	vdd#42	gnd	1.82878e-16	$X=42.9625 $Y=1.5455
-C308	avC21#15	gnd	1.80501e-16	$X=42.295 $Y=1.741
-C309	vdd#46	gnd	2.3695e-16	$X=42.2435 $Y=1.9165
-C310	avC21#12	gnd	3.20483e-16	$X=41.695 $Y=1.5775
-C311	vdd#49	gnd	1.40403e-16	$X=41.7725 $Y=1.9165
-C312	vdd#53	gnd	1.99124e-16	$X=40.9875 $Y=1.5455
-C313	d3#3	gnd	3.81563e-16	$X=40.661 $Y=1.3035
-C314	vdd#54	gnd	1.87626e-16	$X=40.5165 $Y=1.5455
-C315	avC20#15	gnd	1.81233e-16	$X=40.0545 $Y=1.741
-C316	vdd#58	gnd	2.38148e-16	$X=39.7975 $Y=1.9165
-C317	avC20#12	gnd	3.34026e-16	$X=39.638 $Y=1.5775
-C318	vdd#61	gnd	1.45694e-16	$X=39.3265 $Y=1.9165
-C319	vdd#65	gnd	2.15891e-16	$X=38.5415 $Y=1.5455
-C320	d2#3	gnd	3.84536e-16	$X=38.5275 $Y=1.3035
-C321	vdd#66	gnd	2.08939e-16	$X=38.0705 $Y=1.5455
-C322	avC19#15	gnd	1.78177e-16	$X=37.814 $Y=1.741
-C323	vdd#70	gnd	2.38115e-16	$X=37.3515 $Y=1.9165
-C324	avC19#12	gnd	3.33857e-16	$X=37.581 $Y=1.5775
-C325	vdd#73	gnd	1.45744e-16	$X=36.8805 $Y=1.9165
-C326	vdd#77	gnd	2.11348e-16	$X=36.0955 $Y=1.5455
-C327	d1#3	gnd	3.85816e-16	$X=36.394 $Y=1.3035
-C328	vdd#78	gnd	2.04587e-16	$X=35.6245 $Y=1.5455
-C329	avC18#15	gnd	1.78177e-16	$X=35.5735 $Y=1.741
-C330	vdd#82	gnd	2.38115e-16	$X=34.906 $Y=1.9165
-C331	avC18#12	gnd	3.33087e-16	$X=35.5245 $Y=1.5775
-C332	vdd#85	gnd	1.45639e-16	$X=34.4345 $Y=1.9165
-C333	vdd#89	gnd	2.11614e-16	$X=33.6495 $Y=1.5455
-C334	d0#3	gnd	3.83341e-16	$X=34.26 $Y=1.3035
-C335	vdd#90	gnd	2.05732e-16	$X=33.1785 $Y=1.5455
-C336	avC17#15	gnd	1.78177e-16	$X=33.333 $Y=1.741
-C337	vdd#94	gnd	2.38074e-16	$X=32.46 $Y=1.9165
-C338	avC17#12	gnd	3.35206e-16	$X=33.4675 $Y=1.5775
-C339	vdd#97	gnd	1.45566e-16	$X=31.9885 $Y=1.9165
-C340	vdd#101	gnd	2.13173e-16	$X=31.2035 $Y=1.5455
-C341	avC16#15	gnd	3.54734e-16	$X=32.131 $Y=1.303
-C342	vdd#102	gnd	1.5088e-16	$X=30.7325 $Y=1.5455
-C343	vdd#106	gnd	1.78627e-16	$X=29.9475 $Y=1.5455
-C344	avC15#15	gnd	3.45661e-16	$X=31.036 $Y=1.303
-C345	vdd#107	gnd	1.49593e-16	$X=29.4765 $Y=1.5455
-C346	vdd#111	gnd	1.71309e-16	$X=28.691 $Y=1.5455
-C347	avC14#19	gnd	3.61181e-16	$X=29.9405 $Y=1.303
-C348	vdd#112	gnd	1.4737e-16	$X=28.22 $Y=1.5455
-C349	vin1#25	gnd	1.67434e-16	$X=25.11 $Y=1.0515
-C350	avC14#18	gnd	3.7128e-16	$X=28.703 $Y=1.084
-C351	avC15#14	gnd	3.75486e-16	$X=29.965 $Y=1.084
-C352	avC16#14	gnd	3.43662e-16	$X=31.2275 $Y=1.084
-C353	avC14#21	gnd	8.43503e-17	$X=19.3715 $Y=3.5415
-C354	avC15#17	gnd	1.76117e-16	$X=24.025 $Y=2.385
-C355	avC16#17	gnd	1.73767e-16	$X=25.7615 $Y=1.674
-C356	avC16#18	gnd	1.67658e-16	$X=29.923 $Y=1.3385
-C357	avC17#9	gnd	1.3992e-16	$X=31.44 $Y=1.2375
-C358	avC17#10	gnd	2.98277e-16	$X=34.576 $Y=1.038
-C359	avC17#11	gnd	2.66859e-16	$X=32.8585 $Y=1.6545
-C360	d0#2	gnd	3.67798e-16	$X=33.6845 $Y=1.0845
-C361	vin1#28	gnd	9.00853e-17	$X=25.5115 $Y=3.5415
-C362	avC15#20	gnd	1.7796e-16	$X=28.822 $Y=2.385
-C363	avC16#20	gnd	2.02562e-16	$X=30.0575 $Y=1.674
-C364	avC16#21	gnd	1.86785e-16	$X=33.2165 $Y=1.3385
-C365	avC18#9	gnd	1.41797e-16	$X=34.4205 $Y=1.2375
-C366	avC18#10	gnd	3.04071e-16	$X=36.4455 $Y=1.038
-C367	avC18#11	gnd	2.75019e-16	$X=35.233 $Y=1.6545
-C368	d1#2	gnd	3.71308e-16	$X=36.1425 $Y=1.0845
-C369	avC14#24	gnd	9.09484e-17	$X=31.6515 $Y=3.5415
-C370	vin2#24	gnd	1.76698e-16	$X=33.6195 $Y=2.385
-C371	avC16#23	gnd	1.99685e-16	$X=34.3535 $Y=1.674
-C372	avC16#24	gnd	2.07862e-16	$X=36.51 $Y=1.3385
-C373	avC19#9	gnd	1.44462e-16	$X=37.401 $Y=1.2375
-C374	avC19#10	gnd	2.98205e-16	$X=38.315 $Y=1.038
-C375	avC19#11	gnd	2.74484e-16	$X=37.6075 $Y=1.6545
-C376	d2#2	gnd	3.68911e-16	$X=38.601 $Y=1.0845
-C377	vin1#31	gnd	9.15417e-17	$X=37.7915 $Y=3.5415
-C378	vin2#27	gnd	1.75098e-16	$X=38.4165 $Y=2.385
-C379	avC16#26	gnd	2.00961e-16	$X=38.6495 $Y=1.674
-C380	avC16#27	gnd	7.44181e-16	$X=39.97 $Y=0.8265
-C381	avC20#9	gnd	1.45489e-16	$X=40.3815 $Y=1.2375
-C382	avC20#10	gnd	2.94282e-16	$X=40.1845 $Y=1.038
-C383	avC20#11	gnd	2.61943e-16	$X=39.982 $Y=1.6545
-C384	d3#2	gnd	3.72046e-16	$X=41.059 $Y=1.0845
-C385	avC14#27	gnd	7.79282e-17	$X=43.9315 $Y=3.5415
-C386	avC15#23	gnd	1.70638e-16	$X=43.2135 $Y=2.385
-C387	vin3#24	gnd	2.00704e-16	$X=42.9455 $Y=1.674
-C388	vin3#25	gnd	1.39248e-16	$X=43.347 $Y=1.2395
-C389	avC21#9	gnd	1.44916e-16	$X=43.362 $Y=1.2375
-C390	avC21#10	gnd	2.58912e-16	$X=42.054 $Y=1.038
-C391	avC21#11	gnd	2.54078e-16	$X=42.3565 $Y=1.6545
-C392	d4#2	gnd	3.73694e-16	$X=43.517 $Y=1.0845
-C393	vin1#34	gnd	7.71485e-17	$X=50.071 $Y=3.5415
-C394	avC15#26	gnd	1.68186e-16	$X=48.0105 $Y=2.385
-C395	vin3#27	gnd	1.95125e-16	$X=47.2415 $Y=1.674
-C396	vin3#28	gnd	1.51481e-16	$X=47.017 $Y=1.2395
-C397	avC22#9	gnd	1.51707e-16	$X=46.3425 $Y=1.2375
-C398	avC22#10	gnd	2.70809e-16	$X=43.924 $Y=1.038
-C399	avC22#11	gnd	2.46275e-16	$X=44.7315 $Y=1.6545
-C400	d5#2	gnd	3.72493e-16	$X=45.9755 $Y=1.0845
-C401	avC14#30	gnd	8.71888e-17	$X=56.211 $Y=3.5415
-C402	vin2#30	gnd	1.66359e-16	$X=52.8075 $Y=2.385
-C403	vin3#30	gnd	1.91619e-16	$X=51.537 $Y=1.674
-C404	vin3#31	gnd	1.801e-16	$X=50.687 $Y=1.2395
-C405	avC23#9	gnd	1.52571e-16	$X=49.323 $Y=1.2375
-C406	avC23#10	gnd	2.61248e-16	$X=45.7935 $Y=1.038
-C407	avC23#11	gnd	2.30485e-16	$X=47.106 $Y=1.6545
-C408	d6#2	gnd	3.70642e-16	$X=48.4335 $Y=1.0845
-C409	vin1#37	gnd	8.61044e-17	$X=62.351 $Y=3.5415
-C410	vin2#33	gnd	1.6517e-16	$X=57.6045 $Y=2.385
-C411	vin3#33	gnd	1.94266e-16	$X=55.833 $Y=1.674
-C412	vin3#34	gnd	6.72405e-16	$X=45.629 $Y=0.4655
-C413	avC24#9	gnd	1.45368e-16	$X=52.3035 $Y=1.2375
-C414	avC24#10	gnd	2.74634e-16	$X=47.663 $Y=1.038
-C415	avC24#11	gnd	2.34827e-16	$X=49.4805 $Y=1.6545
-C416	d7#1	gnd	6.90746e-16	$X=47.228 $Y=0.771
-C417	vdd#1	gnd	2.08776e-16	$X=58.506 $Y=3.8375
-C418	vdd#9	gnd	2.34661e-16	$X=45.4575 $Y=1.378
-C419	vdd#12	gnd	1.31194e-16	$X=48.439 $Y=2.133
-C420	vdd#21	gnd	2.17584e-16	$X=44.2695 $Y=1.431
-C421	vdd#24	gnd	1.31108e-16	$X=46.174 $Y=2.133
-C422	vdd#33	gnd	2.2721e-16	$X=42.847 $Y=1.431
-C423	vdd#36	gnd	1.63841e-16	$X=43.66 $Y=2.005
-C424	vdd#45	gnd	2.4683e-16	$X=41.3675 $Y=1.378
-C425	vdd#48	gnd	1.32052e-16	$X=41.644 $Y=2.133
-C426	vdd#57	gnd	7.78314e-17	$X=39.8035 $Y=2.2385
-C427	vdd#60	gnd	1.50779e-16	$X=39.3795 $Y=2.133
-C428	vdd#69	gnd	2.2948e-16	$X=38.58 $Y=1.431
-C429	vdd#72	gnd	1.50779e-16	$X=37.1145 $Y=2.133
-C430	vdd#81	gnd	2.29489e-16	$X=37.1575 $Y=1.431
-C431	vdd#84	gnd	1.5073e-16	$X=34.8495 $Y=2.133
-C432	vdd#93	gnd	2.29647e-16	$X=35.735 $Y=1.431
-C433	vdd#96	gnd	1.50442e-16	$X=32.585 $Y=2.133
-C434	vin1#2	gnd	2.23646e-16	$X=27.094 $Y=1.0195
-C435	avC17#2	gnd	2.38101e-16	$X=32.9945 $Y=0.972
-C436	avC18#2	gnd	2.38784e-16	$X=35.538 $Y=0.972
-C437	avC19#2	gnd	2.39004e-16	$X=38.0815 $Y=0.972
-C438	avC20#2	gnd	2.39533e-16	$X=40.625 $Y=0.972
-C439	avC21#2	gnd	2.39656e-16	$X=43.1685 $Y=0.972
-C440	avC22#2	gnd	2.40177e-16	$X=45.712 $Y=0.972
-C441	avC23#2	gnd	2.40582e-16	$X=48.2555 $Y=0.972
-C442	avC24#2	gnd	2.31461e-16	$X=50.799 $Y=0.972
-C443	avC16#30	gnd	1.16867e-15	$X=39.114 $Y=0.6495
-C444	avC16#31	gnd	1.0815e-15	$X=38.067 $Y=0.696
-C445	avC16#32	gnd	9.25168e-16	$X=36.713 $Y=0.769
-C446	vin3#37	gnd	1.05937e-15	$X=42.598 $Y=0.271
-C447	vin3#38	gnd	1.00939e-15	$X=41.8695 $Y=0.282
-C448	vin3#39	gnd	2.8514e-15	$X=40.3925 $Y=0.2035
-C449	vin3#40	gnd	2.69879e-15	$X=39.032 $Y=0.1805
-C450	avC15#40	gnd	1.81723e-15	$X=40.0835 $Y=0.486
-C451	avC15#41	gnd	2.06353e-15	$X=39.2675 $Y=0.495
-C452	avC15#42	gnd	1.0445e-15	$X=36.9915 $Y=0.7255
-C453	vin2#49	gnd	2.12304e-15	$X=41.4285 $Y=0.2305
-C454	vin2#50	gnd	1.76323e-15	$X=39.9565 $Y=0.2365
-C455	vin2#51	gnd	1.85081e-15	$X=39.449 $Y=0.234
-C456	vin2#52	gnd	1.74335e-15	$X=38.048 $Y=0.195
-C457	avC14#54	gnd	2.31753e-15	$X=40.4465 $Y=0.493
-C458	avC14#55	gnd	2.19693e-15	$X=39.326 $Y=0.496
-C459	avC14#56	gnd	1.31006e-15	$X=38.291 $Y=0.546
-C460	vin1#61	gnd	1.82885e-15	$X=40.859 $Y=0.2375
-C461	vin1#62	gnd	1.88066e-15	$X=39.9005 $Y=0.245
-C462	vin1#63	gnd	1.90474e-15	$X=39.034 $Y=0.2315
+C1	vdd	gnd	1.49339e-16	$X=47.9645 $Y=4.6815
+C2	vin1	gnd	3.24763e-17	$X=3.2435 $Y=4.024
+C3	vin1b	gnd	3.90749e-17	$X=3.2435 $Y=2.0725
+C4	vin2	gnd	3.94599e-17	$X=3.2435 $Y=3.361
+C5	vin2b	gnd	3.82656e-17	$X=3.2435 $Y=1.391
+C6	vin3	gnd	3.98843e-17	$X=3.2435 $Y=2.717
+C7	vin3b	gnd	4.16851e-17	$X=3.2435 $Y=0.7095
+C8	d0	gnd	2.39062e-16	$X=85.1935 $Y=5.806
+C9	d1	gnd	3.54949e-16	$X=88.11 $Y=5.631
+C10	d2	gnd	2.72425e-16	$X=88.11 $Y=4.7605
+C11	d3	gnd	2.71196e-16	$X=88.11 $Y=3.9025
+C12	d4	gnd	2.74245e-16	$X=88.11 $Y=3.0405
+C13	d5	gnd	2.74016e-16	$X=88.11 $Y=2.178
+C14	d6	gnd	3.61468e-16	$X=88.11 $Y=1.3115
+C15	d7	gnd	2.70385e-16	$X=90.5455 $Y=0.6935
+C16	avC17	gnd	1.53379e-16	$X=44.354 $Y=3.6055
+C17	avC18	gnd	1.04563e-16	$X=36.6915 $Y=4.0665
+C18	avC19	gnd	1.47829e-16	$X=34.6205 $Y=1.423
+C19	avC20	gnd	2.16843e-16	$X=31.8345 $Y=3.6055
+C20	avC21	gnd	1.02423e-16	$X=29.878 $Y=4.0665
+C21	avC22	gnd	1.48868e-16	$X=31.5945 $Y=1.423
+C22	avC23	gnd	1.50159e-16	$X=55.335 $Y=2.9935
+C23	avC24	gnd	1.50644e-16	$X=57.647 $Y=2.9935
+C24	avC25	gnd	1.56295e-16	$X=59.959 $Y=2.9935
+C25	avC26	gnd	1.47021e-16	$X=62.271 $Y=2.9935
+C26	avC27	gnd	1.59765e-16	$X=64.583 $Y=2.9935
+C27	avC28	gnd	1.58866e-16	$X=66.8955 $Y=2.9935
+C28	avC29	gnd	1.47718e-16	$X=69.2075 $Y=2.9935
+C29	avC30	gnd	1.15832e-16	$X=71.5195 $Y=2.9935
+C30	I18/avC8	gnd	1.16642e-17	$X=52.1905 $Y=1.266
+C31	I18/avC7	gnd	1.27932e-17	$X=52.442 $Y=1.266
+C32	I19/avC8	gnd	5.69687e-18	$X=49.604 $Y=1.266
+C33	I19/avC7	gnd	5.24615e-18	$X=49.855 $Y=1.266
+C34	I20/avC8	gnd	5.75005e-18	$X=47.017 $Y=1.266
+C35	I20/avC7	gnd	7.09061e-18	$X=47.2685 $Y=1.266
+C36	I21/avC8	gnd	4.30947e-18	$X=44.4305 $Y=1.266
+C37	I21/avC7	gnd	6.34802e-18	$X=44.682 $Y=1.266
+C38	I17/avC8	gnd	4.45475e-18	$X=41.8435 $Y=1.266
+C39	I17/avC7	gnd	6.38262e-18	$X=42.095 $Y=1.266
+C40	I16/avC8	gnd	8.36913e-18	$X=39.257 $Y=1.266
+C41	I16/avC7	gnd	6.91264e-18	$X=39.5085 $Y=1.266
+C42	I15/avC8	gnd	3.83231e-18	$X=36.67 $Y=1.266
+C43	I15/avC7	gnd	3.61934e-18	$X=36.9215 $Y=1.266
+C44	I14/avC8	gnd	5.78324e-18	$X=34.0835 $Y=1.266
+C45	I14/avC7	gnd	6.94501e-18	$X=34.335 $Y=1.266
+C46	avC30#5	gnd	1.17668e-16	$X=72.992 $Y=3.3115
+C47	avC29#5	gnd	1.18663e-16	$X=70.49 $Y=3.3115
+C48	avC28#5	gnd	1.17656e-16	$X=67.988 $Y=3.3115
+C49	avC27#5	gnd	1.19442e-16	$X=65.4865 $Y=3.3115
+C50	avC26#5	gnd	1.22726e-16	$X=62.9845 $Y=3.3115
+C51	avC25#5	gnd	1.19275e-16	$X=60.4825 $Y=3.3115
+C52	avC24#5	gnd	1.17752e-16	$X=57.9805 $Y=3.3115
+C53	avC23#5	gnd	1.1909e-16	$X=55.4785 $Y=3.3115
+C54	avC17#10	gnd	1.51419e-16	$X=53.7435 $Y=3.6055
+C55	avC21#10	gnd	1.02823e-16	$X=53.725 $Y=4.0665
+C56	avC22#12	gnd	1.46094e-16	$X=52.7545 $Y=3.605
+C57	avC17#7	gnd	1.56511e-16	$X=50.6135 $Y=3.6055
+C58	avC21#7	gnd	1.01998e-16	$X=50.3185 $Y=4.0665
+C59	avC19#12	gnd	1.51394e-16	$X=49.625 $Y=3.605
+C60	avC17#4	gnd	1.52638e-16	$X=47.484 $Y=3.6055
+C61	avC18#10	gnd	1.04425e-16	$X=46.9115 $Y=4.0665
+C62	avC22#9	gnd	1.47303e-16	$X=46.4955 $Y=3.605
+C63	avC18#7	gnd	1.04842e-16	$X=43.505 $Y=4.0665
+C64	avC19#9	gnd	1.47727e-16	$X=43.3665 $Y=3.605
+C65	avC20#10	gnd	1.61926e-16	$X=41.224 $Y=3.6055
+C66	avC18#4	gnd	1.05087e-16	$X=40.098 $Y=4.0665
+C67	avC19#6	gnd	1.47657e-16	$X=40.237 $Y=3.605
+C68	avC20#7	gnd	1.54618e-16	$X=38.094 $Y=3.6055
+C69	avC22#6	gnd	1.4693e-16	$X=37.108 $Y=3.605
+C70	avC20#4	gnd	1.40553e-16	$X=34.9645 $Y=3.6055
+C71	avC21#4	gnd	1.02579e-16	$X=33.2845 $Y=4.0665
+C72	avC19#3	gnd	1.46277e-16	$X=33.9785 $Y=3.605
+C73	avC22#3	gnd	1.38418e-16	$X=30.849 $Y=3.605
+C74	vin1#1	gnd	1.38208e-16	$X=29.6265 $Y=2.7005
+C75	vin1#5	gnd	8.82781e-17	$X=27.3965 $Y=3.034
+C76	vin2#1	gnd	1.23417e-16	$X=27.6555 $Y=2.7005
+C77	vin2#5	gnd	9.59753e-17	$X=25.242 $Y=3.034
+C78	vin3#1	gnd	1.42938e-16	$X=25.6845 $Y=2.7005
+C79	vin3#5	gnd	9.66954e-17	$X=23.0875 $Y=3.034
+C80	vin1b#1	gnd	1.41458e-16	$X=23.7135 $Y=2.7005
+C81	vin1b#5	gnd	9.68269e-17	$X=20.933 $Y=3.034
+C82	vin2b#1	gnd	1.41786e-16	$X=21.7425 $Y=2.7005
+C83	vin2b#5	gnd	9.72414e-17	$X=18.7785 $Y=3.034
+C84	vin3b#1	gnd	1.42104e-16	$X=19.7715 $Y=2.7005
+C85	vin3b#5	gnd	9.61671e-17	$X=16.624 $Y=3.034
+C86	avC30#4	gnd	1.1908e-16	$X=72.992 $Y=1.432
+C87	avC29#4	gnd	1.17071e-16	$X=70.49 $Y=1.432
+C88	avC28#4	gnd	1.14103e-16	$X=67.988 $Y=1.432
+C89	avC27#4	gnd	1.08096e-16	$X=65.4865 $Y=1.432
+C90	avC26#4	gnd	1.13317e-16	$X=62.9845 $Y=1.432
+C91	avC25#4	gnd	1.12804e-16	$X=60.4825 $Y=1.432
+C92	avC24#4	gnd	1.12615e-16	$X=57.9805 $Y=1.432
+C93	avC23#4	gnd	1.14654e-16	$X=55.4785 $Y=1.432
+C94	avC17#12	gnd	1.41242e-16	$X=53.364 $Y=1.423
+C95	avC21#12	gnd	2.29417e-16	$X=52.6915 $Y=1.458
+C96	avC22#10	gnd	1.44337e-16	$X=52.777 $Y=1.423
+C97	avC17#9	gnd	1.34648e-16	$X=50.3385 $Y=1.423
+C98	avC21#9	gnd	2.32195e-16	$X=49.8865 $Y=1.458
+C99	avC19#10	gnd	1.45739e-16	$X=49.751 $Y=1.423
+C100	avC17#6	gnd	1.41691e-16	$X=47.313 $Y=1.423
+C101	avC18#12	gnd	2.32733e-16	$X=47.081 $Y=1.458
+C102	avC22#7	gnd	1.46874e-16	$X=46.725 $Y=1.423
+C103	avC17#3	gnd	1.41651e-16	$X=44.2875 $Y=1.423
+C104	avC18#9	gnd	2.3346e-16	$X=44.276 $Y=1.458
+C105	avC19#7	gnd	1.4486e-16	$X=43.699 $Y=1.423
+C106	avC20#12	gnd	1.49267e-16	$X=41.262 $Y=1.423
+C107	avC18#6	gnd	2.33319e-16	$X=41.471 $Y=1.458
+C108	avC19#4	gnd	1.46526e-16	$X=40.673 $Y=1.423
+C109	avC20#9	gnd	1.4632e-16	$X=38.2365 $Y=1.423
+C110	avC18#3	gnd	2.3534e-16	$X=38.666 $Y=1.458
+C111	avC22#4	gnd	1.50181e-16	$X=37.647 $Y=1.423
+C112	avC20#6	gnd	1.4549e-16	$X=35.211 $Y=1.423
+C113	avC21#6	gnd	2.32802e-16	$X=35.8605 $Y=1.458
+C114	avC20#3	gnd	1.43303e-16	$X=32.1855 $Y=1.423
+C115	avC21#3	gnd	2.36513e-16	$X=33.0555 $Y=1.458
+C116	vin1#4	gnd	1.07529e-16	$X=27.4065 $Y=1.369
+C117	vin2#4	gnd	8.79984e-17	$X=25.253 $Y=1.369
+C118	vin3#4	gnd	8.64274e-17	$X=23.0995 $Y=1.369
+C119	vin1b#4	gnd	8.5703e-17	$X=20.946 $Y=1.369
+C120	vin2b#4	gnd	8.54637e-17	$X=18.7925 $Y=1.369
+C121	vin3b#4	gnd	8.58707e-17	$X=16.6395 $Y=1.369
+C122	d0#30	gnd	5.23796e-17	$X=85.1935 $Y=5.806
+C123	d1#23	gnd	7.63531e-17	$X=85.1935 $Y=5.2475
+C124	d2#22	gnd	5.54192e-17	$X=85.1935 $Y=4.4375
+C125	d3#27	gnd	5.66812e-17	$X=85.1935 $Y=3.64
+C126	d4#20	gnd	5.53619e-17	$X=85.1935 $Y=2.838
+C127	d7#15	gnd	6.14862e-17	$X=85.1935 $Y=0.668
+C128	d0#26	gnd	4.87474e-17	$X=85.1935 $Y=5.806
+C129	d1#21	gnd	7.28294e-17	$X=85.1935 $Y=5.2475
+C130	d2#20	gnd	5.87589e-17	$X=85.1935 $Y=4.4375
+C131	d3#23	gnd	6.48859e-17	$X=85.1935 $Y=3.64
+C132	d5#17	gnd	7.41172e-17	$X=85.1935 $Y=2.036
+C133	d6#19	gnd	4.62715e-16	$X=62.3255 $Y=0.577
+C134	d7#13	gnd	4.32523e-17	$X=85.1935 $Y=0.668
+C135	d6#17	gnd	3.01707e-16	$X=60.3255 $Y=0.556
+C136	d3#20	gnd	6.1962e-16	$X=56.898 $Y=1.0995
+C137	d0#24	gnd	6.13252e-16	$X=55.7695 $Y=1.2895
+C138	d3#18	gnd	5.53784e-16	$X=54.864 $Y=1.099
+C139	d0#22	gnd	6.40069e-16	$X=54.0045 $Y=1.369
+C140	avC26#27	gnd	1.21628e-15	$X=49.5875 $Y=0.658
+C141	avC19#50	gnd	4.87613e-16	$X=48.1665 $Y=0.4165
+C142	avC25#27	gnd	9.30452e-16	$X=47.519 $Y=0.9315
+C143	avC19#51	gnd	9.59922e-16	$X=47.365 $Y=0.258
+C144	avC26#25	gnd	1.67946e-15	$X=47.326 $Y=0.644
+C145	avC23#27	gnd	3.53116e-16	$X=42.9965 $Y=0.7765
+C146	avC25#26	gnd	7.98259e-16	$X=45.443 $Y=0.92
+C147	avC23#25	gnd	3.47398e-16	$X=41.787 $Y=0.7765
+C148	avC22#52	gnd	1.98845e-16	$X=36.057 $Y=1.065
+C149	avC22#51	gnd	1.43129e-16	$X=33.202 $Y=2.487
+C150	d4#16	gnd	1.86925e-16	$X=72.9345 $Y=1.9695
+C151	d7#10	gnd	5.72032e-17	$X=85.1935 $Y=0.668
+C152	d4#13	gnd	1.33597e-15	$X=55.9955 $Y=0.46
+C153	d6#13	gnd	8.73194e-17	$X=72.826 $Y=0.588
+C154	d3#17	gnd	8.92118e-16	$X=58.895 $Y=1.2605
+C155	d0#19	gnd	7.99886e-16	$X=57.769 $Y=1.031
+C156	d2#17	gnd	1.32057e-15	$X=54.2235 $Y=1.059
+C157	d1#17	gnd	1.09955e-15	$X=55.0285 $Y=1.4015
+C158	d1#13	gnd	1.27342e-15	$X=54.4155 $Y=1.4605
+C159	d2#13	gnd	5.73408e-16	$X=56.7635 $Y=1.519
+C160	d0#16	gnd	1.0485e-15	$X=53.4335 $Y=1.4465
+C161	avC26#22	gnd	2.16344e-16	$X=62.314 $Y=2.8735
+C162	avC29#22	gnd	7.18259e-16	$X=48.861 $Y=1.7855
+C163	avC29#25	gnd	2.0949e-15	$X=48.6795 $Y=0.2805
+C164	avC19#46	gnd	1.15808e-15	$X=47.977 $Y=1.1155
+C165	avC25#24	gnd	1.70893e-15	$X=48.755 $Y=0.7755
+C166	avC26#20	gnd	1.45666e-16	$X=41.9115 $Y=3.5105
+C167	avC23#23	gnd	2.2353e-15	$X=46.5615 $Y=0.409
+C168	avC25#22	gnd	6.35445e-17	$X=38.5325 $Y=3.3915
+C169	avC19#44	gnd	2.15248e-16	$X=39.5065 $Y=1.188
+C170	avC20#59	gnd	4.19673e-16	$X=42.459 $Y=1.257
+C171	avC20#56	gnd	3.00296e-16	$X=39.519 $Y=1.668
+C172	avC23#20	gnd	2.93838e-16	$X=39.4675 $Y=0.907
+C173	avC19#43	gnd	2.51751e-16	$X=37.872 $Y=1.998
+C174	avC20#54	gnd	5.11192e-16	$X=39.4555 $Y=1.1615
+C175	avC22#45	gnd	3.9103e-17	$X=25.3225 $Y=1.8965
+C176	avC22#44	gnd	1.06791e-16	$X=24.848 $Y=4.418
+C177	avC20#50	gnd	5.41631e-16	$X=39.218 $Y=0.9325
+C178	vin3#16	gnd	5.96236e-16	$X=40.2825 $Y=1.012
+C179	avC19#40	gnd	6.91575e-16	$X=40.549 $Y=0.502
+C180	vin1b#16	gnd	4.32562e-16	$X=36.8955 $Y=0.6355
+C181	vin3#13	gnd	8.11957e-16	$X=38.6875 $Y=0.8185
+C182	vin1b#14	gnd	6.00827e-16	$X=35.822 $Y=0.5835
+C183	d0#13	gnd	4.05556e-16	$X=65.7195 $Y=2.8675
+C184	d1#11	gnd	8.85195e-16	$X=58.175 $Y=1.531
+C185	d2#12	gnd	1.33377e-15	$X=57.5695 $Y=1.2905
+C186	d3#11	gnd	8.52288e-16	$X=61.0735 $Y=1.487
+C187	d4#12	gnd	9.23485e-17	$X=85.1935 $Y=2.838
+C188	d5#11	gnd	1.28693e-15	$X=57.7225 $Y=0.6395
+C189	d6#12	gnd	1.42117e-16	$X=85.1935 $Y=1.2305
+C190	d0#15	gnd	9.14625e-16	$X=58.0175 $Y=0.988
+C191	avC30#19	gnd	3.16895e-15	$X=50.5735 $Y=0.6835
+C192	d6#10	gnd	9.1156e-17	$X=71.2155 $Y=0.808
+C193	avC29#20	gnd	3.46123e-16	$X=63.372 $Y=1.672
+C194	d5#10	gnd	1.03621e-15	$X=56.3365 $Y=0.7535
+C195	avC29#18	gnd	5.30623e-16	$X=59.1915 $Y=1.0535
+C196	avC29#19	gnd	1.99502e-15	$X=51.2335 $Y=0.24
+C197	avC28#19	gnd	3.09439e-15	$X=51.73 $Y=0.755
+C198	d4#10	gnd	1.01106e-15	$X=54.186 $Y=0.4515
+C199	avC27#18	gnd	1.41277e-15	$X=52.355 $Y=0.62
+C200	d3#9	gnd	1.38839e-16	$X=64.2565 $Y=2.451
+C201	d2#9	gnd	9.45047e-16	$X=54.2825 $Y=1.127
+C202	avC26#19	gnd	1.09937e-16	$X=64.8885 $Y=2.771
+C203	avC25#19	gnd	1.23434e-15	$X=50.6975 $Y=0.7345
+C204	d1#9	gnd	1.6039e-15	$X=51.928 $Y=1.2505
+C205	avC24#19	gnd	2.89571e-15	$X=49.0755 $Y=0.418
+C206	d0#11	gnd	7.09992e-16	$X=51.2145 $Y=1.2275
+C207	avC23#19	gnd	2.37361e-15	$X=49.0295 $Y=0.42
+C208	avC27#17	gnd	1.81623e-15	$X=49.8005 $Y=0.3685
+C209	avC22#42	gnd	1.09793e-15	$X=49.3175 $Y=1.3015
+C210	avC21#48	gnd	6.70394e-16	$X=49.632 $Y=2.044
+C211	avC28#16	gnd	2.72518e-15	$X=48.8745 $Y=0.8465
+C212	avC19#38	gnd	1.07719e-16	$X=49.2095 $Y=3.8895
+C213	avC21#44	gnd	2.43694e-15	$X=47.608 $Y=0.735
+C214	avC29#16	gnd	6.52218e-16	$X=48.1955 $Y=2.3415
+C215	avC22#39	gnd	2.27162e-15	$X=47.4165 $Y=0.7835
+C216	avC18#51	gnd	4.52429e-16	$X=45.643 $Y=1.6845
+C217	avC30#16	gnd	3.19011e-15	$X=47.9645 $Y=0.6865
+C218	avC19#36	gnd	1.05113e-15	$X=46.094 $Y=1.456
+C219	avC18#46	gnd	9.42463e-16	$X=45.469 $Y=1.1265
+C220	avC26#16	gnd	8.73924e-17	$X=41.9585 $Y=3.313
+C221	avC25#18	gnd	1.07166e-16	$X=36.9075 $Y=4.1385
+C222	avC18#43	gnd	9.2529e-16	$X=43.8135 $Y=1.2105
+C223	avC20#46	gnd	4.17964e-16	$X=41.16 $Y=1.5145
+C224	avC19#35	gnd	3.32352e-16	$X=40.621 $Y=1.4945
+C225	avC24#16	gnd	3.71872e-15	$X=46.411 $Y=0.297
+C226	avC22#36	gnd	1.39028e-15	$X=44.8065 $Y=1.008
+C227	avC20#44	gnd	2.63228e-16	$X=38.476 $Y=1.752
+C228	avC19#33	gnd	9.59127e-17	$X=29.583 $Y=3.604
+C229	avC20#41	gnd	2.60645e-16	$X=35.774 $Y=1.752
+C230	avC23#17	gnd	3.98275e-16	$X=39.3755 $Y=0.878
+C231	avC21#40	gnd	6.796e-16	$X=40.2235 $Y=1.183
+C232	avC22#30	gnd	4.34132e-17	$X=25.3225 $Y=1.8965
+C233	avC22#35	gnd	2.94068e-16	$X=32.568 $Y=3.066
+C234	avC21#37	gnd	3.8282e-16	$X=36.845 $Y=1.5075
+C235	vin2#11	gnd	1.0525e-15	$X=41.9355 $Y=0.769
+C236	vin3#11	gnd	9.27251e-17	$X=23.088 $Y=2.0675
+C237	vin1b#11	gnd	8.88295e-17	$X=20.991 $Y=2.0675
+C238	avC18#38	gnd	1.37819e-15	$X=42.0715 $Y=0.354
+C239	vin2b#12	gnd	3.50446e-16	$X=32.127 $Y=0.7965
+C240	vin2#9	gnd	1.1802e-15	$X=39.24 $Y=0.971
+C241	vin3#10	gnd	1.41397e-16	$X=9.956 $Y=2.3435
+C242	vin1b#9	gnd	1.44655e-16	$X=9.956 $Y=1.785
+C243	vin2b#10	gnd	5.59614e-16	$X=32.172 $Y=0.5415
+C244	d1#6	gnd	1.99585e-16	$X=80.9805 $Y=4.6755
+C245	d2#6	gnd	1.5767e-16	$X=80.9805 $Y=3.9565
+C246	d3#6	gnd	1.62276e-16	$X=80.9805 $Y=3.2485
+C247	d4#6	gnd	1.8342e-16	$X=80.9805 $Y=2.5365
+C248	d5#6	gnd	5.42506e-17	$X=88.19 $Y=2.191
+C249	d6#6	gnd	1.72858e-16	$X=80.9805 $Y=1.109
+C250	d7#5	gnd	6.43594e-16	$X=63.16 $Y=0.3655
+C251	vdd#33	gnd	1.10776e-16	$X=75.6445 $Y=3.905
+C252	d7#2	gnd	5.70886e-16	$X=63.5395 $Y=1.896
+C253	d7#4	gnd	4.62672e-16	$X=60.342 $Y=1.04
+C254	vdd#49	gnd	1.46081e-16	$X=75.256 $Y=3.9035
+C255	avC30#13	gnd	3.49143e-16	$X=64.7315 $Y=1.7915
+C256	d6#5	gnd	1.91141e-16	$X=65.997 $Y=1.37
+C257	vdd#31	gnd	1.23388e-16	$X=72.9225 $Y=3.905
+C258	d6#2	gnd	5.51611e-16	$X=61.9935 $Y=1.896
+C259	d6#4	gnd	2.16027e-16	$X=65.8705 $Y=1.575
+C260	vdd#52	gnd	1.13142e-16	$X=72.535 $Y=3.9035
+C261	avC29#13	gnd	1.00559e-16	$X=74.886 $Y=2.7645
+C262	d5#5	gnd	1.57105e-16	$X=68.1175 $Y=1.805
+C263	vdd#29	gnd	1.14075e-16	$X=70.201 $Y=3.905
+C264	d5#2	gnd	5.42331e-16	$X=60.4475 $Y=1.896
+C265	d5#4	gnd	2.53848e-16	$X=63.9 $Y=1.575
+C266	vdd#55	gnd	1.33487e-16	$X=69.814 $Y=3.9035
+C267	avC28#13	gnd	1.5674e-16	$X=68.046 $Y=2.3525
+C268	d4#5	gnd	1.60444e-16	$X=63.5285 $Y=1.5365
+C269	vdd#27	gnd	1.29684e-16	$X=67.479 $Y=3.905
+C270	d4#2	gnd	5.51716e-16	$X=58.9015 $Y=1.896
+C271	d4#4	gnd	1.93035e-16	$X=61.9295 $Y=1.575
+C272	vdd#58	gnd	1.32145e-16	$X=67.0935 $Y=3.9035
+C273	avC27#13	gnd	1.05793e-16	$X=68.748 $Y=2.7645
+C274	d3#5	gnd	1.56887e-16	$X=62.218 $Y=1.723
+C275	vdd#25	gnd	1.29115e-16	$X=64.7575 $Y=3.905
+C276	d3#2	gnd	5.75843e-16	$X=57.3555 $Y=1.896
+C277	d3#4	gnd	2.57829e-16	$X=59.959 $Y=1.575
+C278	vdd#61	gnd	1.34185e-16	$X=64.3725 $Y=3.9035
+C279	avC26#13	gnd	2.35992e-16	$X=62.8745 $Y=2.3525
+C280	d2#5	gnd	3.32344e-16	$X=57.944 $Y=1.4035
+C281	vdd#23	gnd	1.24218e-16	$X=62.0355 $Y=3.905
+C282	d2#2	gnd	5.29761e-16	$X=55.8095 $Y=1.896
+C283	d2#4	gnd	1.93725e-16	$X=57.9885 $Y=1.575
+C284	vdd#64	gnd	1.42048e-16	$X=61.6515 $Y=3.9035
+C285	avC25#14	gnd	1.05218e-16	$X=62.61 $Y=2.7645
+C286	d1#5	gnd	3.81467e-16	$X=55.021 $Y=1.247
+C287	vdd#21	gnd	1.22851e-16	$X=59.314 $Y=3.905
+C288	d1#2	gnd	5.05889e-16	$X=54.2635 $Y=1.896
+C289	d1#4	gnd	2.01643e-16	$X=56.018 $Y=1.575
+C290	vdd#67	gnd	1.11632e-16	$X=58.9305 $Y=3.9035
+C291	avC24#13	gnd	2.00001e-16	$X=56.851 $Y=2.116
+C292	d0#5	gnd	1.97835e-16	$X=54.858 $Y=1.6275
+C293	vdd#19	gnd	9.09326e-17	$X=56.592 $Y=3.905
+C294	d0#2	gnd	5.03854e-16	$X=52.7175 $Y=1.896
+C295	d0#4	gnd	2.04027e-16	$X=54.0475 $Y=1.575
+C296	vdd#70	gnd	9.75781e-17	$X=56.2095 $Y=3.9035
+C297	avC23#13	gnd	2.31835e-16	$X=53.9565 $Y=1.915
+C298	avC27#10	gnd	4.20866e-16	$X=51.4425 $Y=1.3385
+C299	avC27#9	gnd	2.05549e-16	$X=52.2225 $Y=2.538
+C300	avC17#34	gnd	3.12882e-16	$X=52.53 $Y=1.8165
+C301	avC21#32	gnd	4.10456e-16	$X=51.8985 $Y=2.184
+C302	avC27#7	gnd	4.47595e-16	$X=51.647 $Y=2.6195
+C303	avC22#27	gnd	1.96751e-16	$X=52.638 $Y=2.9885
+C304	avC21#30	gnd	4.47398e-16	$X=51.339 $Y=1.932
+C305	avC17#31	gnd	4.04005e-16	$X=51.18 $Y=1.5105
+C306	avC21#31	gnd	4.38864e-16	$X=50.8305 $Y=2.0765
+C307	avC17#32	gnd	3.23924e-16	$X=50.8655 $Y=1.6515
+C308	avC28#10	gnd	6.64139e-16	$X=49.624 $Y=1.496
+C309	avC28#9	gnd	2.16574e-16	$X=49.981 $Y=2.538
+C310	avC17#30	gnd	1.28987e-16	$X=51.065 $Y=2.796
+C311	avC21#28	gnd	4.20027e-16	$X=49.5545 $Y=2.184
+C312	avC28#7	gnd	4.73614e-16	$X=49.4115 $Y=2.6195
+C313	avC19#27	gnd	3.41659e-16	$X=48.967 $Y=2.5145
+C314	avC21#26	gnd	4.62246e-16	$X=48.9125 $Y=1.932
+C315	avC17#27	gnd	3.22539e-16	$X=48.9235 $Y=1.6195
+C316	avC21#27	gnd	4.35207e-16	$X=48.4015 $Y=2.0765
+C317	avC17#28	gnd	2.69514e-16	$X=48.404 $Y=1.4555
+C318	avC29#10	gnd	6.80177e-16	$X=47.981 $Y=1.496
+C319	avC29#9	gnd	2.39126e-16	$X=47.7395 $Y=2.538
+C320	avC17#26	gnd	2.7091e-16	$X=47.5155 $Y=1.8165
+C321	avC18#33	gnd	4.30523e-16	$X=47.21 $Y=2.184
+C322	avC29#7	gnd	4.84361e-16	$X=47.1765 $Y=2.6195
+C323	avC22#25	gnd	3.09878e-16	$X=46.2495 $Y=2.5435
+C324	avC18#31	gnd	4.49405e-16	$X=46.486 $Y=1.932
+C325	avC17#23	gnd	3.68651e-16	$X=46.5895 $Y=1.5105
+C326	avC18#32	gnd	2.91449e-16	$X=45.424 $Y=2.418
+C327	avC17#24	gnd	2.98242e-16	$X=45.964 $Y=1.4555
+C328	avC30#10	gnd	6.27607e-16	$X=46.413 $Y=1.456
+C329	avC30#9	gnd	2.26759e-16	$X=45.498 $Y=2.538
+C330	avC17#22	gnd	2.68442e-16	$X=45.009 $Y=1.816
+C331	avC18#29	gnd	3.92108e-16	$X=44.8655 $Y=2.184
+C332	avC30#7	gnd	4.8655e-16	$X=44.941 $Y=2.6195
+C333	avC19#25	gnd	3.13012e-16	$X=43.588 $Y=2.5145
+C334	avC18#27	gnd	4.28774e-16	$X=44.06 $Y=1.932
+C335	avC17#20	gnd	4.81958e-16	$X=44.8255 $Y=1.3085
+C336	avC18#28	gnd	1.01027e-16	$X=41.2265 $Y=2.852
+C337	avC26#10	gnd	5.00348e-16	$X=44.309 $Y=1.592
+C338	avC26#9	gnd	2.05123e-16	$X=43.2565 $Y=2.538
+C339	avC20#32	gnd	3.02899e-16	$X=42.501 $Y=1.8165
+C340	avC18#25	gnd	3.89907e-16	$X=42.5215 $Y=2.184
+C341	avC26#7	gnd	4.66561e-16	$X=42.7055 $Y=2.6195
+C342	avC19#23	gnd	6.51799e-16	$X=42.877 $Y=1.7835
+C343	avC18#23	gnd	4.14387e-16	$X=41.6335 $Y=1.932
+C344	avC20#29	gnd	3.89429e-16	$X=41.9995 $Y=1.5105
+C345	avC25#12	gnd	1.87039e-16	$X=39.163 $Y=3.318
+C346	avC18#24	gnd	1.45523e-16	$X=37.497 $Y=2.8895
+C347	avC20#30	gnd	1.41726e-16	$X=37.497 $Y=2.3235
+C348	avC25#9	gnd	1.5744e-16	$X=39.385 $Y=3.0745
+C349	avC20#28	gnd	2.67779e-16	$X=39.9935 $Y=1.8165
+C350	avC18#21	gnd	3.8961e-16	$X=40.177 $Y=2.184
+C351	avC25#7	gnd	5.09342e-16	$X=40.47 $Y=2.6195
+C352	avC22#23	gnd	1.67478e-16	$X=36.2535 $Y=2.9885
+C353	avC18#20	gnd	1.65597e-16	$X=33.5245 $Y=3.0455
+C354	avC20#26	gnd	1.38365e-16	$X=33.5245 $Y=2.487
+C355	avC24#10	gnd	5.18869e-16	$X=41.9555 $Y=1.1385
+C356	avC24#9	gnd	2.83732e-16	$X=38.7735 $Y=2.538
+C357	avC20#25	gnd	2.89894e-16	$X=37.486 $Y=1.8165
+C358	avC21#24	gnd	3.91076e-16	$X=37.8325 $Y=2.184
+C359	avC24#7	gnd	5.2078e-16	$X=38.2345 $Y=2.6195
+C360	avC19#21	gnd	2.72484e-16	$X=34.987 $Y=2.594
+C361	avC21#23	gnd	1.61446e-16	$X=29.583 $Y=3.0455
+C362	avC20#23	gnd	1.41275e-16	$X=29.583 $Y=2.487
+C363	avC23#10	gnd	4.35628e-16	$X=38.99 $Y=1.4355
+C364	avC23#9	gnd	2.88807e-16	$X=36.532 $Y=2.538
+C365	avC20#22	gnd	2.94645e-16	$X=34.979 $Y=1.8165
+C366	avC21#21	gnd	3.62494e-16	$X=35.4885 $Y=2.184
+C367	avC23#7	gnd	5.25408e-16	$X=35.999 $Y=2.6195
+C368	avC22#21	gnd	3.63483e-16	$X=34.553 $Y=2.304
+C369	avC21#20	gnd	1.66779e-16	$X=25.6415 $Y=3.0455
+C370	avC20#20	gnd	3.64242e-16	$X=34.68 $Y=1.557
+C371	avC22#19	gnd	1.07703e-16	$X=28.8545 $Y=1.623
+C372	vdd#16	gnd	2.24429e-16	$X=32.3315 $Y=2.5565
+C373	avC22#15	gnd	2.72242e-16	$X=32.559 $Y=2.019
+C374	vdd#141	gnd	2.10756e-16	$X=33.436 $Y=2.347
+C375	vin1#8	gnd	1.51793e-15	$X=43.085 $Y=0.699
+C376	avC21#19	gnd	2.12879e-16	$X=29.808 $Y=1.408
+C377	vdd#13	gnd	1.98907e-16	$X=30.6445 $Y=2.5565
+C378	avC21#15	gnd	2.57487e-16	$X=30.9265 $Y=2.019
+C379	vdd#147	gnd	1.95511e-16	$X=31.9245 $Y=2.347
+C380	vin2#8	gnd	9.72724e-17	$X=22.6545 $Y=2.2815
+C381	avC20#19	gnd	1.72077e-16	$X=27.9915 $Y=1.408
+C382	vdd#10	gnd	1.70608e-16	$X=28.957 $Y=2.5565
+C383	avC20#15	gnd	2.5954e-16	$X=29.2945 $Y=2.019
+C384	vdd#153	gnd	1.88622e-16	$X=30.4125 $Y=2.347
+C385	vin3#8	gnd	1.01225e-16	$X=20.323 $Y=2.2815
+C386	avC19#19	gnd	1.72203e-16	$X=26.1745 $Y=1.408
+C387	vdd#7	gnd	1.66932e-16	$X=27.27 $Y=2.5565
+C388	avC19#15	gnd	2.57296e-16	$X=27.662 $Y=2.019
+C389	vdd#159	gnd	1.86327e-16	$X=28.901 $Y=2.347
+C390	vin1b#8	gnd	1.01263e-16	$X=17.992 $Y=2.2815
+C391	avC18#19	gnd	1.62409e-16	$X=24.358 $Y=1.408
+C392	vdd#4	gnd	1.67105e-16	$X=25.583 $Y=2.5565
+C393	avC18#15	gnd	2.61628e-16	$X=26.0295 $Y=2.019
+C394	vdd#165	gnd	1.98374e-16	$X=27.3895 $Y=2.347
+C395	vin2b#8	gnd	1.46879e-16	$X=20.7335 $Y=1.9455
+C396	avC17#19	gnd	2.14288e-15	$X=43.729 $Y=0.32
+C397	vdd#1	gnd	1.66184e-16	$X=23.896 $Y=2.5565
+C398	avC17#15	gnd	2.72943e-16	$X=24.397 $Y=2.019
+C399	vdd#171	gnd	2.58595e-16	$X=25.8775 $Y=2.347
+C400	vin3b#8	gnd	3.65239e-16	$X=25.8875 $Y=1.356
+C401	vin1#6	gnd	1.38728e-15	$X=40.2915 $Y=0.869
+C402	vin2#6	gnd	2.57256e-16	$X=16.327 $Y=2.4395
+C403	vin3#6	gnd	1.62722e-16	$X=9.9485 $Y=2.344
+C404	vin1b#6	gnd	1.39105e-16	$X=9.9485 $Y=1.785
+C405	vin2b#6	gnd	1.36158e-16	$X=9.9485 $Y=1.2265
+C406	vin3b#6	gnd	4.40396e-16	$X=26.0625 $Y=0.4485
+C407	avC17#11	gnd	3.1057e-16	$X=52.464 $Y=2.005
+C408	avC21#11	gnd	2.45049e-16	$X=52.708 $Y=2.5795
+C409	avC22#11	gnd	4.21354e-16	$X=51.096 $Y=1.7655
+C410	avC17#8	gnd	3.12885e-16	$X=50.0045 $Y=2.005
+C411	avC21#8	gnd	2.44925e-16	$X=49.8935 $Y=2.5795
+C412	avC19#11	gnd	4.19459e-16	$X=49.0415 $Y=1.7655
+C413	avC17#5	gnd	3.18364e-16	$X=47.5445 $Y=2.005
+C414	avC18#11	gnd	2.44602e-16	$X=47.0785 $Y=2.5795
+C415	avC22#8	gnd	4.2523e-16	$X=46.9875 $Y=1.7655
+C416	avC17#2	gnd	3.1453e-16	$X=45.085 $Y=2.005
+C417	avC18#8	gnd	2.44349e-16	$X=44.264 $Y=2.5795
+C418	avC19#8	gnd	4.25035e-16	$X=44.933 $Y=1.7655
+C419	avC20#11	gnd	3.16444e-16	$X=42.6255 $Y=2.005
+C420	avC18#5	gnd	2.45483e-16	$X=41.449 $Y=2.5795
+C421	avC19#5	gnd	4.23057e-16	$X=42.8785 $Y=1.7655
+C422	avC20#8	gnd	3.20698e-16	$X=40.1655 $Y=2.005
+C423	avC18#2	gnd	2.4285e-16	$X=38.6345 $Y=2.5795
+C424	avC22#5	gnd	4.16097e-16	$X=40.824 $Y=1.7655
+C425	avC20#5	gnd	3.10114e-16	$X=37.706 $Y=2.005
+C426	avC21#5	gnd	2.45753e-16	$X=35.8195 $Y=2.5795
+C427	avC19#2	gnd	4.23026e-16	$X=38.77 $Y=1.7655
+C428	avC20#2	gnd	3.08085e-16	$X=35.2465 $Y=2.005
+C429	avC21#2	gnd	2.45439e-16	$X=33.005 $Y=2.5795
+C430	avC22#2	gnd	4.08814e-16	$X=36.7155 $Y=1.7655
+C431	vdd#74	gnd	5.17574e-17	$X=58.664 $Y=1.945
+C432	d7#3	gnd	1.80466e-16	$X=59.1715 $Y=0.6985
+C433	vdd#75	gnd	6.98069e-17	$X=57.603 $Y=1.945
+C434	d6#3	gnd	1.7439e-16	$X=58.0565 $Y=0.6985
+C435	vdd#76	gnd	5.89809e-17	$X=56.5415 $Y=1.945
+C436	d5#3	gnd	1.90385e-16	$X=56.9415 $Y=0.6985
+C437	vdd#77	gnd	5.98909e-17	$X=55.4805 $Y=1.945
+C438	d4#3	gnd	1.71397e-16	$X=55.8265 $Y=0.6985
+C439	vdd#78	gnd	5.2791e-17	$X=54.4195 $Y=1.945
+C440	d3#3	gnd	1.80207e-16	$X=54.7115 $Y=0.6985
+C441	vdd#79	gnd	5.85527e-17	$X=53.358 $Y=1.945
+C442	d2#3	gnd	1.79775e-16	$X=53.5965 $Y=0.6985
+C443	vdd#80	gnd	6.01355e-17	$X=52.297 $Y=1.945
+C444	d1#3	gnd	1.87356e-16	$X=52.4815 $Y=0.6985
+C445	vdd#81	gnd	7.15488e-17	$X=51.2355 $Y=1.945
+C446	d0#3	gnd	2.00735e-16	$X=51.3665 $Y=0.6985
+C447	vdd#45	gnd	1.98349e-16	$X=48.971 $Y=1.087
+C448	avC27#11	gnd	2.30003e-16	$X=50.163 $Y=0.6715
+C449	vdd#84	gnd	1.98516e-16	$X=48.3115 $Y=1.087
+C450	avC28#11	gnd	2.94244e-16	$X=48.9535 $Y=0.6715
+C451	vdd#92	gnd	1.8959e-16	$X=47.6515 $Y=1.087
+C452	avC29#11	gnd	2.55316e-16	$X=47.744 $Y=0.6715
+C453	vdd#100	gnd	1.88901e-16	$X=46.9915 $Y=1.087
+C454	avC30#11	gnd	2.55746e-16	$X=46.535 $Y=0.6715
+C455	vdd#108	gnd	1.53067e-16	$X=46.3315 $Y=1.087
+C456	avC26#11	gnd	2.50829e-16	$X=45.3255 $Y=0.6715
+C457	vdd#116	gnd	1.57569e-16	$X=45.672 $Y=1.087
+C458	avC25#11	gnd	4.49726e-16	$X=44.5535 $Y=0.696
+C459	vdd#124	gnd	1.65866e-16	$X=45.012 $Y=1.087
+C460	avC24#11	gnd	2.29983e-16	$X=42.9065 $Y=0.6715
+C461	vdd#132	gnd	1.57729e-16	$X=44.352 $Y=1.087
+C462	avC23#11	gnd	2.45052e-16	$X=41.697 $Y=0.6715
+C463	vdd#150	gnd	9.03918e-17	$X=40.348 $Y=1.5955
+C464	avC22#16	gnd	2.19965e-16	$X=40.763 $Y=0.5925
+C465	vdd#156	gnd	1.2763e-16	$X=39.542 $Y=1.5955
+C466	avC21#16	gnd	2.21971e-16	$X=40.005 $Y=0.5925
+C467	vdd#162	gnd	8.96796e-17	$X=38.7355 $Y=1.5955
+C468	avC20#16	gnd	2.2206e-16	$X=39.247 $Y=0.5925
+C469	vdd#168	gnd	7.04096e-17	$X=37.9295 $Y=1.5955
+C470	avC19#16	gnd	2.22788e-16	$X=38.4895 $Y=0.5925
+C471	vdd#174	gnd	7.00197e-17	$X=37.1235 $Y=1.5955
+C472	avC18#16	gnd	2.19288e-16	$X=37.7315 $Y=0.5925
+C473	vdd#176	gnd	6.78194e-17	$X=36.3175 $Y=1.5955
+C474	avC17#16	gnd	2.14582e-16	$X=36.9735 $Y=0.5925
+C475	vdd#34	gnd	2.4641e-16	$X=58.4165 $Y=1.4275
+C476	d7#1	gnd	9.77356e-18	$X=62.3135 $Y=1.932
+C477	vdd#50	gnd	3.63998e-16	$X=57.5195 $Y=1.383
+C478	vdd#32	gnd	2.44604e-16	$X=57.395 $Y=1.4275
+C479	d6#1	gnd	1.03e-17	$X=60.8885 $Y=1.932
+C480	vdd#53	gnd	3.20681e-16	$X=56.5495 $Y=1.383
+C481	vdd#30	gnd	2.49105e-16	$X=56.3735 $Y=1.4275
+C482	d5#1	gnd	9.64945e-18	$X=59.4635 $Y=1.932
+C483	vdd#56	gnd	3.15507e-16	$X=55.5795 $Y=1.383
+C484	vdd#28	gnd	2.29892e-16	$X=55.352 $Y=1.4275
+C485	d4#1	gnd	1.45452e-17	$X=58.0385 $Y=1.932
+C486	vdd#59	gnd	3.07371e-16	$X=54.6095 $Y=1.383
+C487	vdd#26	gnd	2.28844e-16	$X=54.33 $Y=1.4275
+C488	d3#1	gnd	1.58397e-17	$X=56.613 $Y=1.932
+C489	vdd#62	gnd	3.08495e-16	$X=53.64 $Y=1.383
+C490	vdd#24	gnd	2.39765e-16	$X=53.3085 $Y=1.4275
+C491	d2#1	gnd	1.48428e-17	$X=55.188 $Y=1.932
+C492	vdd#65	gnd	3.3291e-16	$X=52.67 $Y=1.383
+C493	vdd#22	gnd	2.54476e-16	$X=52.287 $Y=1.4275
+C494	d1#1	gnd	9.58697e-18	$X=53.763 $Y=1.932
+C495	vdd#68	gnd	3.11834e-16	$X=51.7 $Y=1.383
+C496	vdd#20	gnd	2.33079e-16	$X=51.2655 $Y=1.4275
+C497	d0#1	gnd	6.70528e-18	$X=52.338 $Y=1.932
+C498	vdd#71	gnd	3.28703e-16	$X=50.73 $Y=1.383
+C499	avC27#8	gnd	1.2299e-16	$X=51.4625 $Y=2.2715
+C500	vdd#72	gnd	3.19269e-16	$X=50.7155 $Y=1.981
+C501	vdd#73	gnd	2.35302e-16	$X=50.216 $Y=1.981
+C502	avC28#8	gnd	1.23278e-16	$X=49.626 $Y=2.2715
+C503	vdd#86	gnd	3.35863e-16	$X=49.1335 $Y=1.981
+C504	avC28#6	gnd	1.84714e-18	$X=49.3 $Y=2.694
+C505	vdd#89	gnd	2.38432e-16	$X=48.6335 $Y=1.981
+C506	avC29#8	gnd	1.24565e-16	$X=47.7895 $Y=2.2715
+C507	vdd#94	gnd	3.45649e-16	$X=47.551 $Y=1.981
+C508	avC29#6	gnd	1.33787e-18	$X=47.066 $Y=2.694
+C509	vdd#97	gnd	2.23638e-16	$X=47.0515 $Y=1.981
+C510	avC30#8	gnd	1.17292e-16	$X=45.9525 $Y=2.2715
+C511	vdd#102	gnd	3.46677e-16	$X=45.9685 $Y=1.981
+C512	avC30#6	gnd	1.15099e-18	$X=44.832 $Y=2.694
+C513	vdd#105	gnd	2.2524e-16	$X=45.469 $Y=1.981
+C514	avC26#8	gnd	1.19366e-16	$X=44.116 $Y=2.2715
+C515	vdd#110	gnd	3.32642e-16	$X=44.3865 $Y=1.981
+C516	avC26#6	gnd	1.27751e-18	$X=42.598 $Y=2.694
+C517	vdd#113	gnd	2.38286e-16	$X=43.8865 $Y=1.981
+C518	avC25#8	gnd	1.29523e-16	$X=42.2795 $Y=2.2715
+C519	vdd#118	gnd	3.38537e-16	$X=42.804 $Y=1.981
+C520	avC25#6	gnd	8.13278e-19	$X=40.3645 $Y=2.694
+C521	vdd#121	gnd	2.42169e-16	$X=42.304 $Y=1.981
+C522	avC24#8	gnd	1.32691e-16	$X=40.4425 $Y=2.2715
+C523	vdd#126	gnd	3.36386e-16	$X=41.2215 $Y=1.981
+C524	avC24#6	gnd	1.19696e-18	$X=38.1305 $Y=2.694
+C525	vdd#129	gnd	2.3465e-16	$X=40.722 $Y=1.981
+C526	avC23#8	gnd	1.29365e-16	$X=38.606 $Y=2.2715
+C527	vdd#134	gnd	3.37149e-16	$X=39.639 $Y=1.981
+C528	vdd#137	gnd	2.32439e-16	$X=39.1395 $Y=1.981
+C529	vdd#17	gnd	1.39859e-16	$X=36.915 $Y=1.684
+C530	avC22#13	gnd	1.7709e-16	$X=36.6165 $Y=1.7885
+C531	vdd#142	gnd	1.50891e-16	$X=36.323 $Y=1.684
+C532	vdd#14	gnd	1.10957e-16	$X=35.7155 $Y=1.684
+C533	avC21#13	gnd	1.70317e-16	$X=35.4165 $Y=1.7885
+C534	vdd#148	gnd	1.43413e-16	$X=35.1235 $Y=1.684
+C535	vdd#11	gnd	9.86724e-17	$X=34.516 $Y=1.684
+C536	avC20#13	gnd	1.76035e-16	$X=34.2165 $Y=1.7885
+C537	vdd#154	gnd	1.40262e-16	$X=33.924 $Y=1.684
+C538	vdd#8	gnd	9.62342e-17	$X=33.3165 $Y=1.684
+C539	avC19#13	gnd	1.79187e-16	$X=33.017 $Y=1.7885
+C540	vdd#160	gnd	1.3964e-16	$X=32.724 $Y=1.684
+C541	vdd#5	gnd	9.9318e-17	$X=32.117 $Y=1.684
+C542	avC18#13	gnd	1.79942e-16	$X=31.817 $Y=1.7885
+C543	vdd#166	gnd	1.41056e-16	$X=31.5245 $Y=1.684
+C544	vdd#2	gnd	9.66138e-17	$X=30.917 $Y=1.684
+C545	avC17#13	gnd	1.80891e-16	$X=30.617 $Y=1.7885
+C546	vdd#172	gnd	1.66578e-16	$X=30.325 $Y=1.684
+C547	avC17#17	gnd	1.1013e-16	$X=17.752 $Y=1.792
+C548	avC18#17	gnd	1.01003e-16	$X=19.8465 $Y=1.792
+C549	avC19#17	gnd	9.21997e-17	$X=21.941 $Y=1.792
+C550	avC20#17	gnd	9.40013e-17	$X=24.0355 $Y=1.792
+C551	avC21#17	gnd	9.36797e-17	$X=26.13 $Y=1.792
+C552	avC22#17	gnd	8.91901e-17	$X=28.2245 $Y=1.792
+C553	avC25#10	gnd	2.61491e-16	$X=40.91 $Y=2.2855
+C554	d0#7	gnd	8.51176e-17	$X=87.148 $Y=6.1085
+C555	d0#8	gnd	7.811e-17	$X=89.2435 $Y=6.4
+C556	vdd#175	gnd	1.2046e-16	$X=12.5395 $Y=5.9055
+C557	vdd#35	gnd	3.96523e-16	$X=67.6065 $Y=3.4885
+C558	vdd#144	gnd	2.75044e-16	$X=37.765 $Y=3.1635
+C559	vdd#135	gnd	2.74771e-16	$X=39.7075 $Y=3.1635
+C560	vdd#127	gnd	2.47568e-16	$X=41.65 $Y=3.1635
+C561	vdd#119	gnd	2.51661e-16	$X=43.593 $Y=3.1635
+C562	vdd#111	gnd	2.5059e-16	$X=45.5355 $Y=3.1635
+C563	vdd#103	gnd	1.58443e-16	$X=47.3545 $Y=4.1065
+C564	vdd#95	gnd	2.88678e-16	$X=49.4205 $Y=3.1635
+C565	vdd#87	gnd	2.51475e-16	$X=51.57 $Y=3.3425
+C566	vdd#36	gnd	4.87781e-16	$X=58.3905 $Y=2.0915
+C567	vdd#37	gnd	4.27039e-16	$X=58.9305 $Y=2.473
+C568	vdd#38	gnd	4.32315e-16	$X=57.678 $Y=2.473
+C569	vdd#39	gnd	4.37199e-16	$X=56.425 $Y=2.473
+C570	vdd#40	gnd	4.67673e-16	$X=55.172 $Y=2.473
+C571	vdd#41	gnd	4.56266e-16	$X=53.919 $Y=2.473
+C572	vdd#42	gnd	4.39088e-16	$X=52.666 $Y=2.473
+C573	vdd#43	gnd	3.82477e-16	$X=51.678 $Y=2.6465
+C574	vdd#48	gnd	5.44779e-17	$X=72.073 $Y=4.199
+C575	vdd#51	gnd	3.60437e-17	$X=69.64 $Y=4.199
+C576	vdd#54	gnd	4.48055e-17	$X=67.207 $Y=4.199
+C577	vdd#57	gnd	4.72056e-17	$X=64.7735 $Y=4.199
+C578	vdd#60	gnd	4.57701e-17	$X=62.3405 $Y=4.199
+C579	vdd#63	gnd	4.84488e-17	$X=59.9075 $Y=4.199
+C580	vdd#66	gnd	5.56639e-17	$X=57.4745 $Y=4.199
+C581	vdd#69	gnd	5.48332e-17	$X=55.041 $Y=4.199
+C582	vdd#82	gnd	2.14129e-16	$X=51.071 $Y=4.0345
+C583	vdd#90	gnd	1.87392e-16	$X=48.687 $Y=4.245
+C584	vdd#98	gnd	2.05942e-16	$X=46.1115 $Y=4.0345
+C585	vdd#106	gnd	2.00704e-16	$X=43.632 $Y=4.0345
+C586	vdd#114	gnd	2.06004e-16	$X=41.152 $Y=4.0345
+C587	vdd#122	gnd	2.09723e-16	$X=38.6725 $Y=4.0345
+C588	vdd#130	gnd	2.11375e-16	$X=36.1925 $Y=4.0345
+C589	vdd#138	gnd	2.66892e-16	$X=40.3515 $Y=2.246
+C590	vdd#139	gnd	4.78868e-16	$X=44.7355 $Y=0.8665
+C591	vdd#140	gnd	5.9647e-17	$X=30.0785 $Y=3.3975
+C592	vdd#145	gnd	4.68935e-16	$X=44.4095 $Y=0.8665
+C593	vdd#146	gnd	6.57593e-17	$X=28.23 $Y=3.3975
+C594	vdd#151	gnd	4.89255e-16	$X=44.0835 $Y=0.8665
+C595	vdd#152	gnd	5.97359e-17	$X=26.382 $Y=3.3975
+C596	vdd#157	gnd	5.04036e-16	$X=43.758 $Y=0.8665
+C597	vdd#158	gnd	6.35312e-17	$X=24.5335 $Y=3.3975
+C598	vdd#163	gnd	5.03171e-16	$X=43.432 $Y=0.8665
+C599	vdd#164	gnd	6.98763e-17	$X=22.6855 $Y=3.3975
+C600	vdd#169	gnd	4.69083e-16	$X=41.8185 $Y=1.06
+C601	vdd#170	gnd	7.26475e-17	$X=20.837 $Y=3.3975
+C602	avC21#42	gnd	7.37645e-16	$X=40.2335 $Y=1.342
+C603	avC22#32	gnd	1.36197e-16	$X=34.6605 $Y=4.829
+C604	avC22#33	gnd	7.67729e-16	$X=42.7575 $Y=1.6445
+C605	avC22#34	gnd	7.34299e-16	$X=41.49 $Y=1.6615
+C606	avC18#40	gnd	4.1125e-16	$X=39.209 $Y=1.932
+C607	avC17#40	gnd	1.30497e-16	$X=50.5285 $Y=2.0185
+C608	avC17#41	gnd	3.96072e-16	$X=49.2605 $Y=0.7905
+C609	avC17#42	gnd	5.33328e-16	$X=48.16 $Y=0.4485
+C610	avC17#43	gnd	5.07867e-16	$X=46.807 $Y=0.458
+C611	avC17#44	gnd	2.41746e-15	$X=47.155 $Y=0.2505
+C612	vin3b#2	gnd	2.88602e-16	$X=26.2855 $Y=1.552
+C613	vin2b#2	gnd	2.99272e-16	$X=27.77 $Y=1.552
+C614	vin1b#2	gnd	2.99252e-16	$X=29.2545 $Y=1.552
+C615	vin3#2	gnd	2.96968e-16	$X=30.739 $Y=1.552
+C616	vin2#2	gnd	2.95648e-16	$X=32.2235 $Y=1.552
+C617	vin1#2	gnd	2.89807e-16	$X=33.708 $Y=1.552
+C618	avC23#2	gnd	2.97918e-16	$X=53.7625 $Y=1.8745
+C619	avC24#2	gnd	2.7334e-16	$X=55.718 $Y=1.8745
+C620	avC25#2	gnd	2.688e-16	$X=57.6735 $Y=1.8745
+C621	avC26#2	gnd	2.75935e-16	$X=59.629 $Y=1.8745
+C622	avC27#2	gnd	2.7291e-16	$X=61.5845 $Y=1.8745
+C623	avC28#2	gnd	2.7737e-16	$X=63.5405 $Y=1.8745
+C624	avC29#2	gnd	2.82594e-16	$X=65.496 $Y=1.8745
+C625	avC30#2	gnd	2.68218e-16	$X=67.4515 $Y=1.8745
+C626	avC20#52	gnd	4.33179e-16	$X=37.467 $Y=1.406
+C627	avC18#54	gnd	1.36652e-15	$X=47.4485 $Y=0.26
+C628	avC18#55	gnd	3.30894e-15	$X=46.4275 $Y=0.267
+C629	avC18#57	gnd	5.94465e-16	$X=41.6225 $Y=1.2145
+C630	avC21#54	gnd	2.19334e-15	$X=45.8485 $Y=0.7395
+C631	avC20#62	gnd	5.96968e-16	$X=44.329 $Y=1.1975
+C632	avC20#63	gnd	1.02793e-15	$X=43.5255 $Y=0.9795
+C633	avC19#49	gnd	1.15383e-16	$X=50.093 $Y=0.6445
+C634	avC19#52	gnd	1.23009e-15	$X=46.1245 $Y=0.2505
+C635	avC19#53	gnd	1.28763e-15	$X=44.801 $Y=0.361
 *
 *
 .ENDS static_nand_decoder_3x8

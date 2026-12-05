@@ -6,14 +6,14 @@ Copyright (c) Cadence Design Systems. All rights reserved.
 @(#)$CDS: assura_64 version av4.1:Production:dfII20.1-64b:ICADVM20.1-64b.500.25 11/04/2022 00:28 (sjfhw885) $
 sub-version 4.1_USR6_EHF13, integ signature 2022-11-04-0002
 
-run on vlsilab-client43.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/assura on Sat Dec  5 19:14:11 2026
+run on vlsilab-client43.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/assura on Sat Dec  5 19:51:25 2026
 
 
 Starting /tools/cadence/ASSURA41//tools.lnx86/assura/bin/aveng /home/u24ev057/VD_lab/layout_run/lvs_u24ev057.rsf -exec1 -LVS -cdslib /home/u24ev057/cds.lib
 @(#)$CDS: aveng_64 version av4.1:Production:dfII20.1-64b:ICADVM20.1-64b.500.25 11/04/2022 00:29 (sjfhw885) $
 sub-version 4.1_USR6_EHF13, integ signature 2022-11-04-0002
 
-run on vlsilab-client43.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/aveng on Sat Dec  5 19:14:12 2026
+run on vlsilab-client43.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/aveng on Sat Dec  5 19:51:25 2026
 
 
 Loading tech rule set file : /tools/cadence/FOUNDRY/analog/180nm/pv/assura/techRuleSets
@@ -27,7 +27,7 @@ Loading tech rule set file : /tools/cadence/FOUNDRY/analog/180nm/pv/assura/techR
 Loading tech rule set file : /tools/cadence/FOUNDRY/analog/180nm/pv/assura/techRuleSets
  Summary Report: lvs_u24ev057.sum
  RSF           : /home/u24ev057/VD_lab/layout_run/lvs_u24ev057.rsf
- Library Name  : lab10_decoder_static
+ Library Name  : lab10_optimized_static_decoder
  CDSLIB Path   : "/home/u24ev057/cds.lib"
  Cell Name     : static_nand_decoder_3x8
  View Name     : layout
@@ -36,11 +36,12 @@ Loading tech rule set file : /tools/cadence/FOUNDRY/analog/180nm/pv/assura/techR
  Work Directory: /home/u24ev057/VD_lab/layout_run
  Operating Mode: Legacy Mode is Off
 
-2026/12/05 19:14:12 WARNING This OS does not appear to be a Cadence supported Linux configuration.
-2026/12/05 19:14:12 For more info, please run CheckSysConf in <cdsRoot/tools.lnx86/bin/checkSysConf <productId>
+2026/12/05 19:51:25 WARNING This OS does not appear to be a Cadence supported Linux configuration.
+2026/12/05 19:51:25 For more info, please run CheckSysConf in <cdsRoot/tools.lnx86/bin/checkSysConf <productId>
 
 Starting dfIIToVdb...
-Virtuoso Framework License (111) was checked out successfully. Total checkout time was 1.67s.
+Virtuoso Framework License (111) was checked out successfully. Total checkout time was 12.39s.
+WARNING License '111' took more than 5.00 seconds (actual time was 12.39 seconds) to check out.
 *WARNING* envSetVal: Can't set the value of variable 'copyGroupArrayLockXY',
 	in tool[.partition] 'layout' - it has not been registered.
 *WARNING* envSetVal: Can't set the value of variable 'copyCreateGroupArray',
@@ -52,7 +53,7 @@ Virtuoso Framework License (111) was checked out successfully. Total checkout ti
 @(#)$CDS: dfIIToVdb_64 version av4.1:Production:dfII20.1-64b:ICADVM20.1-64b.500.25 11/04/2022 00:36 (sjfhw885) $
 sub-version 4.1_USR6_EHF13, integ signature 2022-11-04-0002
 
-run on vlsilab-client43.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/dfIIToVdb on Sat Dec  5 19:14:15 2026
+run on vlsilab-client43.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/dfIIToVdb on Sat Dec  5 19:51:38 2026
 
 
 Loading tech rule set file : /tools/cadence/FOUNDRY/analog/180nm/pv/assura/techRuleSets
@@ -87,8 +88,8 @@ Compiling rules...
 
 WARNING LVS Run detected.
 Non-legacy mode has been disabled for this LVS run
-2026/12/05 19:14:16 WARNING This OS does not appear to be a Cadence supported Linux configuration.
-2026/12/05 19:14:16 For more info, please run CheckSysConf in <cdsRoot/tools.lnx86/bin/checkSysConf <productId>
+2026/12/05 19:51:39 WARNING This OS does not appear to be a Cadence supported Linux configuration.
+2026/12/05 19:51:39 For more info, please run CheckSysConf in <cdsRoot/tools.lnx86/bin/checkSysConf <productId>
 Checking out license for Assura_LVS
 *WARNING* Failed to obtain license for Assura_LVS
 No Assura license available.
@@ -101,8 +102,8 @@ Reading the design data...
 Finished dfIIToVdb.
 
 Building the VDB part 2 in background mode.
-2026/12/05 19:14:29 WARNING This OS does not appear to be a Cadence supported Linux configuration.
-2026/12/05 19:14:29 For more info, please run CheckSysConf in <cdsRoot/tools.lnx86/bin/checkSysConf <productId>
+2026/12/05 19:51:53 WARNING This OS does not appear to be a Cadence supported Linux configuration.
+2026/12/05 19:51:53 For more info, please run CheckSysConf in <cdsRoot/tools.lnx86/bin/checkSysConf <productId>
 
 Building tables for LVS Preprocessing in background mode.
 
@@ -118,7 +119,7 @@ Checking out license for Assura_LVS
 Checking out license for Phys_Ver_Sys_LVS_XL
 @(#)$CDS: nvn_64 version av4.1:Production:dfII20.1-64b:ICADVM20.1-64b.500.25 11/04/2022 00:36 (sjfhw885) $
 sub-version 4.1_USR6_EHF13, integ signature 2022-11-04-0002
-run on vlsilab-client43.eced.svnit.ac.in at Sat Dec  5 19:14:31 2026
+run on vlsilab-client43.eced.svnit.ac.in at Sat Dec  5 19:52:08 2026
   
 *************************************************************** 
   
@@ -141,7 +142,7 @@ run on vlsilab-client43.eced.svnit.ac.in at Sat Dec  5 19:14:31 2026
  
 Reading schematic network
  running dfIIToVldb -cdslib /home/u24ev057/cds.lib /home/u24ev057/VD_lab/layout_run/lvs_u24ev057.vlr /home/u24ev057/VD_lab/layout_run/lvs_u24ev057.rsf
-Virtuoso Framework License (111) was checked out successfully. Total checkout time was 1.27s.
+Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.72s.
 *WARNING* envSetVal: Can't set the value of variable 'copyGroupArrayLockXY',
 	in tool[.partition] 'layout' - it has not been registered.
 *WARNING* envSetVal: Can't set the value of variable 'copyCreateGroupArray',
@@ -153,7 +154,7 @@ Virtuoso Framework License (111) was checked out successfully. Total checkout ti
 @(#)$CDS: dfIIToVldb_64 version av4.1:Production:dfII20.1-64b:ICADVM20.1-64b.500.25 11/04/2022 00:35 (sjfhw885) $
 sub-version 4.1_USR6_EHF13, integ signature 2022-11-04-0002
 
-run on vlsilab-client43.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/dfIIToVldb on Sat Dec  5 19:14:44 2026
+run on vlsilab-client43.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/dfIIToVldb on Sat Dec  5 19:52:20 2026
 
   
 *************************************************************** 
@@ -177,7 +178,7 @@ run on vlsilab-client43.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx8
  
 
 Loading tech rule set file : /tools/cadence/FOUNDRY/analog/180nm/pv/assura/techRuleSets
-Top Cell Library: "lab10_decoder_static"
+Top Cell Library: "lab10_optimized_static_decoder"
 Top Cell Name: "static_nand_decoder_3x8"
 Top Cell View: "schematic"
 Output Data Base Name: "/home/u24ev057/VD_lab/layout_run/lvs_u24ev057.sdb"
@@ -218,22 +219,22 @@ Preprocessing schematic network phase 1
 Preprocessing layout network phase 1
 Preprocessing schematic network phase 2
 Preprocessing layout network phase 2
-cpu=0.00m  wall=0.27m  mem=109.69mb
+cpu=0.00m  wall=0.48m  mem=109.69mb
 
 Finished /tools/cadence/ASSURA41/tools.lnx86/assura/bin/nvn
 
 Executing: bulk = cellBoundary(root)
 
 Building the VDB part 3 in background mode.
-2026/12/05 19:14:46 WARNING This OS does not appear to be a Cadence supported Linux configuration.
-2026/12/05 19:14:46 For more info, please run CheckSysConf in <cdsRoot/tools.lnx86/bin/checkSysConf <productId>
+2026/12/05 19:52:22 WARNING This OS does not appear to be a Cadence supported Linux configuration.
+2026/12/05 19:52:22 For more info, please run CheckSysConf in <cdsRoot/tools.lnx86/bin/checkSysConf <productId>
 
 Finished building the VDB. VDB build times for main process:
-cpu: 0.05  elap: 34  pf: 0  in: 32  out: 144  virt: 98M  phys: 547M
+cpu: 0.04  elap: 58  pf: 0  in: 32  out: 144  virt: 98M  phys: 546M
 
-Running the Task Processor, 3 cells, 1610 steps...
+Running the Task Processor, 4 cells, 1610 steps...
 
-Top Cell is 'static_nand_decoder_3x8 layout lab10_decoder_static'
+Top Cell is 'static_nand_decoder_3x8 layout lab10_optimized_static_decoder'
 
 Executing: CapMetal = geomOr(CapMetal CapMetal_pin)
 
@@ -770,8 +771,9 @@ Executing: extractBJT("npn" NPN (Nburied "C") (Pwell "B") (NSDterm "E") (cellVie
 Executing: attachParameter(area "area" NPN)
 
 Executing: extractMOS("nmos" NMOS (POLYterm "G") (NSDterm "S" "D") (PSUB "B") (cellView ...
-         3 'nmos' created in cell 'static_nand3 layout lab10_decoder_static'.
-         2 'nmos' created in cell 'static_nand2 layout lab10_decoder_static'.
+         3 'nmos' created in cell 'static_nand3_1.592 layout lab10_optimized_static_decoder'.
+         1 'nmos' created in cell 'static_inv_5.047 layout lab10_optimized_static_decoder'.
+         1 'nmos' created in cell 'static_inv_3.33 layout lab10_optimized_static_decoder'.
 
 Executing: attachParameter(w "w" NMOS)
 
@@ -856,8 +858,9 @@ Executing: attachParameter(sdarea ("as" "S") ("ad" "D") ISONMOSRF shared)
 Executing: attachParameter(sdperimeter ("ps" "S") ("pd" "D") ISONMOSRF shared)
 
 Executing: extractMOS("pmos" PMOS (POLYterm "G") (PSDterm "S" "D") (NWELLterm "B") (cell...
-         3 'pmos' created in cell 'static_nand3 layout lab10_decoder_static'.
-         2 'pmos' created in cell 'static_nand2 layout lab10_decoder_static'.
+         3 'pmos' created in cell 'static_nand3_1.592 layout lab10_optimized_static_decoder'.
+         2 'pmos' created in cell 'static_inv_5.047 layout lab10_optimized_static_decoder'.
+         2 'pmos' created in cell 'static_inv_3.33 layout lab10_optimized_static_decoder'.
 
 Executing: attachParameter(w "w" PMOS)
 
@@ -916,12 +919,12 @@ Executing: extractDIODE("xjvar_nf36" JVARW40 (JVARanode "ANODE") (NWELLterm "CAT
 Executing: attachParameter(w "w" JVARW40)
 
 Finished running rules. Task processor time in main process:
-cpu: 0.10  elap: 0  pf: 0  in: 0  out: 392  virt: 140M  phys: 678M
+cpu: 0.10  elap: 0  pf: 0  in: 0  out: 392  virt: 140M  phys: 677M
 
 No output post-processing: This is not a DRC run
 
 Finished building the persistent database.
-cpu: 0.01  elap: 0  pf: 0  in: 0  out: 6432  virt: 145M  phys: 690M
+cpu: 0.01  elap: 0  pf: 0  in: 0  out: 6440  virt: 145M  phys: 690M
 
 
 *****  aveng terminated normally  *****
@@ -939,14 +942,14 @@ Loading tech rule set file : /tools/cadence/FOUNDRY/analog/180nm/pv/assura/techR
 @(#)$CDS: avrpt_64 version av4.1:Production:dfII20.1-64b:ICADVM20.1-64b.500.25 11/04/2022 00:29 (sjfhw885) $
 sub-version 4.1_USR6_EHF13, integ signature 2022-11-04-0002
 
-run on vlsilab-client43.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/avrpt on Sat Dec  5 19:14:46 2026
+run on vlsilab-client43.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/avrpt on Sat Dec  5 19:52:23 2026
 
 
    Creating Error Database 'lvs_u24ev057'...
 
    Reading VDB ...
-2026/12/05 19:14:46 WARNING This OS does not appear to be a Cadence supported Linux configuration.
-2026/12/05 19:14:46 For more info, please run CheckSysConf in <cdsRoot/tools.lnx86/bin/checkSysConf <productId>
+2026/12/05 19:52:23 WARNING This OS does not appear to be a Cadence supported Linux configuration.
+2026/12/05 19:52:23 For more info, please run CheckSysConf in <cdsRoot/tools.lnx86/bin/checkSysConf <productId>
 --------------------------------------------------------------------------------
 Rule      Message                                    FlatCount     RealCount
 --------------------------------------------------------------------------------
@@ -1076,7 +1079,7 @@ Loading tech rule set file : /tools/cadence/FOUNDRY/analog/180nm/pv/assura/techR
 Finished /tools/cadence/ASSURA41//tools.lnx86/assura/bin/avcallproc
 
 Starting /tools/cadence/ASSURA41//tools.lnx86/assura/bin/avnx /home/u24ev057/VD_lab/layout_run/lvs_u24ev057.rsf -exec1 -LVS -cdslib /home/u24ev057/cds.lib
-Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.68s.
+Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.77s.
 
 Loading tech rule set file : /tools/cadence/FOUNDRY/analog/180nm/pv/assura/techRuleSets
 
@@ -1089,20 +1092,20 @@ Checking out license for Phys_Ver_Sys_LVS_XL
 @(#)$CDS: avnx_64 version av4.1:Production:dfII20.1-64b:ICADVM20.1-64b.500.25 11/04/2022 00:29 (sjfhw885) $
 sub-version 4.1_USR6_EHF13, integ signature 2022-11-04-0002
 
-run on vlsilab-client43.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/avnx on Sat Dec  5 19:14:52 2026
+run on vlsilab-client43.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/avnx on Sat Dec  5 19:52:37 2026
 
 avnx started...
-2026/12/05 19:14:52 WARNING This OS does not appear to be a Cadence supported Linux configuration.
-2026/12/05 19:14:52 For more info, please run CheckSysConf in <cdsRoot/tools.lnx86/bin/checkSysConf <productId>
-cpu: 0.06  elap: 0  pf: 0  in: 0  out: 24  virt: 565M  phys: 896M
+2026/12/05 19:52:37 WARNING This OS does not appear to be a Cadence supported Linux configuration.
+2026/12/05 19:52:37 For more info, please run CheckSysConf in <cdsRoot/tools.lnx86/bin/checkSysConf <productId>
+cpu: 0.05  elap: 0  pf: 0  in: 0  out: 24  virt: 565M  phys: 898M
 
-Run time =  3.00 seconds
-CPU time =  0.07 seconds
+Run time = 12.00 seconds
+CPU time =  0.06 seconds
 
                   End of Summary Report
 
 ************************************************************************
-cpu: 0.01  elap: 0  pf: 0  in: 0  out: 12976  virt: 497M  phys: 897M
+cpu: 0.01  elap: 0  pf: 0  in: 0  out: 13008  virt: 497M  phys: 899M
 ***** avnx terminated normally ***** 
 
 
@@ -1113,7 +1116,7 @@ Checking out license for Assura_LVS
 Checking out license for Phys_Ver_Sys_LVS_XL
 @(#)$CDS: nvn_64 version av4.1:Production:dfII20.1-64b:ICADVM20.1-64b.500.25 11/04/2022 00:36 (sjfhw885) $
 sub-version 4.1_USR6_EHF13, integ signature 2022-11-04-0002
-run on vlsilab-client43.eced.svnit.ac.in at Sat Dec  5 19:15:09 2026
+run on vlsilab-client43.eced.svnit.ac.in at Sat Dec  5 19:52:40 2026
   
 *************************************************************** 
   
@@ -1141,11 +1144,22 @@ Preprocessing schematic network phase 1
 Preprocessing layout network phase 1
 Preprocessing schematic network phase 2
 Preprocessing layout network phase 2
-Comparing static_nand3 schematic lab10_decoder_static vs static_nand3 layout lab10_decoder_static
-Comparing static_nand2 schematic lab10_decoder_static vs static_nand2 layout lab10_decoder_static
-Top cell  static_nand_decoder_3x8 schematic lab10_decoder_static vs static_nand_decoder_3x8 layout lab10_decoder_static
+Comparing static_nand3_1.592 schematic lab10_optimized_static_decoder vs static_nand3_1.592 layout lab10_optimized_static_decoder
+Comparing static_inv_3.33 schematic lab10_optimized_static_decoder vs static_inv_3.33 layout lab10_optimized_static_decoder
+
+** Parallel MOS combined: 
+   1st device: L = 1.8e-07 W = 1.33e-06 m = 1 
+   2nd device: L = 1.8e-07 W = 1.33e-06 m = 1 
+   Resulting: L = 1.8e-07 W = 2.66e-06 m = 1 
+Comparing static_inv_5.047 schematic lab10_optimized_static_decoder vs static_inv_5.047 layout lab10_optimized_static_decoder
+
+** Parallel MOS combined: 
+   1st device: L = 1.8e-07 W = 2.02e-06 m = 1 
+   2nd device: L = 1.8e-07 W = 2.02e-06 m = 1 
+   Resulting: L = 1.8e-07 W = 4.04e-06 m = 1 
+Top cell  static_nand_decoder_3x8 schematic lab10_optimized_static_decoder vs static_nand_decoder_3x8 layout lab10_optimized_static_decoder
 Schematic and Layout Match
-cpu=0.00m  wall=0.02m  mem=109.77mb
+cpu=0.00m  wall=0.03m  mem=109.90mb
 
 Finished /tools/cadence/ASSURA41//tools.lnx86/assura/bin/nvn
 
@@ -1158,7 +1172,8 @@ Starting /tools/cadence/ASSURA41//tools.lnx86/assura/bin/vldbToRpa lvs_u24ev057.
 Finished /tools/cadence/ASSURA41//tools.lnx86/assura/bin/vldbToRpa
 
 Starting /tools/cadence/ASSURA41//tools.lnx86/assura/bin/ercChk /home/u24ev057/VD_lab/layout_run/lvs_u24ev057.rsf
-Virtuoso Framework License (111) was checked out successfully. Total checkout time was 1.40s.
+Virtuoso Framework License (111) was checked out successfully. Total checkout time was 11.06s.
+WARNING License '111' took more than 5.00 seconds (actual time was 11.06 seconds) to check out.
 *WARNING* envSetVal: Can't set the value of variable 'copyGroupArrayLockXY',
 	in tool[.partition] 'layout' - it has not been registered.
 *WARNING* envSetVal: Can't set the value of variable 'copyCreateGroupArray',
@@ -1213,7 +1228,7 @@ Assura LVS terminated normally.
 
 
 
-Run ended: Sat Dec  5 19:15:14 2026
+Run ended: Sat Dec  5 19:52:55 2026
 
 *****  Assura terminated normally  *****
 

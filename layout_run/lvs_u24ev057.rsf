@@ -10,7 +10,7 @@
 ;----------------------------------------------------------------------------
 
 avParameters(
-  ?inputLayout ( "df2" "lab10_decoder_static" )
+  ?inputLayout ( "df2" "lab10_optimized_static_decoder" )
   ?cellName "static_nand_decoder_3x8"
   ?viewName "layout"
   ?runName "lvs_u24ev057"

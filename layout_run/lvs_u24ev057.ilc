@@ -8,6 +8,7 @@ gpdk180 pmos layout 227
 gpdk180 pmos layout 227
 gpdk180 pmos layout 227
 gpdk180 pmos layout 227
-lab10_decoder_static static_nand2 layout 7572
-lab10_decoder_static static_nand3 layout 14448
-lab10_decoder_static static_nand_decoder_3x8 layout 51455
+lab10_optimized_static_decoder static_inv_3.33 layout 5730
+lab10_optimized_static_decoder static_inv_5.047 layout 4515
+lab10_optimized_static_decoder static_nand3_1.592 layout 6831
+lab10_optimized_static_decoder static_nand_decoder_3x8 layout 24752
