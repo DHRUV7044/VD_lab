@@ -1,0 +1,44 @@
+;; Copy and paste this SKILL block into the Virtuoso CIW while the desired
+;; schematic, symbol, layout, or av_extracted window is active.
+;; Saves the entire design as <lib_name>_<cell_name>_<view_type>.png
+;; (e.g. lab10_decoder_dyna_static_inv_layout.png) with bi-color appearance
+;; (white background, black foreground) into ~/VD_lab/lab10/image.
+
+let((win cv outDir outFile ok)
+  win = hiGetCurrentWindow()
+  if(windowp(win) then
+    cv = geGetWindowCellView(win)
+    if(cv then
+      outDir = simplifyFilename("~/VD_lab/lab10/image")
+      unless(isDir(outDir)
+        system(sprintf(nil "mkdir -p '%s'" outDir))
+      )
+      outFile = sprintf(nil "%s/%s_%s_%s.png" outDir cv~>libName cv~>cellName cv~>viewName)
+      ok = hiExportImage(
+        ?fileName outFile
+        ?window win
+        ?exportRegion 'entireDesign
+        ?colorType 'biColor
+        ?bgColor "white"
+        ?fgColor "black"
+        ?transparentBG nil
+        ?width 1920
+        ?height 0
+        ?keepAspect t
+        ?haloType 'simple
+        ?scaleHalos t
+        ?windowProps list(list("drawAxesOn" nil) list("drawGridOn" nil))
+        ?verbose t
+      )
+      if(ok then
+        printf("Exported entire design (biColor) to: %s\n" outFile)
+      else
+        warn("hiExportImage failed for: %s\n" outFile)
+      )
+    else
+      warn("No cellView open in the current window.\n")
+    )
+  else
+    warn("No active Virtuoso graphics window found.\n")
+  )
+)

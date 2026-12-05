@@ -1,0 +1,44 @@
+id,section,part,configuration,parameter,theoretical_or_spec,pre_layout_as_is,post_layout_as_is,pre_layout_fixed_simW,post_layout_fixed_simW,unit,notes
+1,Specs & Ref,All,Technology & Supply,Process / Supply Voltage / Channel Length,GPDK180 / 1.8 V / 180 nm,-,-,-,-,nm / V / nm,From lab10 schematics and models
+2,Specs & Ref,All,Unit 2:1 Inverter,static_inv sizing (Wn / Wp / total units),400 / 800 / 3,-,-,-,-,nm / nm / units,1 unit = 400 nm gate width
+3,Specs & Ref,All,Unit 2:1 Inverter,"Reference inverter tpHL (FO0 unloaded, tr=tf=1a)",-,12.6322,-,-,-,ps,"From 2:1 inv (Wn=400nm, Wp=800nm) matching decoder TB tr=tf=1a (Lab 8 ref)"
+4,Specs & Ref,All,Unit 2:1 Inverter,"Reference inverter tpLH (FO0 unloaded, tr=tf=1a)",-,16.6138,-,-,-,ps,"From 2:1 inv (Wn=400nm, Wp=800nm) matching decoder TB tr=tf=1a (Lab 8 ref)"
+5,Specs & Ref,All,Unit 2:1 Inverter,"Reference inverter avg delay t_inv (FO0, tr=tf=1a)",14.6230,14.6230,-,-,-,ps,Reference tau used in Logical Effort T_theory = D * t_inv
+6,Specs & Ref,All,Unit 2:1 Inverter,"Unit inverter FO1 delay (tpHL / tpLH / tp, tr=tf=1a)",-,18.9750 / 27.3618 / 23.1684,-,-,-,ps,FO1 (driving 1x 2:1 inv); FO1-FO0 step = 8.5454 ps
+7,Specs & Ref,All,Unit 2:1 Inverter,Unit inverter FO0 delay with 100ps input slope (tpHL / tpLH / tp),-,19.8514 / 33.0652 / 26.4583,-,-,-,ps,Measured from extract_cin_from_inv schematic (tr=tf=100p)
+8,Specs & Ref,All,Assignment Constraints,Input capacitance constraint (Cin),10,-,-,-,-,units,Per address input; realized by static_inv_3.33 (3.33*3 = 10 units)
+9,Specs & Ref,All,Assignment Constraints,Output load constraint (Cout = 16 bits x 3 units),48 (16x static_inv),-,-,-,-,units,16 memory cells x 3 units/cell = 48 units; simulated using static_inv s=16 load on d0..d7
+10,LE Sizing,Part 2: Static Optimized,Optimized Static NAND,Stage 1: static_inv_3.33 (g1 / b1 / p1 / s1 / Wn / Wp),1 / 1 / 1 / 3.33 / 1.332u / 2.664u,-,-,-,-,units / m,Cin1 = 10 units; drives 4 NAND3 gates (B=4)
+11,LE Sizing,Part 2: Static Optimized,Optimized Static NAND,Stage 2: static_nand3_1.592 (g2 / b2 / p2 / s2 / Wn / Wp),1.667 / 4 / 3 / 1.592 / 1.910u / 1.274u,-,-,-,-,units / m,Unit NAND3=5 units; Cin2 = 7.96 units
+12,LE Sizing,Part 2: Static Optimized,Optimized Static NAND,Stage 3: static_inv_5.047 (g3 / b3 / p3 / s3 / Wn / Wp),1 / 1 / 1 / 5.047 / 2.019u / 4.038u,-,-,-,-,units / m,Cin3 = 15.14 units; drives 48-unit output load
+13,LE Sizing,Part 2: Static Optimized,Optimized Static NAND,Path effort metrics (G / B / H / F / f_hat / D),1.667 / 4 / 4.8 / 32.0 / 3.175 / 14.524,-,-,-,-,- / tau,N=3 stages; theoretical delay ~ 212.39 ps using tau_inv=14.623 ps
+14,LE Sizing,Part 2: Static Optimized,Optimized Static NOR,Stage 1: static_inv_3.33 (g1 / b1 / p1 / s1 / Wn / Wp),1 / 1 / 1 / 3.33 / 1.332u / 2.664u,-,-,-,-,units / m,Cin1 = 10 units; drives 1x static_inv_11.85 (b1=1)
+15,LE Sizing,Part 2: Static Optimized,Optimized Static NOR,Stage 2: static_inv_11.85 (g2 / b2 / p2 / s2 / Wn / Wp),1 / 1 / 1 / 11.85 / 4.740u / 9.480u,-,-,-,-,units / m,Cin2 = 35.55 units; drives 4 NOR3 gates (b2=4)
+16,LE Sizing,Part 2: Static Optimized,Optimized Static NOR,Stage 3: static_nor3_4.5 (g3 / b3 / p3 / s3 / Wn / Wp),2.333 / 4 / 7 / 4.5 / 1.800u / 10.800u,-,-,-,-,units / m,Unit NOR3=7 units; Cin3 = 31.50 units; drives 48-unit load
+17,LE Sizing,Part 2: Static Optimized,Optimized Static NOR,Path effort metrics (G / B / H / F / f_hat / D),2.333 / 4 / 4.8 / 44.8 / 3.552 / 19.655,-,-,-,-,- / tau,N=3 stages; theoretical delay ~ 287.41 ps using tau_inv=14.623 ps
+18,Part 1 Delays,Part 1: Static (1:2 inv),Static NAND 3x8 (unloaded),Average rising delay (tpLH avg d0..d7),-,105.85,161.23,-,-,ps,Pre-layout vs av_extracted (no 48-unit load in TB)
+19,Part 1 Delays,Part 1: Static (1:2 inv),Static NAND 3x8 (unloaded),Average falling delay (tpHL avg d0..d7),-,168.78,237.97,-,-,ps,Pre-layout vs av_extracted (no 48-unit load in TB)
+20,Part 1 Delays,Part 1: Static (1:2 inv),Static NAND 3x8 (unloaded),Average propagation delay (tp avg),-,137.32,199.60,-,-,ps,+45.36% post-layout RC overhead
+21,Part 1 Delays,Part 1: Static (1:2 inv),Static NAND 3x8 (unloaded),Worst-case output propagation delay (d0 tp),-,191.05,281.74,-,-,ps,d0 has slowest path through input inverters
+22,Part 1 Delays,Part 1: Static (1:2 inv),Static NOR 3x8 (unloaded),Average rising delay (tpLH avg d0..d7),-,115.01,310.23,-,-,ps,Re-extract NOR layout (layout Nov 15 vs av_extracted Nov 10)
+23,Part 1 Delays,Part 1: Static (1:2 inv),Static NOR 3x8 (unloaded),Average falling delay (tpHL avg d0..d7),-,73.46,189.18,-,-,ps,Pre-layout vs av_extracted (no 48-unit load in TB)
+24,Part 1 Delays,Part 1: Static (1:2 inv),Static NOR 3x8 (unloaded),Average propagation delay (tp avg),-,94.23,249.70,-,-,ps,+164.98% post-layout RC overhead (2-stage unloaded)
+25,Part 1 Delays,Part 1: Static (1:2 inv),Static NOR 3x8 (unloaded),Worst-case output propagation delay (d7/d3 tp),-,133.20,358.15,-,-,ps,d7 (pre) / d3 (post) worst-case
+26,Part 2 Delays,Part 2: Static Optimized (LE),Optimized Static NAND 3x8 (48-unit load),Average rising delay (tpLH avg d0..d7),-,347.26,199.20,186.47,229.60,ps,As-is has PM0 simW=800n bug in schematic/load; fixed shows true widths
+27,Part 2 Delays,Part 2: Static Optimized (LE),Optimized Static NAND 3x8 (48-unit load),Average falling delay (tpHL avg d0..d7),-,144.88,210.48,193.17,229.76,ps,Fixed simW gives symmetric tpLH/tpHL (~186 vs 193 ps pre; ~230 ps post)
+28,Part 2 Delays,Part 2: Static Optimized (LE),Optimized Static NAND 3x8 (48-unit load),Average propagation delay (tp avg),212.39,246.07,204.84,189.82,229.68,ps,Fixed simW gives +21.00% post-layout RC overhead; theory=212.39 ps
+29,Part 2 Delays,Part 2: Static Optimized (LE),Optimized Static NAND 3x8 (48-unit load),Worst-case output propagation delay (d2/d0 tp),-,270.83,237.83,216.09,263.60,ps,d2 (pre) / d0 (post) worst-case
+30,Part 2 Delays,Part 2: Static Optimized (LE),Optimized Static NOR 3x8 (48-unit load),Average rising delay (tpLH avg d0..d7),-,231.07,232.46,226.50,263.47,ps,Fixed simW corrects s=16 load PMOS from 800n to 12.8u
+31,Part 2 Delays,Part 2: Static Optimized (LE),Optimized Static NOR 3x8 (48-unit load),Average falling delay (tpHL avg d0..d7),-,727.87,218.00,212.90,232.86,ps,As-is pre-layout tpHL=727.87 ps caused by PM0 simW=800n on static_inv_11.85
+32,Part 2 Delays,Part 2: Static Optimized (LE),Optimized Static NOR 3x8 (48-unit load),Average propagation delay (tp avg),287.41,479.47,225.23,219.70,248.17,ps,Fixed simW gives +12.96% post-layout RC overhead; NAND faster than NOR
+33,Part 2 Delays,Part 2: Static Optimized (LE),Optimized Static NOR 3x8 (48-unit load),Worst-case output propagation delay (d2 tp),-,573.09,247.82,244.52,273.38,ps,d2 worst-case
+34,Part 3 Delays,Part 3: Dynamic (non-LE),Dynamic NAND 3x8 (400n + 2:1 inv; unloaded),Evaluate rising delay avg (clk rise to d_k rise),-,76.77,265.90,-,-,ps,"Evaluate phase clk=1.8V; min=54.42 ps (d5), max=114.28 ps (d4) pre; max=343.67 ps (d3) post"
+35,Part 3 Delays,Part 3: Dynamic (non-LE),Dynamic NAND 3x8 (400n + 2:1 inv; unloaded),Precharge falling delay avg (clk fall to d_k fall),-,129.98,250.83,-,-,ps,Precharge phase clk=0V; max=130.33 ps (d6) pre; max=356.83 ps (d3) post
+36,Part 3 Delays,Part 3: Dynamic (non-LE),Dynamic NAND 3x8 (400n + 2:1 inv; unloaded),Average evaluate/precharge delay (tp avg),-,103.38,258.36,-,-,ps,+149.92% post-layout RC overhead (400nm devices sensitive to wiring C)
+37,Part 3 Delays,Part 3: Dynamic (non-LE),Dynamic NOR 3x8 (400n + 1.2u eval; unloaded),Evaluate falling delay avg (clk rise to unselected d_k fall),-,71.29,153.08,-,-,ps,Selected d_k stays 1.8V; unselected discharge via 400n + 1.2u shared footer
+38,Part 3 Delays,Part 3: Dynamic (non-LE),Dynamic NOR 3x8 (400n + 1.2u eval; unloaded),Precharge rising delay avg (clk fall to d_k rise),-,85.38,171.74,-,-,ps,All outputs precharged to 1.8V via 400n PMOS
+39,Part 3 Delays,Part 3: Dynamic (non-LE),Dynamic NOR 3x8 (400n + 1.2u eval; unloaded),Average evaluate/precharge delay (tp avg),-,78.33,162.41,-,-,ps,+107.33% post-layout RC overhead; fastest unloaded configuration
+40,Verification,Part 1 & 2 & 3,All 6 Decoder Variants,Functional Truth Table (000..111 -> d0..d7 active-high),Pass,-,-,-,-,Pass/Fail,All 6 pre-layout & post-layout decoders verified for all 8 states
+41,Verification,Part 2: Static Optimized,Optimized Static NOR 3x8,Assura DRC & LVS (layout_run/drc_u24ev057 & lvs_u24ev057),0 DRC / Match,-,-,-,-,Pass/Fail,Verified 0 DRC errors and Schematic/Layout match; RCX clean for both opt NAND & NOR
+42,Verification,Part 2: Static Optimized,Optimized Static NAND & NOR,Output Load & RCX Counts (av_extracted),48 units / RC,-,-,-,-,units / comps,Opt NAND: 1518 comps/786 nets; Opt NOR: 1509 comps/784 nets
+43,Verification,Part 3: Dynamic,Dynamic NAND & NOR,Output Load & RCX Counts (av_extracted),Unloaded / RC,-,-,-,-,units / comps,Dyna NAND: 1035 comps/571 nets; Dyna NOR: 879 comps/498 nets
