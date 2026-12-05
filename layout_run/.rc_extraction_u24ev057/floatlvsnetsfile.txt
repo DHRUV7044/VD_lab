@@ -1,4 +1,0 @@
-   Total floating nets =  0
-     Total signal nets =  46
-         Total LVS net = 46
-

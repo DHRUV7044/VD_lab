@@ -10,62 +10,11 @@ nmos(MOS): nmos(MOS)
 = G G B
 = S S B
 = B B B
-# 11
-static_nand3_1.592 schematic lab10_optimized_static_decoder: static_nand3_1.592 layout lab10_optimized_static_decoder
-= net4 avC7
-= net3 avC8
+# 6
+static_nor2 schematic lab10_decoder_static: static_nor2 layout lab10_decoder_static
+= net1 avC6
 = vdd vdd I
 = gnd gnd I
 = vin1 vin1 I
 = vin2 vin2 I
-= vin3 vin3 I
 = vout vout O
-= gnd avT811_3
-= gnd avT811_2
-= gnd avT811_1
-# 5
-static_inv_3.33 schematic lab10_optimized_static_decoder: static_inv_3.33 layout lab10_optimized_static_decoder
-= vdd vdd I
-= gnd gnd I
-= vin vin I
-= vout vout O
-= gnd avT811_1
-# 5
-static_inv_5.047 schematic lab10_optimized_static_decoder: static_inv_5.047 layout lab10_optimized_static_decoder
-= vdd vdd I
-= gnd gnd I
-= vin vin I
-= vout vout O
-= gnd avT811_1
-# 30
-static_nand_decoder_3x8 schematic lab10_optimized_static_decoder: static_nand_decoder_3x8 layout lab10_optimized_static_decoder
-= net031 avC17
-= net032 avC18
-= net033 avC19
-= net1 avC20
-= net2 avC21
-= net3 avC22
-= net4 avC23
-= net5 avC24
-= net6 avC25
-= net7 avC26
-= net8 avC27
-= net9 avC28
-= net10 avC29
-= net11 avC30
-= vdd vdd I
-= gnd gnd I
-= vin1 vin1 I
-= vin1b vin1b I
-= vin2 vin2 I
-= vin2b vin2b I
-= vin3 vin3 I
-= vin3b vin3b I
-= d0 d0 O
-= d1 d1 O
-= d2 d2 O
-= d3 d3 O
-= d4 d4 O
-= d5 d5 O
-= d6 d6 O
-= d7 d7 O

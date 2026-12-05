@@ -11,7 +11,7 @@
 
 avParameters(
   ?inputLayout ( "df2" "lab10_optimized_static_decoder" )
-  ?cellName "static_nor_decoder_3x8"
+  ?cellName "static_nor3_4.5"
   ?viewName "layout"
   ?runName "drc_u24ev057"
   ?workingDirectory "./VD_lab/layout_run"
