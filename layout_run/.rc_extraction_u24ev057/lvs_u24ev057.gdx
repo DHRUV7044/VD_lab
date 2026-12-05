@@ -2,45 +2,46 @@
 pmos(MOS): pmos(MOS)
 # 0
 nmos(MOS): nmos(MOS)
-# 6
-static_nand3_1.592 schematic lab10_optimized_static_decoder: static_nand3_1.592 layout lab10_optimized_static_decoder
-D NM2 avD21_1
-D NM1 avD21_3
-D NM0 avD21_2
-D PM2 avD27_3
+# 3
+static_inv_11.85 schematic lab10_optimized_static_decoder: static_inv_11.85 layout lab10_optimized_static_decoder
+D NM0 avD21_1
+S PM0 avD27_1
+D PM0 avD27_2
+# 9
+static_nor3_4.5 schematic lab10_optimized_static_decoder: static_nor3_4.5 layout lab10_optimized_static_decoder
+D NM2 avD21_3
+D NM1 avD21_1
+S NM0 avD21_2
+D PM2 avD27_5
+S PM2 avD27_6
 D PM1 avD27_1
-S PM0 avD27_2
+S PM1 avD27_2
+S PM0 avD27_3
+D PM0 avD27_4
 # 3
 static_inv_3.33 schematic lab10_optimized_static_decoder: static_inv_3.33 layout lab10_optimized_static_decoder
 D NM0 avD21_1
 D PM0 avD27_1
 S PM0 avD27_2
-# 3
-static_inv_5.047 schematic lab10_optimized_static_decoder: static_inv_5.047 layout lab10_optimized_static_decoder
-D NM0 avD21_1
-S PM0 avD27_1
-D PM0 avD27_2
-# 22
-static_nand_decoder_3x8 schematic lab10_optimized_static_decoder: static_nand_decoder_3x8 layout lab10_optimized_static_decoder
-I I30 I30 static_inv_5.047 static_inv_5.047
-I I31 I31 static_inv_5.047 static_inv_5.047
-I I32 I32 static_inv_5.047 static_inv_5.047
-I I33 I33 static_inv_5.047 static_inv_5.047
-I I34 I34 static_inv_5.047 static_inv_5.047
-I I35 I35 static_inv_5.047 static_inv_5.047
-I I36 I36 static_inv_5.047 static_inv_5.047
-I I37 I37 static_inv_5.047 static_inv_5.047
-I I45 I45 static_inv_3.33 static_inv_3.33
-I I44 I44 static_inv_3.33 static_inv_3.33
-I I43 I43 static_inv_3.33 static_inv_3.33
-I I42 I42 static_inv_3.33 static_inv_3.33
-I I41 I41 static_inv_3.33 static_inv_3.33
-I I38 I38 static_inv_3.33 static_inv_3.33
-I I21 I21 static_nand3_1.592 static_nand3_1.592
-I I20 I20 static_nand3_1.592 static_nand3_1.592
-I I19 I19 static_nand3_1.592 static_nand3_1.592
-I I18 I18 static_nand3_1.592 static_nand3_1.592
-I I17 I17 static_nand3_1.592 static_nand3_1.592
-I I16 I16 static_nand3_1.592 static_nand3_1.592
-I I15 I15 static_nand3_1.592 static_nand3_1.592
-I I14 I14 static_nand3_1.592 static_nand3_1.592
+# 20
+static_nor_decoder_3x8 schematic lab10_optimized_static_decoder: static_nor_decoder_3x8 layout lab10_optimized_static_decoder
+I I23 I23 static_inv_3.33 static_inv_3.33
+I I20 I20 static_inv_3.33 static_inv_3.33
+I I19 I19 static_inv_3.33 static_inv_3.33
+I I16 I16 static_inv_3.33 static_inv_3.33
+I I15 I15 static_inv_3.33 static_inv_3.33
+I I11 I11 static_inv_3.33 static_inv_3.33
+I I10 I10 static_nor3_4.5 static_nor3_4.5
+I I9 I9 static_nor3_4.5 static_nor3_4.5
+I I8 I8 static_nor3_4.5 static_nor3_4.5
+I I7 I7 static_nor3_4.5 static_nor3_4.5
+I I6 I6 static_nor3_4.5 static_nor3_4.5
+I I5 I5 static_nor3_4.5 static_nor3_4.5
+I I4 I4 static_nor3_4.5 static_nor3_4.5
+I I3 I3 static_nor3_4.5 static_nor3_4.5
+I I22 I22 static_inv_11.85 static_inv_11.85
+I I21 I21 static_inv_11.85 static_inv_11.85
+I I18 I18 static_inv_11.85 static_inv_11.85
+I I17 I17 static_inv_11.85 static_inv_11.85
+I I14 I14 static_inv_11.85 static_inv_11.85
+I I12 I12 static_inv_11.85 static_inv_11.85

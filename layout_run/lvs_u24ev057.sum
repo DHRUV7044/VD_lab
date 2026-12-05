@@ -5,7 +5,7 @@
 @(#)$CDS: aveng_64 version av4.1:Production:dfII20.1-64b:ICADVM20.1-64b.500.25 11/04/2022 00:29 (sjfhw885) $
 sub-version 4.1_USR6_EHF13, integ signature 2022-11-04-0002
 
-run on vlsilab-client37.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/aveng on Sat Dec  5 13:33:56 2026
+run on vlsilab-client43.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/aveng on Sat Dec  5 14:52:16 2026
 
 Echoing run specific file...
     ;----------------------------------------------------------------------------
@@ -1692,8 +1692,8 @@ Echoing run specific file...
 
                   Time Summary - Database
 
-reading DFII data. . . .      0 cpu      0 elap  493.2M virt     593 pf
-LVS preprocessing. . . .      0 cpu     15 elap   98.3M virt       0 pf
+reading DFII data. . . .      0 cpu      0 elap  493.3M virt     593 pf
+LVS preprocessing. . . .      0 cpu     21 elap   98.3M virt       0 pf
 duplicate inst removal .      0 cpu      0 elap   98.3M virt       0 pf
 cell boundary layer. . .      0 cpu      0 elap   98.3M virt       0 pf
 small cell flattening. .      0 cpu      0 elap  100.8M virt       0 pf
@@ -1716,7 +1716,7 @@ duplicate inst removal .      0 cpu      0 elap  103.2M virt       0 pf
 duplicate cell removal .      0 cpu      0 elap  103.2M virt       0 pf
 final VDB processing . .      0 cpu      0 elap  103.2M virt       0 pf
 -----------------------------------------------------------------------
-TOTALS (secs). . . . . .      0 cpu     15 elap  493.2M virt     593 pf
+TOTALS (secs). . . . . .      0 cpu     21 elap  493.3M virt     593 pf
 
 
 ************************************************************************
@@ -2300,7 +2300,7 @@ TOTALS (secs). . . . . .      0 cpu     15 elap  493.2M virt     593 pf
 
  ;# 145
     POLYcont = groupVias(  via(POLYcont) conn1(M1term) conn2(POLYterm) )
-    cpu: 0.0   elapsed: 0   virtual: 128M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
 
  ;# 146
     dataReduction( POLYcont ) 
@@ -2616,7 +2616,7 @@ TOTALS (secs). . . . . .      0 cpu     15 elap  493.2M virt     593 pf
 
  ;# 224
  ;  region( PMOSCAP )
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 225
     L98704 = geomAnd( Metal2 Via2 ) 
@@ -2624,31 +2624,31 @@ TOTALS (secs). . . . . .      0 cpu     15 elap  493.2M virt     593 pf
 
  ;# 226
     L47735 = geomOr( CapMetal INDdummy ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 227
     Via2NoCapInd = geomAndNot( L98704 L47735 ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 51
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 51
 
  ;# 228
     dataReduction( Via2NoCapInd ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 229
     Via2NoCapInd = groupVias(  via(Via2NoCapInd) conn1(M3term) conn2(M2term) )
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 230
     dataReduction( Via2NoCapInd ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 231
  ;  region( Via2NoCapInd )
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 51
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 51
 
  ;# 232
     L26152 = geomAndNot( POLYterm Nwell ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 5
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 5
 
  ;# 233
     L2255 = geomAnd( L26152 NPLUS ) 
@@ -2656,75 +2656,75 @@ TOTALS (secs). . . . . .      0 cpu     15 elap  493.2M virt     593 pf
 
  ;# 234
     L68673 = geomAnd( Capdum L2255 ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 235
     ISONMOSCAP = geomAnd( L68673 Nburied ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 236
  ;  region( ISONMOSCAP )
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 237
     NMOSCAP = geomAndNot( L68673 Nburied ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 238
  ;  region( NMOSCAP )
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 239
     ThickOxide = geomOr( ThickOxide ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 240
     L56230 = geomAndNot( L93040 ThickOxide ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 10
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 10
 
  ;# 241
     PMOS = geomAndNot( L56230 Capdum ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 10
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 10
 
  ;# 242
  ;  region( PMOS )
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 10
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 10
 
  ;# 243
     PNPdummy = geomOr( PNPdummy ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 244
     L99549 = geomAnd( Nwell PNPdummy ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 245
     L64651 = geomAnd( L99549 Pwell ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 246
     L49368 = geomAnd( L64651 Nburied ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 247
     PNP = geomAnd( L49368 PSDterm ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 248
  ;  region( PNP )
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 249
     L43094 = geomOr( Nburied Nwell ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 3
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 3
 
  ;# 250
     L15547 = geomOr( L43094 Pwell ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 3
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 3
 
  ;# 251
     bulk = geomOr( bulk ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 1
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 1
 
  ;# 252
     L71054 = geomAndNot( bulk L15547 ) 
@@ -2732,19 +2732,19 @@ TOTALS (secs). . . . . .      0 cpu     15 elap  493.2M virt     593 pf
 
  ;# 253
     BJTdum = geomOr( BJTdum ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 254
     PSUB = geomOr( BJTdum L71054 ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 4
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 4
 
  ;# 255
     dataReduction( PSUB ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 256
  ;  region( PSUB )
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 4
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 4
 
  ;# 257
     L6892 = geomAnd( PSDterm PSUB ) 
@@ -2756,23 +2756,23 @@ TOTALS (secs). . . . . .      0 cpu     15 elap  493.2M virt     593 pf
 
  ;# 259
     SUBVIA = geomAndNot( L56122 Nwell ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 20
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 20
 
  ;# 260
     dataReduction( SUBVIA ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 261
  ;  region( SUBVIA )
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 20
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 20
 
  ;# 262
     L53692 = geomAndNot( L2255 ThickOxide ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 5
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 5
 
  ;# 263
     L70081 = geomAndNot( L53692 Capdum ) 
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 5
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 5
 
  ;# 264
     ISONMOS = geomAnd( L70081 Nburied ) 
@@ -2780,7 +2780,7 @@ TOTALS (secs). . . . . .      0 cpu     15 elap  493.2M virt     593 pf
 
  ;# 265
  ;  region( ISONMOS )
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 266
     T?244 = geomHoles( Nwell outermost ) 
@@ -2800,7 +2800,7 @@ TOTALS (secs). . . . . .      0 cpu     15 elap  493.2M virt     593 pf
 
  ;# 270
  ;  region( L90545 )
-    cpu: 0.0   elapsed: 0   virtual: 130M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 133M   task sum: 0
 
  ;# 271
     L50707 = geomEnclose( Nburied L90545 ) 
@@ -3205,7 +3205,7 @@ TOTALS (secs). . . . . .      0 cpu     15 elap  493.2M virt     593 pf
         label( Metal1_text M1term )
         label( Metal1_pintext M1term )
     ) 
-    cpu: 0.0   elapsed: 1   virtual: 162M   task sum: 0
+    cpu: 0.0   elapsed: 0   virtual: 162M   task sum: 0
 
  ;# 363
     geomStamp( NWVIA NSDterm multConnect "T?285" ) 
@@ -8243,8 +8243,8 @@ TOTALS (secs). . . . . .      0 cpu     15 elap  493.2M virt     593 pf
 Total cells checked = 4
 Total rules checked = 1610
 
-Run time = 32.00 seconds
-CPU time =  0.18 seconds
+Run time = 30.00 seconds
+CPU time =  0.17 seconds
 VM HWM   =   493 Mbytes
 Disk HWM =     0 Mbytes
 Disk end =     0 Mbytes

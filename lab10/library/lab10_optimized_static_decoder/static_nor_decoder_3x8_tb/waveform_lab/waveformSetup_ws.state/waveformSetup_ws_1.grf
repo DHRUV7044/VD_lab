@@ -22,8 +22,8 @@
         <IndexedProp Name="sceneLayoutState">
             <ObjectProp>
                 <Object Class="wsGraphLayoutState">
-                    <SimpleProp Name="rowHeights" Value="538" Type="string" />
-                    <SimpleProp Name="columnWidths" Value="990" Type="string" />
+                    <SimpleProp Name="rowHeights" Value="850" Type="string" />
+                    <SimpleProp Name="columnWidths" Value="1910" Type="string" />
                     <SimpleProp Name="cellPositions" Value="0:0:1:1" Type="string" />
                     <SimpleProp Name="graphPositions" Value="1:0:0" Type="string" />
                 </Object>
@@ -34,7 +34,7 @@
                 <Object Class="wsRect2DGraph">
                     <SimpleProp Name="allowEdgeCalcs" Value="1" Type="boolValue" />
                     <SimpleProp Name="autoReloadExpressions" Value="0" Type="boolValue" />
-                    <SimpleProp Name="currentStripInsertionIndex" Value="0" Type="intValue" />
+                    <SimpleProp Name="currentStripInsertionIndex" Value="1" Type="intValue" />
                     <SimpleProp Name="displayIndex" Value="1" Type="intValue" />
                     <SimpleProp Name="forceSquareAspect" Value="0" Type="boolValue" />
                     <SimpleProp Name="freeze" Value="0" Type="boolValue" />
@@ -89,7 +89,7 @@
                     <SimpleProp Name="viva.graph.zoomToEndPointCount" Value="20" Type="intValue" />
                     <SimpleProp Name="viva.rectGraph.activeStripCue" Value="Vertical Bar" Type="stringValue" />
                     <SimpleProp Name="viva.rectGraph.activeStripCueColor" Value="yellow" Type="stringValue" />
-                    <SimpleProp Name="viva.rectGraph.activeStripNumber" Value="1" Type="intValue" />
+                    <SimpleProp Name="viva.rectGraph.activeStripNumber" Value="2" Type="intValue" />
                     <SimpleProp Name="viva.rectGraph.analogTraceCount" Value="11" Type="intValue" />
                     <SimpleProp Name="viva.rectGraph.background" Value="#000000" Type="colorValue" />
                     <SimpleProp Name="viva.rectGraph.digitalStripHeight" Value="32" Type="intValue" />
@@ -127,7 +127,7 @@
                                 <SimpleProp Name="eyeOn" Value="0" Type="boolValue" />
                                 <SimpleProp Name="label" Value="time" Type="stringValue" />
                                 <SimpleProp Name="labelWithAxisNumber" Value="0" Type="boolValue" />
-                                <SimpleProp Name="majDivisions" Value="18" Type="intValue" />
+                                <SimpleProp Name="majDivisions" Value="45" Type="intValue" />
                                 <SimpleProp Name="majorDelta" Value="0" Type="doubleValue" />
                                 <SimpleProp Name="maxScale" Value="4.5e-08" Type="doubleValue" />
                                 <SimpleProp Name="minDivisions" Value="10" Type="intValue" />
@@ -151,7 +151,7 @@
                                 <SimpleProp Name="viva.axis.minorGridForeground" Value="#d3d3d3" Type="colorValue" />
                                 <SimpleProp Name="viva.axis.minorGridsOn" Value="1" Type="boolValue" />
                                 <SimpleProp Name="viva.axis.minorTicsOn" Value="1" Type="boolValue" />
-                                <SimpleProp Name="viva.axis.significantDigits" Value="3" Type="intValue" />
+                                <SimpleProp Name="viva.axis.significantDigits" Value="2" Type="intValue" />
                                 <SimpleProp Name="viva.indepAxis.flexible" Value="0" Type="boolValue" />
                                 <SimpleProp Name="viva.indepAxis.forceOrigin" Value="0" Type="boolValue" />
                                 <SimpleProp Name="viva.indepAxis.labelAngle" Value="0" Type="intValue" />
@@ -167,7 +167,7 @@
                         <ObjectProp>
                             <Object Class="wsStripContainer">
                                 <SimpleProp Name="savedObjectId" Value="stripContainer[*.1.1]" Type="stringValue" />
-                                <SimpleProp Name="currentHeight" Value="62" Type="intValue" />
+                                <SimpleProp Name="currentHeight" Value="67" Type="intValue" />
                                 <SimpleProp Name="enableEdgeMeasures" Value="0" Type="boolValue" />
                                 <SimpleProp Name="fixedSize" Value="0" Type="boolValue" />
                                 <SimpleProp Name="showEdgeBrowser" Value="0" Type="boolValue" />
@@ -228,7 +228,7 @@
                                         <Object Class="wsRectTrace">
                                             <SimpleProp Name="savedObjectId" Value="rectTrace[*.1.1]" Type="stringValue" />
                                             <SimpleProp Name="assignDepAxis" Value="" Type="stringValue" />
-                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="1.80559888227E-06, 1.80000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="2.21703862757E-06, 1.80000000000" Type="baselineToplineValue" />
                                             <SimpleProp Name="autoCalculationStatus" Value="wsVaxEvaluationResultsAvailable" Type="vaxEvaluationStatusValue" />
                                             <SimpleProp Name="axisNumber" Value="-1" Type="intValue" />
                                             <SimpleProp Name="background" Value="#ff0000" Type="colorValue" />
@@ -256,7 +256,7 @@
                                             <SimpleProp Name="visible" Value="1" Type="boolValue" />
                                             <SimpleProp Name="viva.trace.RvsI" Value="0" Type="boolValue" />
                                             <SimpleProp Name="viva.trace.autoReferenceLines" Value="1" Type="boolValue" />
-                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="1.80559888227E-06, 1.80000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="2.21703862757E-06, 1.80000000000" Type="baselineToplineValue" />
                                             <SimpleProp Name="viva.trace.baselineReference" Value="0" Type="doubleValue" />
                                             <SimpleProp Name="viva.trace.complexDisplayList" Value="Magnitude" Type="complexDisplayTypeListValue" />
                                             <SimpleProp Name="viva.trace.dToAHiVoltage" Value="5" Type="doubleValue" />
@@ -301,7 +301,7 @@
                         <ObjectProp>
                             <Object Class="wsStripContainer">
                                 <SimpleProp Name="savedObjectId" Value="stripContainer[*.1.2]" Type="stringValue" />
-                                <SimpleProp Name="currentHeight" Value="62" Type="intValue" />
+                                <SimpleProp Name="currentHeight" Value="68" Type="intValue" />
                                 <SimpleProp Name="enableEdgeMeasures" Value="0" Type="boolValue" />
                                 <SimpleProp Name="fixedSize" Value="0" Type="boolValue" />
                                 <SimpleProp Name="showEdgeBrowser" Value="0" Type="boolValue" />
@@ -362,7 +362,7 @@
                                         <Object Class="wsRectTrace">
                                             <SimpleProp Name="savedObjectId" Value="rectTrace[*.1.2]" Type="stringValue" />
                                             <SimpleProp Name="assignDepAxis" Value="" Type="stringValue" />
-                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="1.94869389455E-06, 1.80000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="2.44555797978E-06, 1.80000000000" Type="baselineToplineValue" />
                                             <SimpleProp Name="autoCalculationStatus" Value="wsVaxEvaluationResultsAvailable" Type="vaxEvaluationStatusValue" />
                                             <SimpleProp Name="axisNumber" Value="-1" Type="intValue" />
                                             <SimpleProp Name="background" Value="#ff0000" Type="colorValue" />
@@ -390,7 +390,7 @@
                                             <SimpleProp Name="visible" Value="1" Type="boolValue" />
                                             <SimpleProp Name="viva.trace.RvsI" Value="0" Type="boolValue" />
                                             <SimpleProp Name="viva.trace.autoReferenceLines" Value="1" Type="boolValue" />
-                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="1.94869389455E-06, 1.80000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="2.44555797978E-06, 1.80000000000" Type="baselineToplineValue" />
                                             <SimpleProp Name="viva.trace.baselineReference" Value="0" Type="doubleValue" />
                                             <SimpleProp Name="viva.trace.complexDisplayList" Value="Magnitude" Type="complexDisplayTypeListValue" />
                                             <SimpleProp Name="viva.trace.dToAHiVoltage" Value="5" Type="doubleValue" />
@@ -435,7 +435,7 @@
                         <ObjectProp>
                             <Object Class="wsStripContainer">
                                 <SimpleProp Name="savedObjectId" Value="stripContainer[*.1.3]" Type="stringValue" />
-                                <SimpleProp Name="currentHeight" Value="62" Type="intValue" />
+                                <SimpleProp Name="currentHeight" Value="67" Type="intValue" />
                                 <SimpleProp Name="enableEdgeMeasures" Value="0" Type="boolValue" />
                                 <SimpleProp Name="fixedSize" Value="0" Type="boolValue" />
                                 <SimpleProp Name="showEdgeBrowser" Value="0" Type="boolValue" />
@@ -496,7 +496,7 @@
                                         <Object Class="wsRectTrace">
                                             <SimpleProp Name="savedObjectId" Value="rectTrace[*.1.3]" Type="stringValue" />
                                             <SimpleProp Name="assignDepAxis" Value="" Type="stringValue" />
-                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="1.98589363116E-06, 1.80000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="2.50443252374E-06, 1.80000000000" Type="baselineToplineValue" />
                                             <SimpleProp Name="autoCalculationStatus" Value="wsVaxEvaluationResultsAvailable" Type="vaxEvaluationStatusValue" />
                                             <SimpleProp Name="axisNumber" Value="-1" Type="intValue" />
                                             <SimpleProp Name="background" Value="#ff0000" Type="colorValue" />
@@ -524,7 +524,7 @@
                                             <SimpleProp Name="visible" Value="1" Type="boolValue" />
                                             <SimpleProp Name="viva.trace.RvsI" Value="0" Type="boolValue" />
                                             <SimpleProp Name="viva.trace.autoReferenceLines" Value="1" Type="boolValue" />
-                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="1.98589363116E-06, 1.80000000000" Type="baselineToplineValue" />
+                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="2.50443252374E-06, 1.80000000000" Type="baselineToplineValue" />
                                             <SimpleProp Name="viva.trace.baselineReference" Value="0" Type="doubleValue" />
                                             <SimpleProp Name="viva.trace.complexDisplayList" Value="Magnitude" Type="complexDisplayTypeListValue" />
                                             <SimpleProp Name="viva.trace.dToAHiVoltage" Value="5" Type="doubleValue" />
@@ -569,15 +569,15 @@
                         <ObjectProp>
                             <Object Class="wsStripContainer">
                                 <SimpleProp Name="savedObjectId" Value="stripContainer[*.1.4]" Type="stringValue" />
-                                <SimpleProp Name="currentHeight" Value="62" Type="intValue" />
+                                <SimpleProp Name="currentHeight" Value="67" Type="intValue" />
                                 <SimpleProp Name="enableEdgeMeasures" Value="0" Type="boolValue" />
                                 <SimpleProp Name="fixedSize" Value="0" Type="boolValue" />
                                 <SimpleProp Name="showEdgeBrowser" Value="0" Type="boolValue" />
                                 <SimpleProp Name="stripNumber" Value="4" Type="intValue" />
                                 <SimpleProp Name="zoom_x" Value="0.00000000000000" Type="double" />
-                                <SimpleProp Name="zoom_y" Value="-0.204928190451263" Type="double" />
+                                <SimpleProp Name="zoom_y" Value="-0.213697936412821" Type="double" />
                                 <SimpleProp Name="zoom_width" Value="4.50000000000000E-08" Type="double" />
-                                <SimpleProp Name="zoom_height" Value="2.19860232832175" Type="double" />
+                                <SimpleProp Name="zoom_height" Value="2.20899863209522" Type="double" />
                                 <SimpleProp Name="isZoomed" Value="false" Type="bool" />
                                 <IndexedProp Name="depAxisList">
                                     <ObjectProp>
@@ -592,9 +592,9 @@
                                             <SimpleProp Name="labelWithAxisNumber" Value="0" Type="boolValue" />
                                             <SimpleProp Name="majDivisions" Value="1" Type="intValue" />
                                             <SimpleProp Name="majorDelta" Value="0" Type="doubleValue" />
-                                            <SimpleProp Name="maxScale" Value="1.99367413787048" Type="doubleValue" />
+                                            <SimpleProp Name="maxScale" Value="1.9953006956824" Type="doubleValue" />
                                             <SimpleProp Name="minDivisions" Value="10" Type="intValue" />
-                                            <SimpleProp Name="minScale" Value="-0.204928190451263" Type="doubleValue" />
+                                            <SimpleProp Name="minScale" Value="-0.213697936412821" Type="doubleValue" />
                                             <SimpleProp Name="modifier" Value="Magnitude" Type="modifierValue" />
                                             <SimpleProp Name="scaledUnit" Value="" Type="stringValue" />
                                             <SimpleProp Name="scalerMode" Value="AutoScale" Type="axisScalerModeValue" />
@@ -630,7 +630,7 @@
                                         <Object Class="wsRectTrace">
                                             <SimpleProp Name="savedObjectId" Value="rectTrace[*.1.4]" Type="stringValue" />
                                             <SimpleProp Name="assignDepAxis" Value="" Type="stringValue" />
-                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.000291425183574, 1.80054555464" Type="baselineToplineValue" />
+                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.000355449052413, 1.80094870728" Type="baselineToplineValue" />
                                             <SimpleProp Name="autoCalculationStatus" Value="wsVaxEvaluationResultsAvailable" Type="vaxEvaluationStatusValue" />
                                             <SimpleProp Name="axisNumber" Value="-1" Type="intValue" />
                                             <SimpleProp Name="background" Value="#ff0000" Type="colorValue" />
@@ -658,7 +658,7 @@
                                             <SimpleProp Name="visible" Value="1" Type="boolValue" />
                                             <SimpleProp Name="viva.trace.RvsI" Value="0" Type="boolValue" />
                                             <SimpleProp Name="viva.trace.autoReferenceLines" Value="1" Type="boolValue" />
-                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.000291425183574, 1.80054555464" Type="baselineToplineValue" />
+                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.000355449052413, 1.80094870728" Type="baselineToplineValue" />
                                             <SimpleProp Name="viva.trace.baselineReference" Value="0" Type="doubleValue" />
                                             <SimpleProp Name="viva.trace.complexDisplayList" Value="Magnitude" Type="complexDisplayTypeListValue" />
                                             <SimpleProp Name="viva.trace.dToAHiVoltage" Value="5" Type="doubleValue" />
@@ -703,15 +703,15 @@
                         <ObjectProp>
                             <Object Class="wsStripContainer">
                                 <SimpleProp Name="savedObjectId" Value="stripContainer[*.1.5]" Type="stringValue" />
-                                <SimpleProp Name="currentHeight" Value="62" Type="intValue" />
+                                <SimpleProp Name="currentHeight" Value="68" Type="intValue" />
                                 <SimpleProp Name="enableEdgeMeasures" Value="0" Type="boolValue" />
                                 <SimpleProp Name="fixedSize" Value="0" Type="boolValue" />
                                 <SimpleProp Name="showEdgeBrowser" Value="0" Type="boolValue" />
                                 <SimpleProp Name="stripNumber" Value="5" Type="intValue" />
                                 <SimpleProp Name="zoom_x" Value="0.00000000000000" Type="double" />
-                                <SimpleProp Name="zoom_y" Value="-0.209120720107865" Type="double" />
+                                <SimpleProp Name="zoom_y" Value="-0.210396100616528" Type="double" />
                                 <SimpleProp Name="zoom_width" Value="4.50000000000000E-08" Type="double" />
-                                <SimpleProp Name="zoom_height" Value="2.22904319700961" Type="double" />
+                                <SimpleProp Name="zoom_height" Value="2.24202031782124" Type="double" />
                                 <SimpleProp Name="isZoomed" Value="false" Type="bool" />
                                 <IndexedProp Name="depAxisList">
                                     <ObjectProp>
@@ -726,9 +726,9 @@
                                             <SimpleProp Name="labelWithAxisNumber" Value="0" Type="boolValue" />
                                             <SimpleProp Name="majDivisions" Value="1" Type="intValue" />
                                             <SimpleProp Name="majorDelta" Value="0" Type="doubleValue" />
-                                            <SimpleProp Name="maxScale" Value="2.01992247690175" Type="doubleValue" />
+                                            <SimpleProp Name="maxScale" Value="2.03162421720471" Type="doubleValue" />
                                             <SimpleProp Name="minDivisions" Value="10" Type="intValue" />
-                                            <SimpleProp Name="minScale" Value="-0.209120720107865" Type="doubleValue" />
+                                            <SimpleProp Name="minScale" Value="-0.210396100616528" Type="doubleValue" />
                                             <SimpleProp Name="modifier" Value="Magnitude" Type="modifierValue" />
                                             <SimpleProp Name="scaledUnit" Value="" Type="stringValue" />
                                             <SimpleProp Name="scalerMode" Value="AutoScale" Type="axisScalerModeValue" />
@@ -764,7 +764,7 @@
                                         <Object Class="wsRectTrace">
                                             <SimpleProp Name="savedObjectId" Value="rectTrace[*.1.5]" Type="stringValue" />
                                             <SimpleProp Name="assignDepAxis" Value="" Type="stringValue" />
-                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.000184487470817, 1.80099270326" Type="baselineToplineValue" />
+                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.000170946335315, 1.80096929829" Type="baselineToplineValue" />
                                             <SimpleProp Name="autoCalculationStatus" Value="wsVaxEvaluationResultsAvailable" Type="vaxEvaluationStatusValue" />
                                             <SimpleProp Name="axisNumber" Value="-1" Type="intValue" />
                                             <SimpleProp Name="background" Value="#ff0000" Type="colorValue" />
@@ -792,7 +792,7 @@
                                             <SimpleProp Name="visible" Value="1" Type="boolValue" />
                                             <SimpleProp Name="viva.trace.RvsI" Value="0" Type="boolValue" />
                                             <SimpleProp Name="viva.trace.autoReferenceLines" Value="1" Type="boolValue" />
-                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.000184487470817, 1.80099270326" Type="baselineToplineValue" />
+                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.000170946335315, 1.80096929829" Type="baselineToplineValue" />
                                             <SimpleProp Name="viva.trace.baselineReference" Value="0" Type="doubleValue" />
                                             <SimpleProp Name="viva.trace.complexDisplayList" Value="Magnitude" Type="complexDisplayTypeListValue" />
                                             <SimpleProp Name="viva.trace.dToAHiVoltage" Value="5" Type="doubleValue" />
@@ -837,15 +837,15 @@
                         <ObjectProp>
                             <Object Class="wsStripContainer">
                                 <SimpleProp Name="savedObjectId" Value="stripContainer[*.1.6]" Type="stringValue" />
-                                <SimpleProp Name="currentHeight" Value="62" Type="intValue" />
+                                <SimpleProp Name="currentHeight" Value="67" Type="intValue" />
                                 <SimpleProp Name="enableEdgeMeasures" Value="0" Type="boolValue" />
                                 <SimpleProp Name="fixedSize" Value="0" Type="boolValue" />
                                 <SimpleProp Name="showEdgeBrowser" Value="0" Type="boolValue" />
                                 <SimpleProp Name="stripNumber" Value="6" Type="intValue" />
                                 <SimpleProp Name="zoom_x" Value="0.00000000000000" Type="double" />
-                                <SimpleProp Name="zoom_y" Value="-0.209896619894800" Type="double" />
+                                <SimpleProp Name="zoom_y" Value="-0.220007863822961" Type="double" />
                                 <SimpleProp Name="zoom_width" Value="4.50000000000000E-08" Type="double" />
-                                <SimpleProp Name="zoom_height" Value="2.20400683262504" Type="double" />
+                                <SimpleProp Name="zoom_height" Value="2.21174041137565" Type="double" />
                                 <SimpleProp Name="isZoomed" Value="false" Type="bool" />
                                 <IndexedProp Name="depAxisList">
                                     <ObjectProp>
@@ -860,9 +860,9 @@
                                             <SimpleProp Name="labelWithAxisNumber" Value="0" Type="boolValue" />
                                             <SimpleProp Name="majDivisions" Value="1" Type="intValue" />
                                             <SimpleProp Name="majorDelta" Value="0" Type="doubleValue" />
-                                            <SimpleProp Name="maxScale" Value="1.99411021273024" Type="doubleValue" />
+                                            <SimpleProp Name="maxScale" Value="1.99173254755269" Type="doubleValue" />
                                             <SimpleProp Name="minDivisions" Value="10" Type="intValue" />
-                                            <SimpleProp Name="minScale" Value="-0.2098966198948" Type="doubleValue" />
+                                            <SimpleProp Name="minScale" Value="-0.220007863822961" Type="doubleValue" />
                                             <SimpleProp Name="modifier" Value="Magnitude" Type="modifierValue" />
                                             <SimpleProp Name="scaledUnit" Value="" Type="stringValue" />
                                             <SimpleProp Name="scalerMode" Value="AutoScale" Type="axisScalerModeValue" />
@@ -898,7 +898,7 @@
                                         <Object Class="wsRectTrace">
                                             <SimpleProp Name="savedObjectId" Value="rectTrace[*.1.6]" Type="stringValue" />
                                             <SimpleProp Name="assignDepAxis" Value="" Type="stringValue" />
-                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.000125189804737, 1.80111425538" Type="baselineToplineValue" />
+                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.000110608324752, 1.80109717204" Type="baselineToplineValue" />
                                             <SimpleProp Name="autoCalculationStatus" Value="wsVaxEvaluationResultsAvailable" Type="vaxEvaluationStatusValue" />
                                             <SimpleProp Name="axisNumber" Value="-1" Type="intValue" />
                                             <SimpleProp Name="background" Value="#ff0000" Type="colorValue" />
@@ -926,7 +926,7 @@
                                             <SimpleProp Name="visible" Value="1" Type="boolValue" />
                                             <SimpleProp Name="viva.trace.RvsI" Value="0" Type="boolValue" />
                                             <SimpleProp Name="viva.trace.autoReferenceLines" Value="1" Type="boolValue" />
-                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.000125189804737, 1.80111425538" Type="baselineToplineValue" />
+                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.000110608324752, 1.80109717204" Type="baselineToplineValue" />
                                             <SimpleProp Name="viva.trace.baselineReference" Value="0" Type="doubleValue" />
                                             <SimpleProp Name="viva.trace.complexDisplayList" Value="Magnitude" Type="complexDisplayTypeListValue" />
                                             <SimpleProp Name="viva.trace.dToAHiVoltage" Value="5" Type="doubleValue" />
@@ -971,15 +971,15 @@
                         <ObjectProp>
                             <Object Class="wsStripContainer">
                                 <SimpleProp Name="savedObjectId" Value="stripContainer[*.1.7]" Type="stringValue" />
-                                <SimpleProp Name="currentHeight" Value="62" Type="intValue" />
+                                <SimpleProp Name="currentHeight" Value="68" Type="intValue" />
                                 <SimpleProp Name="enableEdgeMeasures" Value="0" Type="boolValue" />
                                 <SimpleProp Name="fixedSize" Value="0" Type="boolValue" />
                                 <SimpleProp Name="showEdgeBrowser" Value="0" Type="boolValue" />
                                 <SimpleProp Name="stripNumber" Value="7" Type="intValue" />
                                 <SimpleProp Name="zoom_x" Value="0.00000000000000" Type="double" />
-                                <SimpleProp Name="zoom_y" Value="-0.214635518902517" Type="double" />
+                                <SimpleProp Name="zoom_y" Value="-0.214501260372910" Type="double" />
                                 <SimpleProp Name="zoom_width" Value="4.50000000000000E-08" Type="double" />
-                                <SimpleProp Name="zoom_height" Value="2.28209160811021" Type="double" />
+                                <SimpleProp Name="zoom_height" Value="2.28223338059525" Type="double" />
                                 <SimpleProp Name="isZoomed" Value="false" Type="bool" />
                                 <IndexedProp Name="depAxisList">
                                     <ObjectProp>
@@ -994,9 +994,9 @@
                                             <SimpleProp Name="labelWithAxisNumber" Value="0" Type="boolValue" />
                                             <SimpleProp Name="majDivisions" Value="1" Type="intValue" />
                                             <SimpleProp Name="majorDelta" Value="0" Type="doubleValue" />
-                                            <SimpleProp Name="maxScale" Value="2.06745608920769" Type="doubleValue" />
+                                            <SimpleProp Name="maxScale" Value="2.06773212022234" Type="doubleValue" />
                                             <SimpleProp Name="minDivisions" Value="10" Type="intValue" />
-                                            <SimpleProp Name="minScale" Value="-0.214635518902517" Type="doubleValue" />
+                                            <SimpleProp Name="minScale" Value="-0.21450126037291" Type="doubleValue" />
                                             <SimpleProp Name="modifier" Value="Magnitude" Type="modifierValue" />
                                             <SimpleProp Name="scaledUnit" Value="" Type="stringValue" />
                                             <SimpleProp Name="scalerMode" Value="AutoScale" Type="axisScalerModeValue" />
@@ -1032,7 +1032,7 @@
                                         <Object Class="wsRectTrace">
                                             <SimpleProp Name="savedObjectId" Value="rectTrace[*.1.7]" Type="stringValue" />
                                             <SimpleProp Name="assignDepAxis" Value="" Type="stringValue" />
-                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.000132452669184, 1.79865633760" Type="baselineToplineValue" />
+                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="6.65077781707E-05, 1.79866049170" Type="baselineToplineValue" />
                                             <SimpleProp Name="autoCalculationStatus" Value="wsVaxEvaluationResultsAvailable" Type="vaxEvaluationStatusValue" />
                                             <SimpleProp Name="axisNumber" Value="-1" Type="intValue" />
                                             <SimpleProp Name="background" Value="#ff0000" Type="colorValue" />
@@ -1060,7 +1060,7 @@
                                             <SimpleProp Name="visible" Value="1" Type="boolValue" />
                                             <SimpleProp Name="viva.trace.RvsI" Value="0" Type="boolValue" />
                                             <SimpleProp Name="viva.trace.autoReferenceLines" Value="1" Type="boolValue" />
-                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.000132452669184, 1.79865633760" Type="baselineToplineValue" />
+                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="6.65077781707E-05, 1.79866049170" Type="baselineToplineValue" />
                                             <SimpleProp Name="viva.trace.baselineReference" Value="0" Type="doubleValue" />
                                             <SimpleProp Name="viva.trace.complexDisplayList" Value="Magnitude" Type="complexDisplayTypeListValue" />
                                             <SimpleProp Name="viva.trace.dToAHiVoltage" Value="5" Type="doubleValue" />
@@ -1105,15 +1105,15 @@
                         <ObjectProp>
                             <Object Class="wsStripContainer">
                                 <SimpleProp Name="savedObjectId" Value="stripContainer[*.1.8]" Type="stringValue" />
-                                <SimpleProp Name="currentHeight" Value="62" Type="intValue" />
+                                <SimpleProp Name="currentHeight" Value="67" Type="intValue" />
                                 <SimpleProp Name="enableEdgeMeasures" Value="0" Type="boolValue" />
                                 <SimpleProp Name="fixedSize" Value="0" Type="boolValue" />
                                 <SimpleProp Name="showEdgeBrowser" Value="0" Type="boolValue" />
                                 <SimpleProp Name="stripNumber" Value="8" Type="intValue" />
                                 <SimpleProp Name="zoom_x" Value="0.00000000000000" Type="double" />
-                                <SimpleProp Name="zoom_y" Value="-0.205376089660701" Type="double" />
+                                <SimpleProp Name="zoom_y" Value="-0.306742994430942" Type="double" />
                                 <SimpleProp Name="zoom_width" Value="4.50000000000000E-08" Type="double" />
-                                <SimpleProp Name="zoom_height" Value="2.19906515620206" Type="double" />
+                                <SimpleProp Name="zoom_height" Value="2.32431049994865" Type="double" />
                                 <SimpleProp Name="isZoomed" Value="false" Type="bool" />
                                 <IndexedProp Name="depAxisList">
                                     <ObjectProp>
@@ -1128,9 +1128,9 @@
                                             <SimpleProp Name="labelWithAxisNumber" Value="0" Type="boolValue" />
                                             <SimpleProp Name="majDivisions" Value="1" Type="intValue" />
                                             <SimpleProp Name="majorDelta" Value="0" Type="doubleValue" />
-                                            <SimpleProp Name="maxScale" Value="1.99368906654136" Type="doubleValue" />
+                                            <SimpleProp Name="maxScale" Value="2.0175675055177" Type="doubleValue" />
                                             <SimpleProp Name="minDivisions" Value="10" Type="intValue" />
-                                            <SimpleProp Name="minScale" Value="-0.205376089660701" Type="doubleValue" />
+                                            <SimpleProp Name="minScale" Value="-0.306742994430942" Type="doubleValue" />
                                             <SimpleProp Name="modifier" Value="Magnitude" Type="modifierValue" />
                                             <SimpleProp Name="scaledUnit" Value="" Type="stringValue" />
                                             <SimpleProp Name="scalerMode" Value="AutoScale" Type="axisScalerModeValue" />
@@ -1166,7 +1166,7 @@
                                         <Object Class="wsRectTrace">
                                             <SimpleProp Name="savedObjectId" Value="rectTrace[*.1.8]" Type="stringValue" />
                                             <SimpleProp Name="assignDepAxis" Value="" Type="stringValue" />
-                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.000386142838355, 1.80093002868" Type="baselineToplineValue" />
+                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.000327752364617, 1.80091612948" Type="baselineToplineValue" />
                                             <SimpleProp Name="autoCalculationStatus" Value="wsVaxEvaluationResultsAvailable" Type="vaxEvaluationStatusValue" />
                                             <SimpleProp Name="axisNumber" Value="-1" Type="intValue" />
                                             <SimpleProp Name="background" Value="#ff0000" Type="colorValue" />
@@ -1194,7 +1194,7 @@
                                             <SimpleProp Name="visible" Value="1" Type="boolValue" />
                                             <SimpleProp Name="viva.trace.RvsI" Value="0" Type="boolValue" />
                                             <SimpleProp Name="viva.trace.autoReferenceLines" Value="1" Type="boolValue" />
-                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.000386142838355, 1.80093002868" Type="baselineToplineValue" />
+                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.000327752364617, 1.80091612948" Type="baselineToplineValue" />
                                             <SimpleProp Name="viva.trace.baselineReference" Value="0" Type="doubleValue" />
                                             <SimpleProp Name="viva.trace.complexDisplayList" Value="Magnitude" Type="complexDisplayTypeListValue" />
                                             <SimpleProp Name="viva.trace.dToAHiVoltage" Value="5" Type="doubleValue" />
@@ -1239,15 +1239,15 @@
                         <ObjectProp>
                             <Object Class="wsStripContainer">
                                 <SimpleProp Name="savedObjectId" Value="stripContainer[*.1.9]" Type="stringValue" />
-                                <SimpleProp Name="currentHeight" Value="62" Type="intValue" />
+                                <SimpleProp Name="currentHeight" Value="67" Type="intValue" />
                                 <SimpleProp Name="enableEdgeMeasures" Value="0" Type="boolValue" />
                                 <SimpleProp Name="fixedSize" Value="0" Type="boolValue" />
                                 <SimpleProp Name="showEdgeBrowser" Value="0" Type="boolValue" />
                                 <SimpleProp Name="stripNumber" Value="9" Type="intValue" />
                                 <SimpleProp Name="zoom_x" Value="0.00000000000000" Type="double" />
-                                <SimpleProp Name="zoom_y" Value="-0.204502223502576" Type="double" />
+                                <SimpleProp Name="zoom_y" Value="-0.215527263867044" Type="double" />
                                 <SimpleProp Name="zoom_width" Value="4.50000000000000E-08" Type="double" />
-                                <SimpleProp Name="zoom_height" Value="2.22395618054913" Type="double" />
+                                <SimpleProp Name="zoom_height" Value="2.25260109394762" Type="double" />
                                 <SimpleProp Name="isZoomed" Value="false" Type="bool" />
                                 <IndexedProp Name="depAxisList">
                                     <ObjectProp>
@@ -1262,9 +1262,9 @@
                                             <SimpleProp Name="labelWithAxisNumber" Value="0" Type="boolValue" />
                                             <SimpleProp Name="majDivisions" Value="1" Type="intValue" />
                                             <SimpleProp Name="majorDelta" Value="0" Type="doubleValue" />
-                                            <SimpleProp Name="maxScale" Value="2.01945395704655" Type="doubleValue" />
+                                            <SimpleProp Name="maxScale" Value="2.03707383008058" Type="doubleValue" />
                                             <SimpleProp Name="minDivisions" Value="10" Type="intValue" />
-                                            <SimpleProp Name="minScale" Value="-0.204502223502576" Type="doubleValue" />
+                                            <SimpleProp Name="minScale" Value="-0.215527263867044" Type="doubleValue" />
                                             <SimpleProp Name="modifier" Value="Magnitude" Type="modifierValue" />
                                             <SimpleProp Name="scaledUnit" Value="" Type="stringValue" />
                                             <SimpleProp Name="scalerMode" Value="AutoScale" Type="axisScalerModeValue" />
@@ -1300,7 +1300,7 @@
                                         <Object Class="wsRectTrace">
                                             <SimpleProp Name="savedObjectId" Value="rectTrace[*.1.9]" Type="stringValue" />
                                             <SimpleProp Name="assignDepAxis" Value="" Type="stringValue" />
-                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.000587091404009, 1.80126088536" Type="baselineToplineValue" />
+                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.000466566036606, 1.80126149195" Type="baselineToplineValue" />
                                             <SimpleProp Name="autoCalculationStatus" Value="wsVaxEvaluationResultsAvailable" Type="vaxEvaluationStatusValue" />
                                             <SimpleProp Name="axisNumber" Value="-1" Type="intValue" />
                                             <SimpleProp Name="background" Value="#ff0000" Type="colorValue" />
@@ -1328,7 +1328,7 @@
                                             <SimpleProp Name="visible" Value="1" Type="boolValue" />
                                             <SimpleProp Name="viva.trace.RvsI" Value="0" Type="boolValue" />
                                             <SimpleProp Name="viva.trace.autoReferenceLines" Value="1" Type="boolValue" />
-                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.000587091404009, 1.80126088536" Type="baselineToplineValue" />
+                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.000466566036606, 1.80126149195" Type="baselineToplineValue" />
                                             <SimpleProp Name="viva.trace.baselineReference" Value="0" Type="doubleValue" />
                                             <SimpleProp Name="viva.trace.complexDisplayList" Value="Magnitude" Type="complexDisplayTypeListValue" />
                                             <SimpleProp Name="viva.trace.dToAHiVoltage" Value="5" Type="doubleValue" />
@@ -1373,15 +1373,15 @@
                         <ObjectProp>
                             <Object Class="wsStripContainer">
                                 <SimpleProp Name="savedObjectId" Value="stripContainer[*.1.10]" Type="stringValue" />
-                                <SimpleProp Name="currentHeight" Value="62" Type="intValue" />
+                                <SimpleProp Name="currentHeight" Value="68" Type="intValue" />
                                 <SimpleProp Name="enableEdgeMeasures" Value="0" Type="boolValue" />
                                 <SimpleProp Name="fixedSize" Value="0" Type="boolValue" />
                                 <SimpleProp Name="showEdgeBrowser" Value="0" Type="boolValue" />
                                 <SimpleProp Name="stripNumber" Value="10" Type="intValue" />
                                 <SimpleProp Name="zoom_x" Value="0.00000000000000" Type="double" />
-                                <SimpleProp Name="zoom_y" Value="-0.211325973327949" Type="double" />
+                                <SimpleProp Name="zoom_y" Value="-0.264886955017731" Type="double" />
                                 <SimpleProp Name="zoom_width" Value="4.50000000000000E-08" Type="double" />
-                                <SimpleProp Name="zoom_height" Value="2.20559022050126" Type="double" />
+                                <SimpleProp Name="zoom_height" Value="2.27851117064502" Type="double" />
                                 <SimpleProp Name="isZoomed" Value="false" Type="bool" />
                                 <IndexedProp Name="depAxisList">
                                     <ObjectProp>
@@ -1396,9 +1396,9 @@
                                             <SimpleProp Name="labelWithAxisNumber" Value="0" Type="boolValue" />
                                             <SimpleProp Name="majDivisions" Value="1" Type="intValue" />
                                             <SimpleProp Name="majorDelta" Value="0" Type="doubleValue" />
-                                            <SimpleProp Name="maxScale" Value="1.99426424717331" Type="doubleValue" />
+                                            <SimpleProp Name="maxScale" Value="2.01362421562729" Type="doubleValue" />
                                             <SimpleProp Name="minDivisions" Value="10" Type="intValue" />
-                                            <SimpleProp Name="minScale" Value="-0.211325973327949" Type="doubleValue" />
+                                            <SimpleProp Name="minScale" Value="-0.264886955017731" Type="doubleValue" />
                                             <SimpleProp Name="modifier" Value="Magnitude" Type="modifierValue" />
                                             <SimpleProp Name="scaledUnit" Value="" Type="stringValue" />
                                             <SimpleProp Name="scalerMode" Value="AutoScale" Type="axisScalerModeValue" />
@@ -1434,7 +1434,7 @@
                                         <Object Class="wsRectTrace">
                                             <SimpleProp Name="savedObjectId" Value="rectTrace[*.1.10]" Type="stringValue" />
                                             <SimpleProp Name="assignDepAxis" Value="" Type="stringValue" />
-                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.000118156440124, 1.80109972171" Type="baselineToplineValue" />
+                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="6.54380547861E-05, 1.80108356065" Type="baselineToplineValue" />
                                             <SimpleProp Name="autoCalculationStatus" Value="wsVaxEvaluationResultsAvailable" Type="vaxEvaluationStatusValue" />
                                             <SimpleProp Name="axisNumber" Value="-1" Type="intValue" />
                                             <SimpleProp Name="background" Value="#ff0000" Type="colorValue" />
@@ -1462,7 +1462,7 @@
                                             <SimpleProp Name="visible" Value="1" Type="boolValue" />
                                             <SimpleProp Name="viva.trace.RvsI" Value="0" Type="boolValue" />
                                             <SimpleProp Name="viva.trace.autoReferenceLines" Value="1" Type="boolValue" />
-                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.000118156440124, 1.80109972171" Type="baselineToplineValue" />
+                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="6.54380547861E-05, 1.80108356065" Type="baselineToplineValue" />
                                             <SimpleProp Name="viva.trace.baselineReference" Value="0" Type="doubleValue" />
                                             <SimpleProp Name="viva.trace.complexDisplayList" Value="Magnitude" Type="complexDisplayTypeListValue" />
                                             <SimpleProp Name="viva.trace.dToAHiVoltage" Value="5" Type="doubleValue" />
@@ -1507,15 +1507,15 @@
                         <ObjectProp>
                             <Object Class="wsStripContainer">
                                 <SimpleProp Name="savedObjectId" Value="stripContainer[*.1.11]" Type="stringValue" />
-                                <SimpleProp Name="currentHeight" Value="62" Type="intValue" />
+                                <SimpleProp Name="currentHeight" Value="67" Type="intValue" />
                                 <SimpleProp Name="enableEdgeMeasures" Value="0" Type="boolValue" />
                                 <SimpleProp Name="fixedSize" Value="0" Type="boolValue" />
                                 <SimpleProp Name="showEdgeBrowser" Value="0" Type="boolValue" />
                                 <SimpleProp Name="stripNumber" Value="11" Type="intValue" />
                                 <SimpleProp Name="zoom_x" Value="0.00000000000000" Type="double" />
-                                <SimpleProp Name="zoom_y" Value="-0.213744661216567" Type="double" />
+                                <SimpleProp Name="zoom_y" Value="-0.213992817189608" Type="double" />
                                 <SimpleProp Name="zoom_width" Value="4.50000000000000E-08" Type="double" />
-                                <SimpleProp Name="zoom_height" Value="2.28294684358809" Type="double" />
+                                <SimpleProp Name="zoom_height" Value="2.27600118425849" Type="double" />
                                 <SimpleProp Name="isZoomed" Value="false" Type="bool" />
                                 <IndexedProp Name="depAxisList">
                                     <ObjectProp>
@@ -1530,9 +1530,9 @@
                                             <SimpleProp Name="labelWithAxisNumber" Value="0" Type="boolValue" />
                                             <SimpleProp Name="majDivisions" Value="1" Type="intValue" />
                                             <SimpleProp Name="majorDelta" Value="0" Type="doubleValue" />
-                                            <SimpleProp Name="maxScale" Value="2.06920218237152" Type="doubleValue" />
+                                            <SimpleProp Name="maxScale" Value="2.06200836706888" Type="doubleValue" />
                                             <SimpleProp Name="minDivisions" Value="10" Type="intValue" />
-                                            <SimpleProp Name="minScale" Value="-0.213744661216567" Type="doubleValue" />
+                                            <SimpleProp Name="minScale" Value="-0.213992817189608" Type="doubleValue" />
                                             <SimpleProp Name="modifier" Value="Magnitude" Type="modifierValue" />
                                             <SimpleProp Name="scaledUnit" Value="" Type="stringValue" />
                                             <SimpleProp Name="scalerMode" Value="AutoScale" Type="axisScalerModeValue" />
@@ -1568,7 +1568,7 @@
                                         <Object Class="wsRectTrace">
                                             <SimpleProp Name="savedObjectId" Value="rectTrace[*.1.11]" Type="stringValue" />
                                             <SimpleProp Name="assignDepAxis" Value="" Type="stringValue" />
-                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.000196919845455, 1.80003367326" Type="baselineToplineValue" />
+                                            <SimpleProp Name="autoCalculateBaseAndToplineValues" Value="0.000110751919053, 1.80000959581" Type="baselineToplineValue" />
                                             <SimpleProp Name="autoCalculationStatus" Value="wsVaxEvaluationResultsAvailable" Type="vaxEvaluationStatusValue" />
                                             <SimpleProp Name="axisNumber" Value="-1" Type="intValue" />
                                             <SimpleProp Name="background" Value="#ff0000" Type="colorValue" />
@@ -1596,7 +1596,7 @@
                                             <SimpleProp Name="visible" Value="1" Type="boolValue" />
                                             <SimpleProp Name="viva.trace.RvsI" Value="0" Type="boolValue" />
                                             <SimpleProp Name="viva.trace.autoReferenceLines" Value="1" Type="boolValue" />
-                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.000196919845455, 1.80003367326" Type="baselineToplineValue" />
+                                            <SimpleProp Name="viva.trace.baseAndToplineReferenceHint" Value="0.000110751919053, 1.80000959581" Type="baselineToplineValue" />
                                             <SimpleProp Name="viva.trace.baselineReference" Value="0" Type="doubleValue" />
                                             <SimpleProp Name="viva.trace.complexDisplayList" Value="Magnitude" Type="complexDisplayTypeListValue" />
                                             <SimpleProp Name="viva.trace.dToAHiVoltage" Value="5" Type="doubleValue" />
