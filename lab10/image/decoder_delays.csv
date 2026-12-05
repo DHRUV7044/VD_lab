@@ -1,0 +1,97 @@
+part,library,decoder,mode,output,stimulus_mode,ref_input,t_in_rise_ns,t_out_rise_ns,tpLH_ps,t_in_fall_ns,t_out_fall_ns,tpHL_ps,tp_avg_ps
+Part 1 (Static),lab10_decoder_static,static_nand_decoder_3x8,pre,d0,TB counter,vin1,40.00000,40.24601,246.0088,5.00000,5.35290,352.9023,299.4555
+Part 1 (Static),lab10_decoder_static,static_nand_decoder_3x8,pre,d1,TB counter,vin1,5.00000,5.18126,181.2560,10.00000,10.22556,225.5647,203.4104
+Part 1 (Static),lab10_decoder_static,static_nand_decoder_3x8,pre,d2,TB counter,vin1,10.00000,10.23563,235.6277,15.00000,15.35377,353.7720,294.6999
+Part 1 (Static),lab10_decoder_static,static_nand_decoder_3x8,pre,d3,TB counter,vin1,15.00000,15.17992,179.9179,20.00000,20.17337,173.3726,176.6453
+Part 1 (Static),lab10_decoder_static,static_nand_decoder_3x8,pre,d4,TB counter,vin1,20.00000,20.24249,242.4872,25.00000,25.35315,353.1525,297.8199
+Part 1 (Static),lab10_decoder_static,static_nand_decoder_3x8,pre,d5,TB counter,vin1,25.00000,25.18014,180.1433,30.00000,30.22556,225.5551,202.8492
+Part 1 (Static),lab10_decoder_static,static_nand_decoder_3x8,pre,d6,TB counter,vin1,30.00000,30.23604,236.0364,35.00000,35.35402,354.0219,295.0291
+Part 1 (Static),lab10_decoder_static,static_nand_decoder_3x8,pre,d7,TB counter,vin1,35.00000,35.17882,178.8177,40.00000,40.14891,148.9073,163.8625
+Part 1 (Static),lab10_decoder_static,static_nand_decoder_3x8,post,d0,TB counter,vin1,40.00000,40.32505,325.0503,5.00000,5.43642,436.4207,380.7355
+Part 1 (Static),lab10_decoder_static,static_nand_decoder_3x8,post,d1,TB counter,vin1,5.00000,5.23404,234.0447,10.00000,10.29855,298.5527,266.2987
+Part 1 (Static),lab10_decoder_static,static_nand_decoder_3x8,post,d2,TB counter,vin1,10.00000,10.30288,302.8836,15.00000,15.43542,435.4227,369.1532
+Part 1 (Static),lab10_decoder_static,static_nand_decoder_3x8,post,d3,TB counter,vin1,15.00000,15.24464,244.6436,20.00000,20.25049,250.4945,247.5691
+Part 1 (Static),lab10_decoder_static,static_nand_decoder_3x8,post,d4,TB counter,vin1,20.00000,20.30458,304.5769,25.00000,25.42163,421.6271,363.1020
+Part 1 (Static),lab10_decoder_static,static_nand_decoder_3x8,post,d5,TB counter,vin1,25.00000,25.20950,209.4979,30.00000,30.27284,272.8365,241.1672
+Part 1 (Static),lab10_decoder_static,static_nand_decoder_3x8,post,d6,TB counter,vin1,30.00000,30.28146,281.4583,35.00000,35.41181,411.8144,346.6363
+Part 1 (Static),lab10_decoder_static,static_nand_decoder_3x8,post,d7,TB counter,vin1,35.00000,35.18458,184.5807,40.00000,40.15913,159.1264,171.8535
+Part 1 (Static),lab10_decoder_static,static_nor_decoder_3x8,pre,d0,TB counter,vin1,40.00000,40.24738,247.3838,5.00000,5.20056,200.5613,223.9726
+Part 1 (Static),lab10_decoder_static,static_nor_decoder_3x8,pre,d1,TB counter,vin1,5.00000,5.34088,340.8768,10.00000,10.16087,160.8696,250.8732
+Part 1 (Static),lab10_decoder_static,static_nor_decoder_3x8,pre,d2,TB counter,vin1,10.00000,10.32279,322.7916,15.00000,15.20049,200.4894,261.6405
+Part 1 (Static),lab10_decoder_static,static_nor_decoder_3x8,pre,d3,TB counter,vin1,15.00000,15.34096,340.9561,20.00000,20.12859,128.5901,234.7731
+Part 1 (Static),lab10_decoder_static,static_nor_decoder_3x8,pre,d4,TB counter,vin1,20.00000,20.28559,285.5932,25.00000,25.20059,200.5913,243.0922
+Part 1 (Static),lab10_decoder_static,static_nor_decoder_3x8,pre,d5,TB counter,vin1,25.00000,25.34025,340.2522,30.00000,30.16082,160.8195,250.5359
+Part 1 (Static),lab10_decoder_static,static_nor_decoder_3x8,pre,d6,TB counter,vin1,30.00000,30.32187,321.8732,35.00000,35.20055,200.5485,261.2108
+Part 1 (Static),lab10_decoder_static,static_nor_decoder_3x8,pre,d7,TB counter,vin1,35.00000,35.34049,340.4913,40.00000,40.20317,203.1730,271.8321
+Part 1 (Static),lab10_decoder_static,static_nor_decoder_3x8,post,d0,TB counter,vin1,40.00000,40.31018,310.1762,5.00000,5.21731,217.3083,263.7423
+Part 1 (Static),lab10_decoder_static,static_nor_decoder_3x8,post,d1,TB counter,vin1,5.00000,5.43888,438.8772,10.00000,10.21047,210.4674,324.6723
+Part 1 (Static),lab10_decoder_static,static_nor_decoder_3x8,post,d2,TB counter,vin1,10.00000,10.39613,396.1280,15.00000,15.22071,220.7120,308.4200
+Part 1 (Static),lab10_decoder_static,static_nor_decoder_3x8,post,d3,TB counter,vin1,15.00000,15.45726,457.2570,20.00000,20.19143,191.4349,324.3459
+Part 1 (Static),lab10_decoder_static,static_nor_decoder_3x8,post,d4,TB counter,vin1,20.00000,20.35522,355.2157,25.00000,25.21214,212.1435,283.6796
+Part 1 (Static),lab10_decoder_static,static_nor_decoder_3x8,post,d5,TB counter,vin1,25.00000,25.40709,407.0922,30.00000,30.19383,193.8266,300.4594
+Part 1 (Static),lab10_decoder_static,static_nor_decoder_3x8,post,d6,TB counter,vin1,30.00000,30.36919,369.1911,35.00000,35.20364,203.6390,286.4151
+Part 1 (Static),lab10_decoder_static,static_nor_decoder_3x8,post,d7,TB counter,vin1,35.00000,35.36941,369.4114,40.00000,40.28179,281.7938,325.6026
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nand_decoder_3x8,pre,d0,TB counter,vin1,40.00000,40.18744,187.4360,5.00000,5.24286,242.8633,215.1496
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nand_decoder_3x8,pre,d1,TB counter,vin1,5.00000,5.18448,184.4777,10.00000,10.15926,159.2635,171.8706
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nand_decoder_3x8,pre,d2,TB counter,vin1,10.00000,10.18913,189.1264,15.00000,15.24290,242.9006,216.0135
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nand_decoder_3x8,pre,d3,TB counter,vin1,15.00000,15.18403,184.0336,20.00000,20.12724,127.2359,155.6348
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nand_decoder_3x8,pre,d4,TB counter,vin1,20.00000,20.18741,187.4117,25.00000,25.24288,242.8824,215.1470
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nand_decoder_3x8,pre,d5,TB counter,vin1,25.00000,25.18437,184.3656,30.00000,30.15925,159.2464,171.8060
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nand_decoder_3x8,pre,d6,TB counter,vin1,30.00000,30.18908,189.0845,35.00000,35.24294,242.9371,216.0108
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nand_decoder_3x8,pre,d7,TB counter,vin1,35.00000,35.18422,184.2183,40.00000,40.12731,127.3099,155.7641
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nand_decoder_3x8,post,d0,TB counter,vin1,40.00000,40.24263,242.6301,5.00000,5.28444,284.4442,263.5372
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nand_decoder_3x8,post,d1,TB counter,vin1,5.00000,5.22708,227.0832,10.00000,10.20221,202.2101,214.6467
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nand_decoder_3x8,post,d2,TB counter,vin1,10.00000,10.23709,237.0859,15.00000,15.27843,278.4305,257.7582
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nand_decoder_3x8,post,d3,TB counter,vin1,15.00000,15.21591,215.9093,20.00000,20.16003,160.0253,187.9673
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nand_decoder_3x8,post,d4,TB counter,vin1,20.00000,20.23268,232.6802,25.00000,25.26895,268.9454,250.8128
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nand_decoder_3x8,post,d5,TB counter,vin1,25.00000,25.22138,221.3819,30.00000,30.19743,197.4299,209.4059
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nand_decoder_3x8,post,d6,TB counter,vin1,30.00000,30.23729,237.2923,35.00000,35.28115,281.1538,259.2231
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nand_decoder_3x8,post,d7,TB counter,vin1,35.00000,35.22125,221.2509,40.00000,40.16479,164.7874,193.0191
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nor_decoder_3x8,pre,d0,TB counter,vin1,40.00050,40.21073,210.2321,5.00150,5.25557,254.0725,232.1523
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nor_decoder_3x8,pre,d1,TB counter,vin1,5.00150,5.19138,189.8807,10.00050,10.16942,168.9250,179.4029
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nor_decoder_3x8,pre,d2,TB counter,vin1,10.00050,10.22932,228.8227,15.00150,15.20291,201.4132,215.1179
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nor_decoder_3x8,pre,d3,TB counter,vin1,15.00150,15.23535,233.8535,20.00050,20.15500,154.4950,194.1742
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nor_decoder_3x8,pre,d4,TB counter,vin1,20.00050,20.20609,205.5869,25.00150,25.25539,253.8883,229.7376
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nor_decoder_3x8,pre,d5,TB counter,vin1,25.00150,25.23374,232.2381,30.00050,30.17891,178.4132,205.3257
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nor_decoder_3x8,pre,d6,TB counter,vin1,30.00050,30.22816,227.6610,35.00150,35.25543,253.9269,240.7940
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nor_decoder_3x8,pre,d7,TB counter,vin1,35.00150,35.23410,232.5970,40.00050,40.14442,143.9192,188.2581
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nor_decoder_3x8,post,d0,TB counter,vin1,40.00050,40.25101,250.5138,5.00150,5.28223,280.7292,265.6215
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nor_decoder_3x8,post,d1,TB counter,vin1,5.00150,5.27300,271.4981,10.00050,10.20730,206.8002,239.1492
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nor_decoder_3x8,post,d2,TB counter,vin1,10.00050,10.27049,269.9882,15.00150,15.27874,277.2433,273.6158
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nor_decoder_3x8,post,d3,TB counter,vin1,15.00150,15.27306,271.5557,20.00050,20.17192,171.4247,221.4902
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nor_decoder_3x8,post,d4,TB counter,vin1,20.00050,20.24728,246.7791,25.00150,25.28071,279.2067,262.9929
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nor_decoder_3x8,post,d5,TB counter,vin1,25.00150,25.26947,267.9736,30.00050,30.20667,206.1723,237.0729
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nor_decoder_3x8,post,d6,TB counter,vin1,30.00050,30.26735,266.8494,35.00150,35.27710,275.5981,271.2237
+Part 2 (Opt Static),lab10_optimized_static_decoder,static_nor_decoder_3x8,post,d7,TB counter,vin1,35.00150,35.26546,263.9551,40.00050,40.16729,166.7925,215.3738
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nand_decoder_3x8,pre,d0,vin_after_clk,vin1,4.99950,5.31152,312.0236,-,-,-,312.0236
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nand_decoder_3x8,pre,d1,vin_after_clk,vin1,14.99950,15.27548,275.9807,-,-,-,275.9807
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nand_decoder_3x8,pre,d2,vin_after_clk,vin1,24.99950,25.31127,311.7674,-,-,-,311.7674
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nand_decoder_3x8,pre,d3,vin_after_clk,vin1,34.99950,35.27561,276.1093,-,-,-,276.1093
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nand_decoder_3x8,pre,d4,vin_after_clk,vin1,44.99950,45.31116,311.6582,-,-,-,311.6582
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nand_decoder_3x8,pre,d5,vin_after_clk,vin1,54.99950,55.27551,276.0109,-,-,-,276.0109
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nand_decoder_3x8,pre,d6,vin_after_clk,vin1,64.99950,65.31124,311.7360,-,-,-,311.7360
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nand_decoder_3x8,pre,d7,vin_after_clk,vin1,74.99950,75.27535,275.8503,-,-,-,275.8503
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nand_decoder_3x8,post,d0,vin_after_clk,vin1,4.99950,5.46721,467.7079,-,-,-,467.7079
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nand_decoder_3x8,post,d1,vin_after_clk,vin1,14.99950,15.47908,479.5826,-,-,-,479.5826
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nand_decoder_3x8,post,d2,vin_after_clk,vin1,24.99950,25.49584,496.3420,-,-,-,496.3420
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nand_decoder_3x8,post,d3,vin_after_clk,vin1,34.99950,35.57439,574.8926,-,-,-,574.8926
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nand_decoder_3x8,post,d4,vin_after_clk,vin1,44.99950,45.48514,485.6380,-,-,-,485.6380
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nand_decoder_3x8,post,d5,vin_after_clk,vin1,54.99950,55.54581,546.3101,-,-,-,546.3101
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nand_decoder_3x8,post,d6,vin_after_clk,vin1,64.99950,65.45674,457.2421,-,-,-,457.2421
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nand_decoder_3x8,post,d7,vin_after_clk,vin1,74.99950,75.43468,435.1821,-,-,-,435.1821
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nor_decoder_3x8,pre,d0,vin_after_clk,vin1,-,-,-,4.99950,5.12936,129.8577,129.8577
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nor_decoder_3x8,pre,d1,vin_after_clk,vin1,-,-,-,14.99950,15.17497,175.4653,175.4653
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nor_decoder_3x8,pre,d2,vin_after_clk,vin1,-,-,-,24.99950,25.12944,129.9397,129.9397
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nor_decoder_3x8,pre,d3,vin_after_clk,vin1,-,-,-,34.99950,35.17496,175.4577,175.4577
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nor_decoder_3x8,pre,d4,vin_after_clk,vin1,-,-,-,44.99950,45.12944,129.9399,129.9399
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nor_decoder_3x8,pre,d5,vin_after_clk,vin1,-,-,-,54.99950,55.17496,175.4568,175.4568
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nor_decoder_3x8,pre,d6,vin_after_clk,vin1,-,-,-,64.99950,65.12944,129.9352,129.9352
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nor_decoder_3x8,pre,d7,vin_after_clk,vin1,-,-,-,74.99950,75.17495,175.4523,175.4523
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nor_decoder_3x8,post,d0,vin_after_clk,vin1,-,-,-,4.99950,5.15941,159.9105,159.9105
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nor_decoder_3x8,post,d1,vin_after_clk,vin1,-,-,-,14.99950,15.27984,280.3422,280.3422
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nor_decoder_3x8,post,d2,vin_after_clk,vin1,-,-,-,24.99950,25.16153,162.0266,162.0266
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nor_decoder_3x8,post,d3,vin_after_clk,vin1,-,-,-,34.99950,35.29285,293.3502,293.3502
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nor_decoder_3x8,post,d4,vin_after_clk,vin1,-,-,-,44.99950,45.15608,156.5816,156.5816
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nor_decoder_3x8,post,d5,vin_after_clk,vin1,-,-,-,54.99950,55.26770,268.1992,268.1992
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nor_decoder_3x8,post,d6,vin_after_clk,vin1,-,-,-,64.99950,65.14985,150.3463,150.3463
+Part 3 (Dynamic),lab10_decoder_dyna,dyna_nor_decoder_3x8,post,d7,vin_after_clk,vin1,-,-,-,74.99950,75.24763,248.1270,248.1270

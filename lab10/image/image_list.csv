@@ -5,22 +5,12 @@ static_nand2,lab10_decoder_static,quantus,NO,Part 1 (Static),lab10_decoder_stati
 static_nand3,lab10_decoder_static,drc,NO,Part 1 (Static),lab10_decoder_static_static_nand3_drc.png,Capture Assura DRC error viewer/summary (0 errors)
 static_nand3,lab10_decoder_static,lvs,NO,Part 1 (Static),lab10_decoder_static_static_nand3_lvs.png,Capture Assura LVS run/match report
 static_nand3,lab10_decoder_static,quantus,NO,Part 1 (Static),lab10_decoder_static_static_nand3_quantus.png,Capture Quantus RC extraction run/log summary
-static_nand_decoder_3x8,lab10_decoder_static,drc,NO,Part 1 (Static),lab10_decoder_static_static_nand_decoder_3x8_drc.png,Capture Assura DRC error viewer/summary (0 errors)
-static_nand_decoder_3x8,lab10_decoder_static,lvs,NO,Part 1 (Static),lab10_decoder_static_static_nand_decoder_3x8_lvs.png,Capture Assura LVS run/match report
-static_nand_decoder_3x8,lab10_decoder_static,quantus,NO,Part 1 (Static),lab10_decoder_static_static_nand_decoder_3x8_quantus.png,Capture Quantus RC extraction run/log summary
-static_nand_decoder_3x8_tb,lab10_decoder_static,waveform_pre,NO,Part 1 (Static),lab10_decoder_static_static_nand_decoder_3x8_tb_waveform_pre.png,Capture ViVA waveform with all 8 outputs d0..d7 and delay markers
-static_nand_decoder_3x8_tb,lab10_decoder_static,waveform_post,NO,Part 1 (Static),lab10_decoder_static_static_nand_decoder_3x8_tb_waveform_post.png,Ensure config expand.cfg points to av_extracted and mark delay
 static_nor2,lab10_decoder_static,drc,NO,Part 1 (Static),lab10_decoder_static_static_nor2_drc.png,Capture Assura DRC error viewer/summary (0 errors)
 static_nor2,lab10_decoder_static,lvs,NO,Part 1 (Static),lab10_decoder_static_static_nor2_lvs.png,Capture Assura LVS run/match report
 static_nor2,lab10_decoder_static,quantus,NO,Part 1 (Static),lab10_decoder_static_static_nor2_quantus.png,Capture Quantus RC extraction run/log summary
 static_nor3,lab10_decoder_static,drc,NO,Part 1 (Static),lab10_decoder_static_static_nor3_drc.png,Capture Assura DRC error viewer/summary (0 errors)
 static_nor3,lab10_decoder_static,lvs,NO,Part 1 (Static),lab10_decoder_static_static_nor3_lvs.png,Capture Assura LVS run/match report
 static_nor3,lab10_decoder_static,quantus,NO,Part 1 (Static),lab10_decoder_static_static_nor3_quantus.png,Capture Quantus RC extraction run/log summary
-static_nor_decoder_3x8,lab10_decoder_static,drc,NO,Part 1 (Static),lab10_decoder_static_static_nor_decoder_3x8_drc.png,Capture Assura DRC error viewer/summary
-static_nor_decoder_3x8,lab10_decoder_static,lvs,NO,Part 1 (Static),lab10_decoder_static_static_nor_decoder_3x8_lvs.png,Capture Assura LVS run/match report
-static_nor_decoder_3x8,lab10_decoder_static,quantus,NO,Part 1 (Static),lab10_decoder_static_static_nor_decoder_3x8_quantus.png,Re-run Quantus if layout updated after Nov 10 av_extracted
-static_nor_decoder_3x8_tb,lab10_decoder_static,waveform_pre,NO,Part 1 (Static),lab10_decoder_static_static_nor_decoder_3x8_tb_waveform_pre.png,Capture ViVA waveform with all 8 outputs d0..d7 and delay markers
-static_nor_decoder_3x8_tb,lab10_decoder_static,waveform_post,NO,Part 1 (Static),lab10_decoder_static_static_nor_decoder_3x8_tb_waveform_post.png,Ensure config expand.cfg points to av_extracted and mark delay
 static_inv_11.85,lab10_optimized_static_decoder,drc,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_inv_11.85_drc.png,Capture Assura DRC error viewer/summary (0 errors)
 static_inv_11.85,lab10_optimized_static_decoder,lvs,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_inv_11.85_lvs.png,Capture Assura LVS run/match report
 static_inv_11.85,lab10_optimized_static_decoder,quantus,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_inv_11.85_quantus.png,Capture Quantus RC extraction run/log summary
@@ -33,23 +23,9 @@ static_inv_5.047,lab10_optimized_static_decoder,quantus,NO,Part 2 (Opt Static),l
 static_nand3_1.592,lab10_optimized_static_decoder,drc,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand3_1.592_drc.png,Capture Assura DRC error viewer/summary (0 errors)
 static_nand3_1.592,lab10_optimized_static_decoder,lvs,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand3_1.592_lvs.png,Capture Assura LVS run/match report
 static_nand3_1.592,lab10_optimized_static_decoder,quantus,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand3_1.592_quantus.png,Capture Quantus RC extraction run/log summary
-static_nand_decoder_3x8,lab10_optimized_static_decoder,drc,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand_decoder_3x8_drc.png,Capture Assura DRC clean report
-static_nand_decoder_3x8,lab10_optimized_static_decoder,lvs,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand_decoder_3x8_lvs.png,Capture Assura LVS match report
-static_nand_decoder_3x8,lab10_optimized_static_decoder,quantus,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand_decoder_3x8_quantus.png,Capture Quantus RC extraction run/log summary
-static_nand_decoder_3x8_tb,lab10_optimized_static_decoder,waveform_pre,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand_decoder_3x8_tb_waveform_pre.png,Capture ViVA waveform with all 8 outputs d0..d7 and delay markers
-static_nand_decoder_3x8_tb,lab10_optimized_static_decoder,waveform_post,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand_decoder_3x8_tb_waveform_post.png,Bind config expand.cfg to av_extracted and mark delay
 static_nor3_4.5,lab10_optimized_static_decoder,drc,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor3_4.5_drc.png,Capture Assura DRC error viewer/summary (0 errors)
 static_nor3_4.5,lab10_optimized_static_decoder,lvs,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor3_4.5_lvs.png,Capture Assura LVS run/match report
 static_nor3_4.5,lab10_optimized_static_decoder,quantus,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor3_4.5_quantus.png,Capture Quantus RC extraction run/log summary
-static_nor_decoder_3x8,lab10_optimized_static_decoder,drc,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor_decoder_3x8_drc.png,Capture Assura DRC clean report (drc_u24ev057.err in layout_run/)
-static_nor_decoder_3x8,lab10_optimized_static_decoder,lvs,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor_decoder_3x8_lvs.png,Capture Assura LVS match report (lvs_u24ev057.cls in layout_run/)
-static_nor_decoder_3x8,lab10_optimized_static_decoder,quantus,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor_decoder_3x8_quantus.png,Capture Quantus RC extraction run/log summary (qrc.rc_extraction_u24ev057.log)
-static_nor_decoder_3x8_tb,lab10_optimized_static_decoder,waveform_pre,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor_decoder_3x8_tb_waveform_pre.png,Capture ViVA waveform with all 8 outputs d0..d7 and delay markers
-static_nor_decoder_3x8_tb,lab10_optimized_static_decoder,waveform_post,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor_decoder_3x8_tb_waveform_post.png,Bind config expand.cfg to av_extracted and mark delay
-dyna_nand_decoder_3x8_tb,lab10_decoder_dyna,waveform_pre,NO,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nand_decoder_3x8_tb_waveform_pre.png,Capture ViVA waveform showing precharge/evaluate and delay markers
-dyna_nand_decoder_3x8_tb,lab10_decoder_dyna,waveform_post,NO,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nand_decoder_3x8_tb_waveform_post.png,Capture ViVA waveform from nand_decoder_waveform_post_layout
-dyna_nor_decoder_3x8_tb,lab10_decoder_dyna,waveform_pre,NO,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nor_decoder_3x8_tb_waveform_pre.png,Capture ViVA waveform showing precharge/evaluate and delay markers
-dyna_nor_decoder_3x8_tb,lab10_decoder_dyna,waveform_post,NO,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nor_decoder_3x8_tb_waveform_post.png,Ensure config expand.cfg points to av_extracted and mark delay
 static_inv,lab10_optimized_static_decoder,schematic,YES,Ref Inv,test_images/static_inv_schematic.png,"Unit 2:1 Static Inverter schematic (Wn=400nm, Wp=800nm)"
 static_inv,lab10_optimized_static_decoder,symbol,YES,Ref Inv,test_images/static_inv_symbol.png,Unit 2:1 Static Inverter symbol
 test_inv,lab10_optimized_static_decoder,waveform_pre,YES,Ref Inv,test_images/test_inv_waveform.png,Unit 2:1 Static Inverter transient waveform with delay marked
@@ -62,9 +38,16 @@ static_nand2,lab10_decoder_static,layout,YES,Part 1 (Static),test/lab10_decoder_
 static_nand3,lab10_decoder_static,schematic,YES,Part 1 (Static),test/lab10_decoder_static_static_nand3_schematic.png,"Static NAND3 schematic (Wn=1.2um, Wp=800nm)"
 static_nand3,lab10_decoder_static,symbol,YES,Part 1 (Static),test/lab10_decoder_static_static_nand3_symbol.png,Static NAND3 symbol
 static_nand3,lab10_decoder_static,layout,YES,Part 1 (Static),test/lab10_decoder_static_static_nand3_layout.png,Static NAND3 layout
+static_nand_decoder_3x8,lab10_decoder_static,drc,YES,Part 1 (Static),lab10_decoder_static_static_nand_decoder_3x8_drc.png,Assura DRC clean (No DRC errors found)
+static_nand_decoder_3x8,lab10_decoder_static,lvs,YES,Part 1 (Static),lab10_decoder_static_static_nand_decoder_3x8_lvs.png,Assura LVS match (0 mismatches)
+static_nand_decoder_3x8,lab10_decoder_static,quantus,YES,Part 1 (Static),lab10_decoder_static_static_nand_decoder_3x8_quantus.png,Quantus QRC extraction completed (av_extracted)
 static_nand_decoder_3x8,lab10_decoder_static,schematic,YES,Part 1 (Static),test/lab10_decoder_static_static_nand_decoder_3x8_schematic.png,Unoptimized Static NAND 3-to-8 Decoder schematic
 static_nand_decoder_3x8,lab10_decoder_static,symbol,YES,Part 1 (Static),test/lab10_decoder_static_static_nand_decoder_3x8_symbol.png,Unoptimized Static NAND 3-to-8 Decoder symbol
 static_nand_decoder_3x8,lab10_decoder_static,layout,YES,Part 1 (Static),test/lab10_decoder_static_static_nand_decoder_3x8_layout.png,Unoptimized Static NAND 3-to-8 Decoder layout
+static_nand_decoder_3x8_tb,lab10_decoder_static,waveform_pre,YES,Part 1 (Static),lab10_decoder_static_static_nand_decoder_3x8_tb_waveform_pre.png,"Functionality waveform (no markers, 0..45ns)"
+static_nand_decoder_3x8_tb,lab10_decoder_static,waveform_post,YES,Part 1 (Static),lab10_decoder_static_static_nand_decoder_3x8_tb_waveform_post.png,"Functionality waveform (no markers, 0..45ns)"
+static_nand_decoder_3x8_tb,lab10_decoder_static,delay_pre,YES,Part 1 (Static),lab10_decoder_static_static_nand_decoder_3x8_tb_delay_pre.png,All 8 output delays (d0..d7) marked in one image (pre-layout)
+static_nand_decoder_3x8_tb,lab10_decoder_static,delay_post,YES,Part 1 (Static),lab10_decoder_static_static_nand_decoder_3x8_tb_delay_post.png,All 8 output delays (d0..d7) marked in one image (post-layout av_extracted)
 static_nand_decoder_3x8_tb,lab10_decoder_static,schematic,YES,Part 1 (Static),test/lab10_decoder_static_static_nand_decoder_3x8_tb_schematic.png,Unoptimized Static NAND 3-to-8 Decoder testbench schematic
 static_nor2,lab10_decoder_static,schematic,YES,Part 1 (Static),test/lab10_decoder_static_static_nor2_schematic.png,"Static NOR2 schematic (Wn=400nm, Wp=1.6um)"
 static_nor2,lab10_decoder_static,symbol,YES,Part 1 (Static),test/lab10_decoder_static_static_nor2_symbol.png,Static NOR2 symbol
@@ -72,9 +55,16 @@ static_nor2,lab10_decoder_static,layout,YES,Part 1 (Static),test/lab10_decoder_s
 static_nor3,lab10_decoder_static,schematic,YES,Part 1 (Static),test/lab10_decoder_static_static_nor3_schematic.png,"Static NOR3 schematic (Wn=400nm, Wp=2.4um)"
 static_nor3,lab10_decoder_static,symbol,YES,Part 1 (Static),test/lab10_decoder_static_static_nor3_symbol.png,Static NOR3 symbol
 static_nor3,lab10_decoder_static,layout,YES,Part 1 (Static),test/lab10_decoder_static_static_nor3_layout.png,Static NOR3 layout
+static_nor_decoder_3x8,lab10_decoder_static,drc,YES,Part 1 (Static),lab10_decoder_static_static_nor_decoder_3x8_drc.png,Assura DRC clean (No DRC errors found)
+static_nor_decoder_3x8,lab10_decoder_static,lvs,YES,Part 1 (Static),lab10_decoder_static_static_nor_decoder_3x8_lvs.png,Assura LVS match (0 mismatches)
+static_nor_decoder_3x8,lab10_decoder_static,quantus,YES,Part 1 (Static),lab10_decoder_static_static_nor_decoder_3x8_quantus.png,Quantus QRC extraction completed (av_extracted)
 static_nor_decoder_3x8,lab10_decoder_static,schematic,YES,Part 1 (Static),test/lab10_decoder_static_static_nor_decoder_3x8_schematic.png,Unoptimized Static NOR 3-to-8 Decoder schematic
 static_nor_decoder_3x8,lab10_decoder_static,symbol,YES,Part 1 (Static),test/lab10_decoder_static_static_nor_decoder_3x8_symbol.png,Unoptimized Static NOR 3-to-8 Decoder symbol
 static_nor_decoder_3x8,lab10_decoder_static,layout,YES,Part 1 (Static),test/lab10_decoder_static_static_nor_decoder_3x8_layout.png,Unoptimized Static NOR 3-to-8 Decoder layout
+static_nor_decoder_3x8_tb,lab10_decoder_static,waveform_pre,YES,Part 1 (Static),lab10_decoder_static_static_nor_decoder_3x8_tb_waveform_pre.png,"Functionality waveform (no markers, 0..45ns)"
+static_nor_decoder_3x8_tb,lab10_decoder_static,waveform_post,YES,Part 1 (Static),lab10_decoder_static_static_nor_decoder_3x8_tb_waveform_post.png,"Functionality waveform (no markers, 0..45ns)"
+static_nor_decoder_3x8_tb,lab10_decoder_static,delay_pre,YES,Part 1 (Static),lab10_decoder_static_static_nor_decoder_3x8_tb_delay_pre.png,All 8 output delays (d0..d7) marked in one image (pre-layout)
+static_nor_decoder_3x8_tb,lab10_decoder_static,delay_post,YES,Part 1 (Static),lab10_decoder_static_static_nor_decoder_3x8_tb_delay_post.png,All 8 output delays (d0..d7) marked in one image (post-layout av_extracted)
 static_nor_decoder_3x8_tb,lab10_decoder_static,schematic,YES,Part 1 (Static),test/lab10_decoder_static_static_nor_decoder_3x8_tb_schematic.png,Unoptimized Static NOR 3-to-8 Decoder testbench schematic
 static_inv,lab10_optimized_static_decoder,schematic,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_inv_schematic.png,"Unit 2:1 Static Inverter schematic (Wn=400nm, Wp=800nm)"
 static_inv,lab10_optimized_static_decoder,symbol,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_inv_symbol.png,Unit 2:1 Static Inverter symbol
@@ -90,16 +80,30 @@ static_inv_5.047,lab10_optimized_static_decoder,layout,YES,Part 2 (Opt Static),t
 static_nand3_1.592,lab10_optimized_static_decoder,schematic,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nand3_1.592_schematic.png,"LE Stage-2 NAND3 schematic (s=1.592, Wn=1.910um, Wp=1.274um)"
 static_nand3_1.592,lab10_optimized_static_decoder,symbol,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nand3_1.592_symbol.png,LE Stage-2 NAND3 symbol (s=1.592)
 static_nand3_1.592,lab10_optimized_static_decoder,layout,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nand3_1.592_layout.png,LE Stage-2 NAND3 layout (s=1.592)
+static_nand_decoder_3x8,lab10_optimized_static_decoder,drc,YES,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand_decoder_3x8_drc.png,Assura DRC clean (No DRC errors found)
+static_nand_decoder_3x8,lab10_optimized_static_decoder,lvs,YES,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand_decoder_3x8_lvs.png,Assura LVS match (0 mismatches)
+static_nand_decoder_3x8,lab10_optimized_static_decoder,quantus,YES,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand_decoder_3x8_quantus.png,Quantus QRC extraction completed (av_extracted)
 static_nand_decoder_3x8,lab10_optimized_static_decoder,schematic,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nand_decoder_3x8_schematic.png,LE-Optimized Static NAND 3-to-8 Decoder schematic
 static_nand_decoder_3x8,lab10_optimized_static_decoder,symbol,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nand_decoder_3x8_symbol.png,LE-Optimized Static NAND 3-to-8 Decoder symbol
 static_nand_decoder_3x8,lab10_optimized_static_decoder,layout,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nand_decoder_3x8_layout.png,LE-Optimized Static NAND 3-to-8 Decoder layout
+static_nand_decoder_3x8_tb,lab10_optimized_static_decoder,waveform_pre,YES,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand_decoder_3x8_tb_waveform_pre.png,"Functionality waveform (no markers, 0..45ns)"
+static_nand_decoder_3x8_tb,lab10_optimized_static_decoder,waveform_post,YES,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand_decoder_3x8_tb_waveform_post.png,"Functionality waveform (no markers, 0..45ns)"
+static_nand_decoder_3x8_tb,lab10_optimized_static_decoder,delay_pre,YES,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand_decoder_3x8_tb_delay_pre.png,All 8 output delays (d0..d7) marked in one image (pre-layout)
+static_nand_decoder_3x8_tb,lab10_optimized_static_decoder,delay_post,YES,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand_decoder_3x8_tb_delay_post.png,All 8 output delays (d0..d7) marked in one image (post-layout av_extracted)
 static_nand_decoder_3x8_tb,lab10_optimized_static_decoder,schematic,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nand_decoder_3x8_tb_schematic.png,LE-Optimized Static NAND 3-to-8 Decoder testbench schematic
 static_nor3_4.5,lab10_optimized_static_decoder,schematic,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nor3_4.5_schematic.png,"LE Stage-3 NOR3 schematic (s=4.5, Wn=1.8um, Wp=10.8um)"
 static_nor3_4.5,lab10_optimized_static_decoder,symbol,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nor3_4.5_symbol.png,LE Stage-3 NOR3 symbol (s=4.5)
 static_nor3_4.5,lab10_optimized_static_decoder,layout,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nor3_4.5_layout.png,LE Stage-3 NOR3 layout (s=4.5)
+static_nor_decoder_3x8,lab10_optimized_static_decoder,drc,YES,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor_decoder_3x8_drc.png,Assura DRC clean (No DRC errors found)
+static_nor_decoder_3x8,lab10_optimized_static_decoder,lvs,YES,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor_decoder_3x8_lvs.png,Assura LVS match (0 mismatches)
+static_nor_decoder_3x8,lab10_optimized_static_decoder,quantus,YES,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor_decoder_3x8_quantus.png,Quantus QRC extraction completed (av_extracted)
 static_nor_decoder_3x8,lab10_optimized_static_decoder,schematic,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nor_decoder_3x8_schematic.png,LE-Optimized Static NOR 3-to-8 Decoder schematic
 static_nor_decoder_3x8,lab10_optimized_static_decoder,symbol,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nor_decoder_3x8_symbol.png,LE-Optimized Static NOR 3-to-8 Decoder symbol
 static_nor_decoder_3x8,lab10_optimized_static_decoder,layout,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nor_decoder_3x8_layout.png,LE-Optimized Static NOR 3-to-8 Decoder layout
+static_nor_decoder_3x8_tb,lab10_optimized_static_decoder,waveform_pre,YES,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor_decoder_3x8_tb_waveform_pre.png,"Functionality waveform (no markers, 0..45ns)"
+static_nor_decoder_3x8_tb,lab10_optimized_static_decoder,waveform_post,YES,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor_decoder_3x8_tb_waveform_post.png,"Functionality waveform (no markers, 0..45ns)"
+static_nor_decoder_3x8_tb,lab10_optimized_static_decoder,delay_pre,YES,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor_decoder_3x8_tb_delay_pre.png,All 8 output delays (d0..d7) marked in one image (pre-layout)
+static_nor_decoder_3x8_tb,lab10_optimized_static_decoder,delay_post,YES,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor_decoder_3x8_tb_delay_post.png,All 8 output delays (d0..d7) marked in one image (post-layout av_extracted)
 static_nor_decoder_3x8_tb,lab10_optimized_static_decoder,schematic,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nor_decoder_3x8_tb_schematic.png,LE-Optimized Static NOR 3-to-8 Decoder testbench schematic
 dyna_nand_decoder_3x8,lab10_decoder_dyna,drc,YES,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nand_decoder_3x8_drc.png,Assura DRC clean (No DRC errors found)
 dyna_nand_decoder_3x8,lab10_decoder_dyna,lvs,YES,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nand_decoder_3x8_lvs.png,Assura LVS match (0 mismatches)
@@ -107,6 +111,10 @@ dyna_nand_decoder_3x8,lab10_decoder_dyna,quantus,YES,Part 3 (Dynamic),lab10_deco
 dyna_nand_decoder_3x8,lab10_decoder_dyna,schematic,YES,Part 3 (Dynamic),test/lab10_decoder_dyna_dyna_nand_decoder_3x8_schematic.png,Dynamic NAND 3-to-8 Decoder schematic (400nm MOS + 2:1 static inv)
 dyna_nand_decoder_3x8,lab10_decoder_dyna,symbol,YES,Part 3 (Dynamic),test/lab10_decoder_dyna_dyna_nand_decoder_3x8_symbol.png,Dynamic NAND 3-to-8 Decoder symbol
 dyna_nand_decoder_3x8,lab10_decoder_dyna,layout,YES,Part 3 (Dynamic),test/lab10_decoder_dyna_dyna_nand_decoder_3x8_layout.png,Dynamic NAND 3-to-8 Decoder layout
+dyna_nand_decoder_3x8_tb,lab10_decoder_dyna,waveform_pre,YES,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nand_decoder_3x8_tb_waveform_pre.png,"Functionality waveform (no markers, original TB stimulus 0..40ns, s=16 load)"
+dyna_nand_decoder_3x8_tb,lab10_decoder_dyna,waveform_post,YES,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nand_decoder_3x8_tb_waveform_post.png,"Functionality waveform (no markers, original TB stimulus 0..40ns, s=16 load)"
+dyna_nand_decoder_3x8_tb,lab10_decoder_dyna,delay_pre,YES,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nand_decoder_3x8_tb_delay_pre.png,All 8 output delays (d0..d7) marked in one image (pre-layout); vin transitions 2ns after clk=1.8V (clk not triggering input)
+dyna_nand_decoder_3x8_tb,lab10_decoder_dyna,delay_post,YES,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nand_decoder_3x8_tb_delay_post.png,All 8 output delays (d0..d7) marked in one image (post-layout av_extracted); vin transitions 2ns after clk=1.8V (clk not triggering input)
 dyna_nand_decoder_3x8_tb,lab10_decoder_dyna,schematic,YES,Part 3 (Dynamic),test/lab10_decoder_dyna_dyna_nand_decoder_3x8_tb_schematic.png,Dynamic NAND 3-to-8 Decoder testbench schematic
 dyna_nor_decoder_3x8,lab10_decoder_dyna,drc,YES,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nor_decoder_3x8_drc.png,Assura DRC clean (No DRC errors found)
 dyna_nor_decoder_3x8,lab10_decoder_dyna,lvs,YES,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nor_decoder_3x8_lvs.png,Assura LVS match (0 mismatches)
@@ -114,4 +122,8 @@ dyna_nor_decoder_3x8,lab10_decoder_dyna,quantus,YES,Part 3 (Dynamic),lab10_decod
 dyna_nor_decoder_3x8,lab10_decoder_dyna,schematic,YES,Part 3 (Dynamic),test/lab10_decoder_dyna_dyna_nor_decoder_3x8_schematic.png,"Dynamic NOR 3-to-8 Decoder schematic (400nm MOS, 1.2um eval NMOS, 2:1 static inv)"
 dyna_nor_decoder_3x8,lab10_decoder_dyna,symbol,YES,Part 3 (Dynamic),test/lab10_decoder_dyna_dyna_nor_decoder_3x8_symbol.png,Dynamic NOR 3-to-8 Decoder symbol
 dyna_nor_decoder_3x8,lab10_decoder_dyna,layout,YES,Part 3 (Dynamic),test/lab10_decoder_dyna_dyna_nor_decoder_3x8_layout.png,Dynamic NOR 3-to-8 Decoder layout
+dyna_nor_decoder_3x8_tb,lab10_decoder_dyna,waveform_pre,YES,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nor_decoder_3x8_tb_waveform_pre.png,"Functionality waveform (no markers, original TB stimulus 0..40ns, s=16 load)"
+dyna_nor_decoder_3x8_tb,lab10_decoder_dyna,waveform_post,YES,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nor_decoder_3x8_tb_waveform_post.png,"Functionality waveform (no markers, original TB stimulus 0..40ns, s=16 load)"
+dyna_nor_decoder_3x8_tb,lab10_decoder_dyna,delay_pre,YES,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nor_decoder_3x8_tb_delay_pre.png,All 8 output delays (d0..d7) marked in one image (pre-layout); vin transitions 2ns after clk=1.8V (clk not triggering input)
+dyna_nor_decoder_3x8_tb,lab10_decoder_dyna,delay_post,YES,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nor_decoder_3x8_tb_delay_post.png,All 8 output delays (d0..d7) marked in one image (post-layout av_extracted); vin transitions 2ns after clk=1.8V (clk not triggering input)
 dyna_nor_decoder_3x8_tb,lab10_decoder_dyna,schematic,YES,Part 3 (Dynamic),test/lab10_decoder_dyna_dyna_nor_decoder_3x8_tb_schematic.png,Dynamic NOR 3-to-8 Decoder testbench schematic
