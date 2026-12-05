@@ -46,20 +46,14 @@ static_nor_decoder_3x8,lab10_optimized_static_decoder,lvs,NO,Part 2 (Opt Static)
 static_nor_decoder_3x8,lab10_optimized_static_decoder,quantus_run,NO,Part 2 (Opt Static),p2_opt_nor_dec_quantus.png,Capture Quantus RC extraction run/log summary (qrc.rc_extraction_u24ev057.log)
 static_nor_decoder_3x8_tb,lab10_optimized_static_decoder,waveform_pre,NO,Part 2 (Opt Static),p2_opt_nor_dec_pre_wave.png,Capture ViVA waveform with all 8 outputs d0..d7 and delay markers
 static_nor_decoder_3x8_tb,lab10_optimized_static_decoder,waveform_post,NO,Part 2 (Opt Static),p2_opt_nor_dec_post_wave.png,Bind config expand.cfg to av_extracted and mark delay
-dyna_nand_decoder_3x8,lab10_decoder_dyna,drc,NO,Part 3 (Dynamic),p3_dyna_nand_dec_drc.png,Capture Assura DRC clean report
-dyna_nand_decoder_3x8,lab10_decoder_dyna,lvs,NO,Part 3 (Dynamic),p3_dyna_nand_dec_lvs.png,Capture Assura LVS match report
-dyna_nand_decoder_3x8,lab10_decoder_dyna,quantus_run,NO,Part 3 (Dynamic),p3_dyna_nand_dec_quantus.png,Capture Quantus RC extraction run/log summary
 dyna_nand_decoder_3x8_tb,lab10_decoder_dyna,waveform_pre,NO,Part 3 (Dynamic),p3_dyna_nand_dec_pre_wave.png,Capture ViVA waveform showing precharge/evaluate and delay markers
 dyna_nand_decoder_3x8_tb,lab10_decoder_dyna,waveform_post,NO,Part 3 (Dynamic),p3_dyna_nand_dec_post_wave.png,Capture ViVA waveform from nand_decoder_waveform_post_layout
-dyna_nor_decoder_3x8,lab10_decoder_dyna,drc,NO,Part 3 (Dynamic),p3_dyna_nor_dec_drc.png,Capture Assura DRC clean report
-dyna_nor_decoder_3x8,lab10_decoder_dyna,lvs,NO,Part 3 (Dynamic),p3_dyna_nor_dec_lvs.png,Capture Assura LVS match report
-dyna_nor_decoder_3x8,lab10_decoder_dyna,quantus_run,NO,Part 3 (Dynamic),p3_dyna_nor_dec_quantus.png,Capture Quantus RC extraction run/log summary
 dyna_nor_decoder_3x8_tb,lab10_decoder_dyna,waveform_pre,NO,Part 3 (Dynamic),p3_dyna_nor_dec_pre_wave.png,Capture ViVA waveform showing precharge/evaluate and delay markers
 dyna_nor_decoder_3x8_tb,lab10_decoder_dyna,waveform_post,NO,Part 3 (Dynamic),p3_dyna_nor_dec_post_wave.png,Ensure config expand.cfg points to av_extracted and mark delay
 static_inv,lab10_optimized_static_decoder,schematic,YES,Ref Inv,test_images/static_inv_schematic.png,"Unit 2:1 Static Inverter schematic (Wn=400nm, Wp=800nm)"
 static_inv,lab10_optimized_static_decoder,symbol,YES,Ref Inv,test_images/static_inv_symbol.png,Unit 2:1 Static Inverter symbol
-test_inv,lab10_optimized_static_decoder,schematic,YES,Ref Inv,test_images/test_inv_schematic.png,Unit 2:1 Static Inverter delay testbench schematic
 test_inv,lab10_optimized_static_decoder,waveform_pre,YES,Ref Inv,test_images/test_inv_waveform.png,Unit 2:1 Static Inverter transient waveform with delay marked
+test_inv,lab10_optimized_static_decoder,schematic,YES,Ref Inv,test_images/test_inv_schematic.png,Unit 2:1 Static Inverter delay testbench schematic
 static_inv,lab10_decoder_static,schematic,YES,Part 1 (Static),test/lab10_decoder_static_static_inv_schematic.png,"Static 1:2 Inverter schematic (Wn=400nm, Wp=800nm)"
 static_inv,lab10_decoder_static,symbol,YES,Part 1 (Static),test/lab10_decoder_static_static_inv_symbol.png,Static 1:2 Inverter symbol
 static_nand2,lab10_decoder_static,schematic,YES,Part 1 (Static),test/lab10_decoder_static_static_nand2_schematic.png,"Static NAND2 schematic (Wn=800nm, Wp=800nm)"
@@ -68,49 +62,55 @@ static_nand2,lab10_decoder_static,layout,YES,Part 1 (Static),test/lab10_decoder_
 static_nand3,lab10_decoder_static,schematic,YES,Part 1 (Static),test/lab10_decoder_static_static_nand3_schematic.png,"Static NAND3 schematic (Wn=1.2um, Wp=800nm)"
 static_nand3,lab10_decoder_static,symbol,YES,Part 1 (Static),test/lab10_decoder_static_static_nand3_symbol.png,Static NAND3 symbol
 static_nand3,lab10_decoder_static,layout,YES,Part 1 (Static),test/lab10_decoder_static_static_nand3_layout.png,Static NAND3 layout
+static_nand_decoder_3x8,lab10_decoder_static,schematic,YES,Part 1 (Static),test/lab10_decoder_static_static_nand_decoder_3x8_schematic.png,Unoptimized Static NAND 3-to-8 Decoder schematic
+static_nand_decoder_3x8,lab10_decoder_static,symbol,YES,Part 1 (Static),test/lab10_decoder_static_static_nand_decoder_3x8_symbol.png,Unoptimized Static NAND 3-to-8 Decoder symbol
+static_nand_decoder_3x8,lab10_decoder_static,layout,YES,Part 1 (Static),test/lab10_decoder_static_static_nand_decoder_3x8_layout.png,Unoptimized Static NAND 3-to-8 Decoder layout
+static_nand_decoder_3x8_tb,lab10_decoder_static,schematic,YES,Part 1 (Static),test/lab10_decoder_static_static_nand_decoder_3x8_tb_schematic.png,Unoptimized Static NAND 3-to-8 Decoder testbench schematic
 static_nor2,lab10_decoder_static,schematic,YES,Part 1 (Static),test/lab10_decoder_static_static_nor2_schematic.png,"Static NOR2 schematic (Wn=400nm, Wp=1.6um)"
 static_nor2,lab10_decoder_static,symbol,YES,Part 1 (Static),test/lab10_decoder_static_static_nor2_symbol.png,Static NOR2 symbol
 static_nor2,lab10_decoder_static,layout,YES,Part 1 (Static),test/lab10_decoder_static_static_nor2_layout.png,Static NOR2 layout
 static_nor3,lab10_decoder_static,schematic,YES,Part 1 (Static),test/lab10_decoder_static_static_nor3_schematic.png,"Static NOR3 schematic (Wn=400nm, Wp=2.4um)"
 static_nor3,lab10_decoder_static,symbol,YES,Part 1 (Static),test/lab10_decoder_static_static_nor3_symbol.png,Static NOR3 symbol
 static_nor3,lab10_decoder_static,layout,YES,Part 1 (Static),test/lab10_decoder_static_static_nor3_layout.png,Static NOR3 layout
-static_nand_decoder_3x8,lab10_decoder_static,schematic,YES,Part 1 (Static),test/lab10_decoder_static_static_nand_decoder_3x8_schematic.png,Unoptimized Static NAND 3-to-8 Decoder schematic
-static_nand_decoder_3x8,lab10_decoder_static,symbol,YES,Part 1 (Static),test/lab10_decoder_static_static_nand_decoder_3x8_symbol.png,Unoptimized Static NAND 3-to-8 Decoder symbol
-static_nand_decoder_3x8,lab10_decoder_static,layout,YES,Part 1 (Static),test/lab10_decoder_static_static_nand_decoder_3x8_layout.png,Unoptimized Static NAND 3-to-8 Decoder layout
-static_nand_decoder_3x8_tb,lab10_decoder_static,schematic,YES,Part 1 (Static),test/lab10_decoder_static_static_nand_decoder_3x8_tb_schematic.png,Unoptimized Static NAND 3-to-8 Decoder testbench schematic
 static_nor_decoder_3x8,lab10_decoder_static,schematic,YES,Part 1 (Static),test/lab10_decoder_static_static_nor_decoder_3x8_schematic.png,Unoptimized Static NOR 3-to-8 Decoder schematic
 static_nor_decoder_3x8,lab10_decoder_static,symbol,YES,Part 1 (Static),test/lab10_decoder_static_static_nor_decoder_3x8_symbol.png,Unoptimized Static NOR 3-to-8 Decoder symbol
 static_nor_decoder_3x8,lab10_decoder_static,layout,YES,Part 1 (Static),test/lab10_decoder_static_static_nor_decoder_3x8_layout.png,Unoptimized Static NOR 3-to-8 Decoder layout
 static_nor_decoder_3x8_tb,lab10_decoder_static,schematic,YES,Part 1 (Static),test/lab10_decoder_static_static_nor_decoder_3x8_tb_schematic.png,Unoptimized Static NOR 3-to-8 Decoder testbench schematic
 static_inv,lab10_optimized_static_decoder,schematic,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_inv_schematic.png,"Unit 2:1 Static Inverter schematic (Wn=400nm, Wp=800nm)"
 static_inv,lab10_optimized_static_decoder,symbol,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_inv_symbol.png,Unit 2:1 Static Inverter symbol
+static_inv_11.85,lab10_optimized_static_decoder,schematic,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_inv_11.85_schematic.png,"LE Stage-2 Buffer Inverter schematic (s=11.85, Wn=4.74um, Wp=9.48um)"
+static_inv_11.85,lab10_optimized_static_decoder,symbol,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_inv_11.85_symbol.png,LE Stage-2 Buffer Inverter symbol (s=11.85)
+static_inv_11.85,lab10_optimized_static_decoder,layout,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_inv_11.85_layout.png,LE Stage-2 Buffer Inverter layout (s=11.85)
 static_inv_3.33,lab10_optimized_static_decoder,schematic,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_inv_3.33_schematic.png,"LE Stage-1 Inverter schematic (s=3.33, Wn=1.332um, Wp=2.664um)"
 static_inv_3.33,lab10_optimized_static_decoder,symbol,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_inv_3.33_symbol.png,LE Stage-1 Inverter symbol (s=3.33)
 static_inv_3.33,lab10_optimized_static_decoder,layout,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_inv_3.33_layout.png,LE Stage-1 Inverter layout (s=3.33)
 static_inv_5.047,lab10_optimized_static_decoder,schematic,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_inv_5.047_schematic.png,"LE Stage-3 Output Inverter schematic (s=5.047, Wn=2.019um, Wp=4.038um)"
 static_inv_5.047,lab10_optimized_static_decoder,symbol,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_inv_5.047_symbol.png,LE Stage-3 Output Inverter symbol (s=5.047)
 static_inv_5.047,lab10_optimized_static_decoder,layout,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_inv_5.047_layout.png,LE Stage-3 Output Inverter layout (s=5.047)
-static_inv_11.85,lab10_optimized_static_decoder,schematic,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_inv_11.85_schematic.png,"LE Stage-2 Buffer Inverter schematic (s=11.85, Wn=4.74um, Wp=9.48um)"
-static_inv_11.85,lab10_optimized_static_decoder,symbol,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_inv_11.85_symbol.png,LE Stage-2 Buffer Inverter symbol (s=11.85)
-static_inv_11.85,lab10_optimized_static_decoder,layout,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_inv_11.85_layout.png,LE Stage-2 Buffer Inverter layout (s=11.85)
 static_nand3_1.592,lab10_optimized_static_decoder,schematic,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nand3_1.592_schematic.png,"LE Stage-2 NAND3 schematic (s=1.592, Wn=1.910um, Wp=1.274um)"
 static_nand3_1.592,lab10_optimized_static_decoder,symbol,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nand3_1.592_symbol.png,LE Stage-2 NAND3 symbol (s=1.592)
 static_nand3_1.592,lab10_optimized_static_decoder,layout,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nand3_1.592_layout.png,LE Stage-2 NAND3 layout (s=1.592)
-static_nor3_4.5,lab10_optimized_static_decoder,schematic,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nor3_4.5_schematic.png,"LE Stage-3 NOR3 schematic (s=4.5, Wn=1.8um, Wp=10.8um)"
-static_nor3_4.5,lab10_optimized_static_decoder,symbol,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nor3_4.5_symbol.png,LE Stage-3 NOR3 symbol (s=4.5)
-static_nor3_4.5,lab10_optimized_static_decoder,layout,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nor3_4.5_layout.png,LE Stage-3 NOR3 layout (s=4.5)
 static_nand_decoder_3x8,lab10_optimized_static_decoder,schematic,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nand_decoder_3x8_schematic.png,LE-Optimized Static NAND 3-to-8 Decoder schematic
 static_nand_decoder_3x8,lab10_optimized_static_decoder,symbol,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nand_decoder_3x8_symbol.png,LE-Optimized Static NAND 3-to-8 Decoder symbol
 static_nand_decoder_3x8,lab10_optimized_static_decoder,layout,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nand_decoder_3x8_layout.png,LE-Optimized Static NAND 3-to-8 Decoder layout
 static_nand_decoder_3x8_tb,lab10_optimized_static_decoder,schematic,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nand_decoder_3x8_tb_schematic.png,LE-Optimized Static NAND 3-to-8 Decoder testbench schematic
+static_nor3_4.5,lab10_optimized_static_decoder,schematic,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nor3_4.5_schematic.png,"LE Stage-3 NOR3 schematic (s=4.5, Wn=1.8um, Wp=10.8um)"
+static_nor3_4.5,lab10_optimized_static_decoder,symbol,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nor3_4.5_symbol.png,LE Stage-3 NOR3 symbol (s=4.5)
+static_nor3_4.5,lab10_optimized_static_decoder,layout,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nor3_4.5_layout.png,LE Stage-3 NOR3 layout (s=4.5)
 static_nor_decoder_3x8,lab10_optimized_static_decoder,schematic,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nor_decoder_3x8_schematic.png,LE-Optimized Static NOR 3-to-8 Decoder schematic
 static_nor_decoder_3x8,lab10_optimized_static_decoder,symbol,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nor_decoder_3x8_symbol.png,LE-Optimized Static NOR 3-to-8 Decoder symbol
 static_nor_decoder_3x8,lab10_optimized_static_decoder,layout,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nor_decoder_3x8_layout.png,LE-Optimized Static NOR 3-to-8 Decoder layout
 static_nor_decoder_3x8_tb,lab10_optimized_static_decoder,schematic,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nor_decoder_3x8_tb_schematic.png,LE-Optimized Static NOR 3-to-8 Decoder testbench schematic
+dyna_nand_decoder_3x8,lab10_decoder_dyna,drc,YES,Part 3 (Dynamic),p3_dyna_nand_dec_drc.png,Assura DRC clean (No DRC errors found)
+dyna_nand_decoder_3x8,lab10_decoder_dyna,lvs,YES,Part 3 (Dynamic),p3_dyna_nand_dec_lvs.png,Assura LVS match (0 mismatches)
+dyna_nand_decoder_3x8,lab10_decoder_dyna,quantus_run,YES,Part 3 (Dynamic),p3_dyna_nand_dec_quantus.png,Quantus QRC extraction completed (av_extracted)
 dyna_nand_decoder_3x8,lab10_decoder_dyna,schematic,YES,Part 3 (Dynamic),test/lab10_decoder_dyna_dyna_nand_decoder_3x8_schematic.png,Dynamic NAND 3-to-8 Decoder schematic (400nm MOS + 2:1 static inv)
 dyna_nand_decoder_3x8,lab10_decoder_dyna,symbol,YES,Part 3 (Dynamic),test/lab10_decoder_dyna_dyna_nand_decoder_3x8_symbol.png,Dynamic NAND 3-to-8 Decoder symbol
 dyna_nand_decoder_3x8,lab10_decoder_dyna,layout,YES,Part 3 (Dynamic),test/lab10_decoder_dyna_dyna_nand_decoder_3x8_layout.png,Dynamic NAND 3-to-8 Decoder layout
 dyna_nand_decoder_3x8_tb,lab10_decoder_dyna,schematic,YES,Part 3 (Dynamic),test/lab10_decoder_dyna_dyna_nand_decoder_3x8_tb_schematic.png,Dynamic NAND 3-to-8 Decoder testbench schematic
+dyna_nor_decoder_3x8,lab10_decoder_dyna,drc,YES,Part 3 (Dynamic),p3_dyna_nor_dec_drc.png,Assura DRC clean (No DRC errors found)
+dyna_nor_decoder_3x8,lab10_decoder_dyna,lvs,YES,Part 3 (Dynamic),p3_dyna_nor_dec_lvs.png,Assura LVS match (0 mismatches)
+dyna_nor_decoder_3x8,lab10_decoder_dyna,quantus_run,YES,Part 3 (Dynamic),p3_dyna_nor_dec_quantus.png,Quantus QRC extraction completed (av_extracted)
 dyna_nor_decoder_3x8,lab10_decoder_dyna,schematic,YES,Part 3 (Dynamic),test/lab10_decoder_dyna_dyna_nor_decoder_3x8_schematic.png,"Dynamic NOR 3-to-8 Decoder schematic (400nm MOS, 1.2um eval NMOS, 2:1 static inv)"
 dyna_nor_decoder_3x8,lab10_decoder_dyna,symbol,YES,Part 3 (Dynamic),test/lab10_decoder_dyna_dyna_nor_decoder_3x8_symbol.png,Dynamic NOR 3-to-8 Decoder symbol
 dyna_nor_decoder_3x8,lab10_decoder_dyna,layout,YES,Part 3 (Dynamic),test/lab10_decoder_dyna_dyna_nor_decoder_3x8_layout.png,Dynamic NOR 3-to-8 Decoder layout
