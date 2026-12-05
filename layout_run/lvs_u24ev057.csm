@@ -1,8 +1,6 @@
-Schematic                                                      | Layout                                                      | Status
----------------------------------------------------------------------------------------------------------------------------------------
-static_inv_11.85 schematic lab10_optimized_static_decoder      | static_inv_11.85 layout lab10_optimized_static_decoder      | matched
-static_nor3_4.5 schematic lab10_optimized_static_decoder       | static_nor3_4.5 layout lab10_optimized_static_decoder       | matched
-static_inv_3.33 schematic lab10_optimized_static_decoder       | static_inv_3.33 layout lab10_optimized_static_decoder       | matched
-static_nor_decoder_3x8 schematic lab10_optimized_static_decoder| static_nor_decoder_3x8 layout lab10_optimized_static_decoder| matched
+Schematic                                        | Layout                                        | Status
+-----------------------------------------------------------------------------------------------------------
+static_inv schematic lab10_decoder_dyna          | static_inv layout lab10_decoder_dyna          | matched
+dyna_nor_decoder_3x8 schematic lab10_decoder_dyna| dyna_nor_decoder_3x8 layout lab10_decoder_dyna| matched
 
 Schematic and Layout Match

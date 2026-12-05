@@ -1,4 +1,4 @@
    Total floating nets =  0
-     Total signal nets =  44
-         Total LVS net = 44
+     Total signal nets =  18
+         Total LVS net = 18
 
