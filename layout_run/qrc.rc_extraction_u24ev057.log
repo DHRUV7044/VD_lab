@@ -13,7 +13,7 @@ specified, it is automatically set to the input directory.
 INFO (LBRCXU-108): Starting
 
  /tools/cadence/ASSURA41/tools.lnx86/assura/bin/rcxToDfII /home/u24ev057/VD_lab/layout_run/rc_extraction_u24ev057/__qrc.rcx_cmd -t -f /home/u24ev057/VD_lab/layout_run/rc_extraction_u24ev057/extview.tmp -w /home/u24ev057/VD_lab/layout_run/rc_extraction_u24ev057 -cdslib /home/u24ev057/cds.lib
-Virtuoso Framework License (111) was checked out successfully. Total checkout time was 1.25s.
+Virtuoso Framework License (111) was checked out successfully. Total checkout time was 4.02s.
 *WARNING* envSetVal: Can't set the value of variable 'copyGroupArrayLockXY',
 	in tool[.partition] 'layout' - it has not been registered.
 *WARNING* envSetVal: Can't set the value of variable 'copyCreateGroupArray',
@@ -25,7 +25,7 @@ Virtuoso Framework License (111) was checked out successfully. Total checkout ti
 @(#)$CDS: rcxToDfII_64 version av4.1:Production:dfII20.1-64b:ICADVM20.1-64b.500.25 11/04/2022 00:37 (sjfhw885) $
 sub-version 4.1_USR6_EHF13, integ signature 2022-11-04-0002
 
-run on vlsilab-client43.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/rcxToDfII on Sat Dec  5 18:21:01 2026
+run on vlsilab-client43.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/rcxToDfII on Sat Dec  5 19:24:35 2026
 
 
 Loading tech rule set file : /tools/cadence/FOUNDRY/analog/180nm/pv/assura/techRuleSets
@@ -55,7 +55,7 @@ INFO (LBRCXU-108): Starting
  /tools/cadence/ASSURA41/tools.lnx86/assura/bin/avRCXxref /home/u24ev057/VD_lab/layout_run/rc_extraction_u24ev057/__qrc.rcx_cmd -useRunName
 @(#)$CDS: avRCXxref_64 version av4.1:Production:dfII20.1-64b:ICADVM20.1-64b.500.25 11/04/2022 00:28 (sjfhw885) $
 sub-version 4.1_USR6_EHF13, integ signature 2022-11-04-0002
-run on vlsilab-client43.eced.svnit.ac.in at Sat Dec  5 18:21:02 2026
+run on vlsilab-client43.eced.svnit.ac.in at Sat Dec  5 19:24:36 2026
 Reading rsf
 INFO (LBRCXU-114): Finished /tools/cadence/ASSURA41/tools.lnx86/assura/bin/avRCXxref
 
@@ -106,7 +106,7 @@ WARNING (RCXSPIC-221204): Re-run capgen -S_rcxfs_off will make it current.
 
 WARNING (RCXSPIC-221205): RCX is now running in compatibility mode.
 
-rcxspice took  0.10 user, 0.19 sys, 0.00 elapsed, 11900.0 kbytes
+rcxspice took  0.10 user, 0.18 sys, 0.00 elapsed, 11844.0 kbytes
 
 Successfully created RCX script '/home/u24ev057/VD_lab/layout_run/rc_extraction_u24ev057/rcx.sh'
 WARNING (LBRCXM-617): Unable to obtain 1 license(s) of QTS100 21.20
@@ -275,12 +275,12 @@ vdbToRcx /home/u24ev057/VD_lab/layout_run lvs_u24ev057 -unit meters -- -V1 -H \
 Opening LVS data for lvs_u24ev057 in /home/u24ev057/VD_lab/layout_run
 Open time is 0.0 sec.
 Build pins/attributes took 0.0 sec.
-Processing Metal1_pintext                       18 shapes 0.0 sec.
-create satfile took  0.01 user, 0.00 sys, 0.00 elapsed, 130616.0 kbytes
-write edge Metal1_pintext took  0.00 user, 0.00 sys, 0.00 elapsed, 130616.0 kbytes
+Processing Metal1_pintext                       24 shapes 0.0 sec.
+create satfile took  0.02 user, 0.01 sys, 0.00 elapsed, 130424.0 kbytes
+write edge Metal1_pintext took  0.00 user, 0.00 sys, 0.00 elapsed, 130424.0 kbytes
 Building net map file.		0.0 sec.
-create netmap file took 0.00 user, 0.00 sys, 0.00 elapsed, 130616.0 kbytes
-create net file took 0.00 user, 0.00 sys, 0.00 elapsed, 130616.0 kbytes
+create netmap file took 0.00 user, 0.00 sys, 0.00 elapsed, 130424.0 kbytes
+create net file took 0.00 user, 0.00 sys, 0.00 elapsed, 130424.0 kbytes
 WARNING (LBCLV-5663): No bipolar models provided. Can't create bipolar files
 
 WARNING (LBCLV-5660): No resistor models provided. Can't create resistor files
@@ -292,54 +292,54 @@ WARNING (LBCLV-5657): No diode models provided. Can't create diode files
 WARNING (LBCLV-5706): no generic models in rule file
 
 Device creation took 0.0 sec
-Processing PSDcont                              31 shapes 0.0 sec.
-write edge PSDcont took  0.00 user, 0.00 sys, 0.00 elapsed, 131248.0 kbytes
-Processing Via2NoCapInd                         62 shapes 0.0 sec.
-write edge Via2NoCapInd took  0.00 user, 0.00 sys, 0.00 elapsed, 131248.0 kbytes
-Processing NSDcont                              48 shapes 0.0 sec.
-write edge NSDcont took  0.00 user, 0.00 sys, 0.00 elapsed, 131512.0 kbytes
-Processing POLYcont                             26 shapes 0.0 sec.
-write edge POLYcont took  0.00 user, 0.00 sys, 0.00 elapsed, 131512.0 kbytes
-Processing Via1                                 73 shapes 0.0 sec.
-write edge Via1 took  0.00 user, 0.00 sys, 0.00 elapsed, 131776.0 kbytes
-Processing Via3                                 51 shapes 0.0 sec.
-write edge Via3 took  0.00 user, 0.00 sys, 0.00 elapsed, 131776.0 kbytes
-Processing Via4                                 45 shapes 0.0 sec.
-write edge Via4 took  0.00 user, 0.00 sys, 0.00 elapsed, 132040.0 kbytes
-Processing Via5                                 23 shapes 0.0 sec.
-write edge Via5 took  0.00 user, 0.00 sys, 0.00 elapsed, 132304.0 kbytes
-write edge PMOS_MOS_27 took  0.00 user, 0.00 sys, 0.00 elapsed, 132304.0 kbytes
-write edge NMOS_MOS_21 took  0.00 user, 0.00 sys, 0.00 elapsed, 132568.0 kbytes
-Processing PMOS_MOS_27                           9 shapes 0.0 sec.
-Processing NMOS_MOS_21                          26 shapes 0.0 sec.
-Processing SUBVIA                               16 shapes 0.0 sec.
-write edge SUBVIA took  0.00 user, 0.00 sys, 0.00 elapsed, 132568.0 kbytes
-Processing PSUB                                  2 shapes 0.0 sec.
-write edge PSUB took  0.00 user, 0.00 sys, 0.00 elapsed, 132832.0 kbytes
-Processing PSDterm                              28 shapes 0.0 sec.
-write edge PSDterm took  0.00 user, 0.00 sys, 0.00 elapsed, 132832.0 kbytes
-Processing POLYterm                             27 shapes 0.0 sec.
-write edge POLYterm took  0.00 user, 0.00 sys, 0.00 elapsed, 133096.0 kbytes
-Processing NWVIA                                 5 shapes 0.0 sec.
-write edge NWVIA took  0.00 user, 0.00 sys, 0.00 elapsed, 133360.0 kbytes
-Processing NWELLterm                             5 shapes 0.0 sec.
-write edge NWELLterm took  0.00 user, 0.00 sys, 0.00 elapsed, 133360.0 kbytes
-Processing NSDterm                              45 shapes 0.0 sec.
-write edge NSDterm took  0.00 user, 0.00 sys, 0.00 elapsed, 133624.0 kbytes
-Processing M6term                                8 shapes 0.0 sec.
-write edge M6term took  0.00 user, 0.00 sys, 0.00 elapsed, 133624.0 kbytes
-Processing M5term                               28 shapes 0.0 sec.
-write edge M5term took  0.00 user, 0.00 sys, 0.00 elapsed, 133888.0 kbytes
-Processing M4term                               43 shapes 0.0 sec.
-write edge M4term took  0.00 user, 0.00 sys, 0.00 elapsed, 134152.0 kbytes
-Processing M3term                               56 shapes 0.0 sec.
-write edge M3term took  0.00 user, 0.00 sys, 0.00 elapsed, 134152.0 kbytes
-Processing M2term                               66 shapes 0.0 sec.
-write edge M2term took  0.00 user, 0.00 sys, 0.00 elapsed, 134416.0 kbytes
-Processing M1term                               82 shapes 0.0 sec.
-write edge M1term took  0.00 user, 0.00 sys, 0.00 elapsed, 134416.0 kbytes
-sort edges took  0.03 user, 0.15 sys, 0.00 elapsed, 4424.0 kbytes
-sort edges and labels took  0.14 user, 0.29 sys, 1.00 elapsed, 134416.0 kbytes
+Processing PSDcont                              11 shapes 0.0 sec.
+write edge PSDcont took  0.00 user, 0.00 sys, 0.00 elapsed, 131056.0 kbytes
+Processing Via2NoCapInd                         35 shapes 0.0 sec.
+write edge Via2NoCapInd took  0.00 user, 0.00 sys, 0.00 elapsed, 131056.0 kbytes
+Processing NSDcont                              13 shapes 0.0 sec.
+write edge NSDcont took  0.00 user, 0.00 sys, 0.00 elapsed, 131320.0 kbytes
+Processing POLYcont                              5 shapes 0.0 sec.
+write edge POLYcont took  0.00 user, 0.00 sys, 0.00 elapsed, 131584.0 kbytes
+Processing Via1                                 46 shapes 0.0 sec.
+write edge Via1 took  0.00 user, 0.00 sys, 0.00 elapsed, 131584.0 kbytes
+Processing Via3                                 24 shapes 0.0 sec.
+write edge Via3 took  0.00 user, 0.00 sys, 0.00 elapsed, 131848.0 kbytes
+Processing Via4                                 14 shapes 0.0 sec.
+write edge Via4 took  0.00 user, 0.00 sys, 0.00 elapsed, 131848.0 kbytes
+Processing Via5                                  6 shapes 0.0 sec.
+write edge Via5 took  0.00 user, 0.00 sys, 0.00 elapsed, 132112.0 kbytes
+write edge PMOS_MOS_27 took  0.00 user, 0.00 sys, 0.00 elapsed, 132112.0 kbytes
+write edge NMOS_MOS_21 took  0.00 user, 0.00 sys, 0.00 elapsed, 132376.0 kbytes
+Processing PMOS_MOS_27                           5 shapes 0.0 sec.
+Processing NMOS_MOS_21                           5 shapes 0.0 sec.
+Processing SUBVIA                               19 shapes 0.0 sec.
+write edge SUBVIA took  0.00 user, 0.00 sys, 0.00 elapsed, 132376.0 kbytes
+Processing PSUB                                  3 shapes 0.0 sec.
+write edge PSUB took  0.00 user, 0.00 sys, 0.00 elapsed, 132640.0 kbytes
+Processing PSDterm                               9 shapes 0.0 sec.
+write edge PSDterm took  0.00 user, 0.00 sys, 0.00 elapsed, 132904.0 kbytes
+Processing POLYterm                              5 shapes 0.0 sec.
+write edge POLYterm took  0.00 user, 0.00 sys, 0.00 elapsed, 132904.0 kbytes
+Processing NWVIA                                 2 shapes 0.0 sec.
+write edge NWVIA took  0.00 user, 0.00 sys, 0.00 elapsed, 133168.0 kbytes
+Processing NWELLterm                             2 shapes 0.0 sec.
+write edge NWELLterm took  0.00 user, 0.00 sys, 0.00 elapsed, 133168.0 kbytes
+Processing NSDterm                               9 shapes 0.0 sec.
+write edge NSDterm took  0.00 user, 0.00 sys, 0.00 elapsed, 133432.0 kbytes
+Processing M6term                                3 shapes 0.0 sec.
+write edge M6term took  0.00 user, 0.00 sys, 0.00 elapsed, 133432.0 kbytes
+Processing M5term                               10 shapes 0.0 sec.
+write edge M5term took  0.00 user, 0.00 sys, 0.00 elapsed, 133696.0 kbytes
+Processing M4term                               16 shapes 0.0 sec.
+write edge M4term took  0.00 user, 0.00 sys, 0.00 elapsed, 133960.0 kbytes
+Processing M3term                               29 shapes 0.0 sec.
+write edge M3term took  0.00 user, 0.00 sys, 0.00 elapsed, 133960.0 kbytes
+Processing M2term                               39 shapes 0.0 sec.
+write edge M2term took  0.00 user, 0.00 sys, 0.00 elapsed, 134224.0 kbytes
+Processing M1term                               69 shapes 0.0 sec.
+write edge M1term took  0.00 user, 0.00 sys, 0.00 elapsed, 134224.0 kbytes
+sort edges took  0.05 user, 0.13 sys, 0.00 elapsed, 4436.0 kbytes
+sort edges and labels took  0.14 user, 0.28 sys, 1.00 elapsed, 134224.0 kbytes
 
 	vdbToRcx System Usage:
 	Elapsed:     1 seconds.
@@ -363,24 +363,24 @@ cat global.net > power_list
 #==========================================================#
 
 geom -V Via5 M6term M5term - Via5,111,i,2
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6368.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6340.0 kbytes
 geom -V Via4 M5term M4term - Via4,111,i,2
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6380.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6284.0 kbytes
 geom -V Via3 M4term M3term - Via3,111,i,2
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6300.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6232.0 kbytes
 geom -V Via2NoCapInd M3term M2term - Via2NoCapInd,111,i,2
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6468.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6304.0 kbytes
 geom -V Via1 M2term M1term - Via1,111,i,2
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6328.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6284.0 kbytes
 geom -V POLYcont M1term POLYterm - POLYcont,111,i,2
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6372.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6428.0 kbytes
 geom -V PSDcont M1term PSDterm - PSDcont,111,i,2
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6392.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6364.0 kbytes
 geom -V NSDcont M1term NSDterm - NSDcont,111,i,2
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6424.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6344.0 kbytes
 geom -V NWELLterm NWVIA - NWELLterm_NWVIA_ovia,11,i,1
 
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6436.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6380.0 kbytes
 #==========================================================#
 # Flatten net file, routing, via and device layers
 #==========================================================#
@@ -393,18 +393,18 @@ flatnet -V -li -h '/' h_NET NET
 flatnet took 0.00 user, 0.00 sys, 0.00 elapsed, 14548.0 kbytes
 netprint -V -N1 power_list:power_list_nums NET
 flattenTransistorData NMOS_MOS_21 meters
-flattub took  0.00 user, 0.00 sys, 0.00 elapsed, 7488.0 kbytes
-flatnet took 0.00 user, 0.01 sys, 0.00 elapsed, 14452.0 kbytes
-flattrans took 0.00 user, 0.01 sys, 0.00 elapsed, 5360.0 kbytes
+flattub took  0.00 user, 0.00 sys, 0.00 elapsed, 7256.0 kbytes
+flatnet took 0.00 user, 0.01 sys, 0.00 elapsed, 14624.0 kbytes
+flattrans took 0.00 user, 0.01 sys, 0.00 elapsed, 5504.0 kbytes
 flattenTransistorData PMOS_MOS_27 meters
-flattub took  0.00 user, 0.00 sys, 0.00 elapsed, 7444.0 kbytes
-flatnet took 0.00 user, 0.00 sys, 0.00 elapsed, 14544.0 kbytes
-flattrans took 0.00 user, 0.01 sys, 0.00 elapsed, 5480.0 kbytes
+flattub took  0.00 user, 0.00 sys, 0.00 elapsed, 7392.0 kbytes
+flatnet took 0.00 user, 0.01 sys, 0.00 elapsed, 14536.0 kbytes
+flattrans took 0.00 user, 0.01 sys, 0.00 elapsed, 5428.0 kbytes
 flattenLayers -m M6term M5term M4term M3term M2term M1term POLYterm PSDterm \
 	NSDterm PSUB Via5 Via4 Via3 Via2NoCapInd Via1 POLYcont PSDcont \
 	NSDcont NWELLterm_NWVIA_ovia NWELLterm NWVIA SUBVIA NMOS_MOS_21_orig \
 	PMOS_MOS_27_orig
-flattub took  0.01 user, 0.01 sys, 0.00 elapsed, 7572.0 kbytes
+flattub took  0.01 user, 0.01 sys, 1.00 elapsed, 7876.0 kbytes
 endFlattenInputs
 
 #==========================================================#
@@ -437,43 +437,43 @@ cp power_list_nums2 power_list_nums
 #==========================================================#
 
 selectNetsByNumber power_list_nums M1term p_rM1term np_rM1term
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5496.0 kbytes
-selectNetsByNumber power_list_nums M2term p_rM2term np_rM2term
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5456.0 kbytes
-selectNetsByNumber power_list_nums M3term p_rM3term np_rM3term
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5480.0 kbytes
-selectNetsByNumber power_list_nums M4term p_rM4term np_rM4term
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5420.0 kbytes
-selectNetsByNumber power_list_nums M5term p_rM5term np_rM5term
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5420.0 kbytes
-selectNetsByNumber power_list_nums M6term p_rM6term np_rM6term
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5408.0 kbytes
-selectNetsByNumber power_list_nums NSDterm p_rNSDterm np_rNSDterm
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5372.0 kbytes
-selectNetsByNumber power_list_nums NWELLterm p_rNWELLterm np_rNWELLterm
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5404.0 kbytes
-selectNetsByNumber power_list_nums POLYterm p_rPOLYterm np_rPOLYterm
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5524.0 kbytes
-selectNetsByNumber power_list_nums PSDterm p_rPSDterm np_rPSDterm
 epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5572.0 kbytes
-selectNetsByNumber power_list_nums NWVIA p_rNWVIA np_rNWVIA
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5420.0 kbytes
-selectNetsByNumber power_list_nums SUBVIA p_rSUBVIA np_rSUBVIA
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5420.0 kbytes
-selectNetsByNumber power_list_nums PSUB p_rPSUB np_rPSUB
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5496.0 kbytes
-selectNetsByNumber power_list_nums POLYcont p_rPOLYcont np_rPOLYcont
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5552.0 kbytes
-selectNetsByNumber power_list_nums Via1 p_rVia1 np_rVia1
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5568.0 kbytes
-selectNetsByNumber power_list_nums Via2NoCapInd p_rVia2NoCapInd np_rVia2NoCapInd
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5524.0 kbytes
-selectNetsByNumber power_list_nums Via3 p_rVia3 np_rVia3
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5464.0 kbytes
-selectNetsByNumber power_list_nums Via4 p_rVia4 np_rVia4
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5340.0 kbytes
-selectNetsByNumber power_list_nums Via5 p_rVia5 np_rVia5
+selectNetsByNumber power_list_nums M2term p_rM2term np_rM2term
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5432.0 kbytes
+selectNetsByNumber power_list_nums M3term p_rM3term np_rM3term
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5572.0 kbytes
+selectNetsByNumber power_list_nums M4term p_rM4term np_rM4term
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5388.0 kbytes
+selectNetsByNumber power_list_nums M5term p_rM5term np_rM5term
 epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5600.0 kbytes
+selectNetsByNumber power_list_nums M6term p_rM6term np_rM6term
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5420.0 kbytes
+selectNetsByNumber power_list_nums NSDterm p_rNSDterm np_rNSDterm
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5488.0 kbytes
+selectNetsByNumber power_list_nums NWELLterm p_rNWELLterm np_rNWELLterm
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5596.0 kbytes
+selectNetsByNumber power_list_nums POLYterm p_rPOLYterm np_rPOLYterm
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5488.0 kbytes
+selectNetsByNumber power_list_nums PSDterm p_rPSDterm np_rPSDterm
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5444.0 kbytes
+selectNetsByNumber power_list_nums NWVIA p_rNWVIA np_rNWVIA
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5336.0 kbytes
+selectNetsByNumber power_list_nums SUBVIA p_rSUBVIA np_rSUBVIA
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5600.0 kbytes
+selectNetsByNumber power_list_nums PSUB p_rPSUB np_rPSUB
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5476.0 kbytes
+selectNetsByNumber power_list_nums POLYcont p_rPOLYcont np_rPOLYcont
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5556.0 kbytes
+selectNetsByNumber power_list_nums Via1 p_rVia1 np_rVia1
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5432.0 kbytes
+selectNetsByNumber power_list_nums Via2NoCapInd p_rVia2NoCapInd np_rVia2NoCapInd
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5456.0 kbytes
+selectNetsByNumber power_list_nums Via3 p_rVia3 np_rVia3
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5492.0 kbytes
+selectNetsByNumber power_list_nums Via4 p_rVia4 np_rVia4
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5572.0 kbytes
+selectNetsByNumber power_list_nums Via5 p_rVia5 np_rVia5
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5524.0 kbytes
 mv power_list_nums_orig power_list_nums
 
 #==========================================================#
@@ -483,27 +483,27 @@ mv power_list_nums_orig power_list_nums
 
 mergevia -V -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -cnt \
 	np_rPOLYcont rPOLYcont - np_rM1term np_rPOLYterm
-mergevia took 0.00 user, 0.00 sys, 0.00 elapsed, 21872.0 kbytes
+mergevia took 0.00 user, 0.00 sys, 0.00 elapsed, 21908.0 kbytes
 cp rPOLYcont rPOLYcont_orig
 mergevia -V -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -cnt \
 	np_rVia1 rVia1 - np_rM2term np_rM1term
-mergevia took 0.00 user, 0.00 sys, 0.00 elapsed, 21732.0 kbytes
+mergevia took 0.00 user, 0.00 sys, 0.00 elapsed, 21836.0 kbytes
 cp rVia1 rVia1_orig
 mergevia -V -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -cnt \
 	np_rVia2NoCapInd rVia2NoCapInd - np_rM3term np_rM2term
-mergevia took 0.00 user, 0.00 sys, 0.00 elapsed, 21760.0 kbytes
+mergevia took 0.00 user, 0.00 sys, 0.00 elapsed, 21864.0 kbytes
 cp rVia2NoCapInd rVia2NoCapInd_orig
 mergevia -V -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -cnt \
 	np_rVia3 rVia3 - np_rM4term np_rM3term
-mergevia took 0.00 user, 0.00 sys, 0.00 elapsed, 21756.0 kbytes
+mergevia took 0.01 user, 0.00 sys, 0.00 elapsed, 21824.0 kbytes
 cp rVia3 rVia3_orig
 mergevia -V -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -cnt \
 	np_rVia4 rVia4 - np_rM5term np_rM4term
-mergevia took 0.00 user, 0.00 sys, 0.00 elapsed, 21756.0 kbytes
+mergevia took 0.00 user, 0.00 sys, 0.00 elapsed, 21744.0 kbytes
 cp rVia4 rVia4_orig
 mergevia -V -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -cnt \
 	np_rVia5 rVia5 - np_rM6term np_rM5term
-mergevia took 0.00 user, 0.01 sys, 0.00 elapsed, 21816.0 kbytes
+mergevia took 0.00 user, 0.00 sys, 0.00 elapsed, 21900.0 kbytes
 cp rVia5 rVia5_orig
 
 #==========================================================#
@@ -522,23 +522,23 @@ connect -V -relocate NET np_rPSDterm:np_rPSDterm.conn \
 	rPOLYcont rVia1 rVia2NoCapInd rVia3 rVia4 rVia5 NMOS_MOS_21_mgvia \
 	PMOS_MOS_27_mgvia - -
 
-connect took  0.00 user, 0.01 sys, 0.00 elapsed, 274456.0 kbytes
+connect took  0.00 user, 0.00 sys, 0.00 elapsed, 274420.0 kbytes
 #==========================================================#
 # Assign net numbers to resistor vias
 #==========================================================#
 
 geom -V NSDcont np_rNSDterm.conn - tmp_rNSDcont,11,i,2
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6032.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5980.0 kbytes
 mergevia -V -i -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF \
 	-cnt tmp_rNSDcont rNSDcont - np_rM1term np_rNSDterm
-mergevia took 0.10 user, 0.07 sys, 0.00 elapsed, 21888.0 kbytes
+mergevia took 0.09 user, 0.08 sys, 0.00 elapsed, 21904.0 kbytes
 cp rNSDcont rNSDcont_orig
 /bin/rm -f tmp_rNSDcont
 geom -V PSDcont np_rPSDterm.conn - tmp_rPSDcont,11,i,2
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5956.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5908.0 kbytes
 mergevia -V -i -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF \
 	-cnt tmp_rPSDcont rPSDcont - np_rM1term np_rPSDterm
-mergevia took 0.10 user, 0.08 sys, 0.00 elapsed, 21812.0 kbytes
+mergevia took 0.09 user, 0.08 sys, 0.00 elapsed, 21884.0 kbytes
 cp rPSDcont rPSDcont_orig
 /bin/rm -f tmp_rPSDcont
 
@@ -547,31 +547,31 @@ cp rPSDcont rPSDcont_orig
 #==========================================================#
 
 epick -V -reo -e rNSDcont -e rPSDcont np_rPSDterm.conn tmp_PSDterm
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 3492.0 kbytes
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 3464.0 kbytes
 epick -V -reo -e tmp_PSDterm -c np_rPSDterm.conn tmp1_PSDterm
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 3496.0 kbytes
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 3492.0 kbytes
 geom -V tmp1_PSDterm np_rPSDterm - tmp1_PSDterm,11,i,2
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5916.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5776.0 kbytes
 geom -V tmp_PSDterm,tmp1_PSDterm - np_rPSDterm,1,i,1
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6056.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5952.0 kbytes
 /bin/rm -f tmp_PSDterm tmp1_PSDterm
 epick -V -reo -e rNSDcont -e rPSDcont np_rNSDterm.conn tmp_NSDterm
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5544.0 kbytes
-epick -V -reo -e tmp_NSDterm -c np_rNSDterm.conn tmp1_NSDterm
 epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5560.0 kbytes
+epick -V -reo -e tmp_NSDterm -c np_rNSDterm.conn tmp1_NSDterm
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 3508.0 kbytes
 geom -V tmp1_NSDterm np_rNSDterm - tmp1_NSDterm,11,i,2
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6044.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5928.0 kbytes
 geom -V tmp_NSDterm,tmp1_NSDterm - np_rNSDterm,1,i,1
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5920.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5972.0 kbytes
 /bin/rm -f tmp_NSDterm tmp1_NSDterm
 epick -V -reo -e rNSDcont -e rPSDcont np_rNWELLterm.conn tmp_NWELLterm
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 3512.0 kbytes
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5504.0 kbytes
 epick -V -reo -e tmp_NWELLterm -c np_rNWELLterm.conn tmp1_NWELLterm
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 3496.0 kbytes
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 5544.0 kbytes
 geom -V tmp1_NWELLterm np_rNWELLterm - tmp1_NWELLterm,11,i,2
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5952.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6024.0 kbytes
 geom -V tmp_NWELLterm,tmp1_NWELLterm - np_rNWELLterm,1,i,1
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5916.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5984.0 kbytes
 /bin/rm -f tmp_NWELLterm tmp1_NWELLterm
 
 #==========================================================#
@@ -616,7 +616,7 @@ System error code (errno) is 2 (ENOENT):
   No such file or directory
 The file is probably corrupted and can not be used.
 
-rex took  0.00 user, 0.03 sys, 0.00 elapsed, 19840.0 kbytes
+rex took  0.01 user, 0.02 sys, 0.00 elapsed, 19848.0 kbytes
 INFO (LBMISC-215513): Socket: connection with sd 14 closed
 
 INFO (REX-163511): Forked command: REX 1
@@ -627,7 +627,7 @@ INFO (REX-163511): Forked command: REX 1
     No such file or directory
   The file is probably corrupted and can not be used.
   
-  rex (np_rM1term) took  0.01 user, 0.02 sys, 0.00 elapsed, 22012.0 kbytes
+  rex (np_rM1term) took  0.02 user, 0.02 sys, 0.00 elapsed, 21992.0 kbytes
 INFO (LBMISC-215513): Socket: connection with sd 14 closed
 
 INFO (REX-163511): Forked command: REX 2
@@ -638,7 +638,7 @@ INFO (REX-163511): Forked command: REX 2
     No such file or directory
   The file is probably corrupted and can not be used.
   
-  rex (np_rPOLYterm) took  0.01 user, 0.02 sys, 1.00 elapsed, 21784.0 kbytes
+  rex (np_rPOLYterm) took  0.00 user, 0.02 sys, 0.00 elapsed, 21744.0 kbytes
 INFO (LBMISC-215513): Socket: connection with sd 14 closed
 
 INFO (REX-163511): Forked command: REX 3
@@ -649,7 +649,7 @@ INFO (REX-163511): Forked command: REX 3
     No such file or directory
   The file is probably corrupted and can not be used.
   
-  rex (np_rM2term) took  0.01 user, 0.03 sys, 0.00 elapsed, 21680.0 kbytes
+  rex (np_rM2term) took  0.01 user, 0.03 sys, 0.00 elapsed, 21916.0 kbytes
 INFO (LBMISC-215513): Socket: connection with sd 14 closed
 
 INFO (REX-163511): Forked command: REX 4
@@ -660,7 +660,7 @@ INFO (REX-163511): Forked command: REX 4
     No such file or directory
   The file is probably corrupted and can not be used.
   
-  rex (np_rM5term) took  0.01 user, 0.02 sys, 0.00 elapsed, 21616.0 kbytes
+  rex (np_rM3term) took  0.00 user, 0.02 sys, 0.00 elapsed, 21848.0 kbytes
 INFO (LBMISC-215513): Socket: connection with sd 14 closed
 
 INFO (REX-163511): Forked command: REX 5
@@ -671,7 +671,7 @@ INFO (REX-163511): Forked command: REX 5
     No such file or directory
   The file is probably corrupted and can not be used.
   
-  rex (np_rM4term) took  0.01 user, 0.02 sys, 0.00 elapsed, 21624.0 kbytes
+  rex (np_rM4term) took  0.00 user, 0.03 sys, 0.00 elapsed, 21792.0 kbytes
 INFO (LBMISC-215513): Socket: connection with sd 14 closed
 
 INFO (REX-163511): Forked command: REX 6
@@ -682,7 +682,7 @@ INFO (REX-163511): Forked command: REX 6
     No such file or directory
   The file is probably corrupted and can not be used.
   
-  rex (np_rM3term) took  0.02 user, 0.01 sys, 0.00 elapsed, 21736.0 kbytes
+  rex (np_rM5term) took  0.01 user, 0.02 sys, 1.00 elapsed, 21888.0 kbytes
 INFO (LBMISC-215513): Socket: connection with sd 14 closed
 
 INFO (REX-163511): Forked command: REX 7
@@ -693,44 +693,44 @@ INFO (REX-163511): Forked command: REX 7
     No such file or directory
   The file is probably corrupted and can not be used.
   
-  rex (np_rM6term) took  0.01 user, 0.02 sys, 0.00 elapsed, 21408.0 kbytes
+  rex (np_rM6term) took  0.00 user, 0.03 sys, 0.00 elapsed, 21620.0 kbytes
 INFO (REX-163511): Forked command: REX 8
 
-  rexmerge took  0.00 user, 0.00 sys, 0.00 elapsed, 4704.0 kbytes
-rex took  0.16 user, 0.29 sys, 1.00 elapsed, 19820.0 kbytes
+  rexmerge took  0.00 user, 0.00 sys, 0.00 elapsed, 4844.0 kbytes
+rex took  0.15 user, 0.29 sys, 1.00 elapsed, 19700.0 kbytes
 #==========================================================#
 # Form resistive via layers
 #==========================================================#
 
 stamp -V -i2 np_rM1term rPOLYcont np_rPOLYcont
-stamp took  0.08 user, 0.07 sys, 0.00 elapsed, 274884.0 kbytes
-geom -V np_rPOLYcont,p_rPOLYcont - rPOLYcont,1,i,1
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5928.0 kbytes
-stamp -V -i2 np_rM2term rVia1 np_rVia1
-stamp took  0.08 user, 0.07 sys, 1.00 elapsed, 274768.0 kbytes
-geom -V np_rVia1,p_rVia1 - rVia1,1,i,1
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5952.0 kbytes
-stamp -V -i2 np_rM3term rVia2NoCapInd np_rVia2NoCapInd
-stamp took  0.09 user, 0.06 sys, 0.00 elapsed, 274632.0 kbytes
-geom -V np_rVia2NoCapInd,p_rVia2NoCapInd - rVia2NoCapInd,1,i,1
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6008.0 kbytes
-stamp -V -i2 np_rM4term rVia3 np_rVia3
-stamp took  0.08 user, 0.07 sys, 0.00 elapsed, 274948.0 kbytes
-geom -V np_rVia3,p_rVia3 - rVia3,1,i,1
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5960.0 kbytes
-stamp -V -i2 np_rM5term rVia4 np_rVia4
 stamp took  0.09 user, 0.06 sys, 0.00 elapsed, 274912.0 kbytes
+geom -V np_rPOLYcont,p_rPOLYcont - rPOLYcont,1,i,1
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5948.0 kbytes
+stamp -V -i2 np_rM2term rVia1 np_rVia1
+stamp took  0.09 user, 0.07 sys, 0.00 elapsed, 274816.0 kbytes
+geom -V np_rVia1,p_rVia1 - rVia1,1,i,1
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6016.0 kbytes
+stamp -V -i2 np_rM3term rVia2NoCapInd np_rVia2NoCapInd
+stamp took  0.08 user, 0.08 sys, 0.00 elapsed, 274812.0 kbytes
+geom -V np_rVia2NoCapInd,p_rVia2NoCapInd - rVia2NoCapInd,1,i,1
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5928.0 kbytes
+stamp -V -i2 np_rM4term rVia3 np_rVia3
+stamp took  0.09 user, 0.07 sys, 0.00 elapsed, 274828.0 kbytes
+geom -V np_rVia3,p_rVia3 - rVia3,1,i,1
+geom took  0.00 user, 0.00 sys, 1.00 elapsed, 6016.0 kbytes
+stamp -V -i2 np_rM5term rVia4 np_rVia4
+stamp took  0.09 user, 0.07 sys, 0.00 elapsed, 274824.0 kbytes
 geom -V np_rVia4,p_rVia4 - rVia4,1,i,1
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5964.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5948.0 kbytes
 stamp -V -i2 np_rM6term rVia5 np_rVia5
-stamp took  0.09 user, 0.06 sys, 0.00 elapsed, 274812.0 kbytes
+stamp took  0.10 user, 0.05 sys, 0.00 elapsed, 274900.0 kbytes
 geom -V np_rVia5,p_rVia5 - rVia5,1,i,1
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6004.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5792.0 kbytes
 stamp -V -B -i np_rM1term NSDcont
-stamp took  0.09 user, 0.07 sys, 1.00 elapsed, 274456.0 kbytes
+stamp took  0.08 user, 0.07 sys, 0.00 elapsed, 274980.0 kbytes
 /bin/cp -f NSDcont rNSDcont
 stamp -V -B -i np_rM1term PSDcont
-stamp took  0.09 user, 0.07 sys, 0.00 elapsed, 274480.0 kbytes
+stamp took  0.09 user, 0.06 sys, 0.00 elapsed, 274972.0 kbytes
 /bin/cp -f PSDcont rPSDcont
 
 #==========================================================#
@@ -738,14 +738,14 @@ stamp took  0.09 user, 0.07 sys, 0.00 elapsed, 274480.0 kbytes
 #==========================================================#
 
 stamp -V -cntr -i -B np_rNSDterm np_rNWVIA
-stamp took  0.08 user, 0.07 sys, 0.00 elapsed, 274980.0 kbytes
+stamp took  0.09 user, 0.06 sys, 1.00 elapsed, 274676.0 kbytes
 stamp -V -cntr -i -B np_rPSDterm np_rSUBVIA
-stamp took  0.09 user, 0.06 sys, 0.00 elapsed, 274928.0 kbytes
+stamp took  0.08 user, 0.07 sys, 0.00 elapsed, 274524.0 kbytes
 stamp -V -maxnet -i -mV -B np_rSUBVIA np_rPSUB
 
-sort edges took  0.00 user, 0.00 sys, 0.00 elapsed, 274980.0 kbytes
-connect took  0.00 user, 0.00 sys, 0.00 elapsed, 273676.0 kbytes
-stamp took  0.06 user, 0.09 sys, 1.00 elapsed, 274980.0 kbytes
+sort edges took  0.00 user, 0.00 sys, 0.00 elapsed, 274912.0 kbytes
+connect took  0.00 user, 0.00 sys, 0.00 elapsed, 273832.0 kbytes
+stamp took  0.07 user, 0.08 sys, 0.00 elapsed, 274912.0 kbytes
 #==========================================================#
 # Combine power non-power
 #==========================================================#
@@ -775,7 +775,7 @@ reconnect -V -mbg -n NET -se2 mwires.res -t \
 	NSDterm,NMOS_MOS_21_mgvia,PSUB -t \
 	PMOS_MOS_27.trans:PMOS_MOS_27.transr PMOS_MOS_27 \
 	PSDterm,PMOS_MOS_27_mgvia,NWELLterm
-reconnect took 0.10 user, 0.06 sys, 0.00 elapsed, 288908.0 kbytes
+reconnect took 0.09 user, 0.08 sys, 1.00 elapsed, 289164.0 kbytes
 changeTransFileNameAP NMOS_MOS_21.trans NMOS_MOS_21.transr
 changeTransFileNameAP PMOS_MOS_27.trans PMOS_MOS_27.transr
 netprint -max NET > original_maxnetfile
@@ -786,82 +786,82 @@ netprint -max NET > original_maxnetfile
 
 #4 
  geom -V -i p_rPOLYterm,np_rPOLYterm - so_poly,1,n
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5980.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5892.0 kbytes
 geom -V p_rPOLYterm,np_rPOLYterm - poly,1,i,1
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5956.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5976.0 kbytes
 #4 
  geom -V -i p_rM1term,np_rM1term - so_mt1,1,n
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6036.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6008.0 kbytes
 geom -V p_rM1term,np_rM1term - mt1,1,i,1
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6068.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5912.0 kbytes
 #4 
  geom -V -i p_rM2term,np_rM2term - so_mt2,1,n
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5924.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5916.0 kbytes
 geom -V p_rM2term,np_rM2term - mt2,1,i,1
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6020.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5936.0 kbytes
 #4 
  geom -V -i p_rM3term,np_rM3term - so_mt3,1,n
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5916.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6020.0 kbytes
 geom -V p_rM3term,np_rM3term - mt3,1,i,1
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5908.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5984.0 kbytes
 #4 
  geom -V -i p_rM4term,np_rM4term - so_mt4,1,n
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5940.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5960.0 kbytes
 geom -V p_rM4term,np_rM4term - mt4,1,i,1
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5964.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5916.0 kbytes
 #4 
  geom -V -i p_rM5term,np_rM5term - so_mt5,1,n
 geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6008.0 kbytes
 geom -V p_rM5term,np_rM5term - mt5,1,i,1
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5836.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5880.0 kbytes
 #4 
  geom -V -i p_rM6term,np_rM6term - so_mt6,1,n
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6060.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6004.0 kbytes
 geom -V p_rM6term,np_rM6term - mt6,1,i,1
 
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6028.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5904.0 kbytes
 #==========================================================#
 # Form capacitance layers for non-resistive process layers
 #==========================================================#
 
 grow -V .001 PSDterm mask
-grow took  0.00 user, 0.00 sys, 0.00 elapsed, 5656.0 kbytes
+grow took  0.00 user, 0.00 sys, 0.00 elapsed, 5544.0 kbytes
 geom -V NSDterm mask - NSDterm,10,i,1
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6032.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5980.0 kbytes
 geom -V PSDterm,NSDterm - diff,1,i,1
 
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5904.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5980.0 kbytes
 #==========================================================#
 # Form substrate
 #==========================================================#
 
 geom -V p_rPSUB,np_rPSUB - PSUB,1,i,1
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5984.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5928.0 kbytes
 /bin/cp -f PSUB PSUB.df2
 geom -V PSUB - sub,1,i,1
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5920.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5912.0 kbytes
 xytoebbox -V -g 30.002 -e mt6,mt5,mt4,mt3,mt2,mt1,poly,diff,PSUB xg_sub
 grow -V 0.001 sub g_sub
-grow took  0.00 user, 0.00 sys, 0.00 elapsed, 5636.0 kbytes
+grow took  0.00 user, 0.00 sys, 0.00 elapsed, 5624.0 kbytes
 geom -V xg_sub g_sub - tmp_sub,10
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5984.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5904.0 kbytes
 epick -V -reo -D ${CAP_GROUND} tmp_sub pick_sub
-epick took  0.00 user, 0.00 sys, 0.00 elapsed, 3508.0 kbytes
+epick took  0.00 user, 0.00 sys, 0.00 elapsed, 3364.0 kbytes
 grow -V -m 0.002 pick_sub g_pick_sub
-grow took  0.00 user, 0.00 sys, 0.00 elapsed, 5584.0 kbytes
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5924.0 kbytes
+grow took  0.00 user, 0.00 sys, 0.00 elapsed, 5636.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6052.0 kbytes
 stamp -i sub g_pick_sub
 grow -V -m -0.002 g_pick_sub pick_sub
-grow took  0.00 user, 0.00 sys, 0.00 elapsed, 5616.0 kbytes
-sort edges took  0.00 user, 0.00 sys, 0.00 elapsed, 5800.0 kbytes
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5892.0 kbytes
+grow took  0.00 user, 0.00 sys, 0.00 elapsed, 5796.0 kbytes
+sort edges took  0.00 user, 0.00 sys, 0.00 elapsed, 5884.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5828.0 kbytes
 emerge -V pick_sub sub tmp1_sub
-emerge took 0.00 user, 0.00 sys, 0.00 elapsed, 3428.0 kbytes
+emerge took 0.00 user, 0.00 sys, 0.00 elapsed, 3500.0 kbytes
 geom -V tmp1_sub - sub,1,i,1
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 6052.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5840.0 kbytes
 /bin/rm -f g_pick_sub xg_sub tmp_sub tmp1_sub
 geom -V sub diff - sub,10,i,1
-geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5860.0 kbytes
+geom took  0.00 user, 0.00 sys, 0.00 elapsed, 5976.0 kbytes
 geom NMOS_MOS_21,PMOS_MOS_27 - qrcgate,1,i,1
 
 #==========================================================#
@@ -926,7 +926,7 @@ ENDCAT
 
 emerge -V NMOS_MOS_21 PMOS_MOS_27 allGate
 
-emerge took 0.00 user, 0.00 sys, 0.00 elapsed, 3460.0 kbytes
+emerge took 0.00 user, 0.00 sys, 0.00 elapsed, 3416.0 kbytes
 #==========================================================#
 # Run pax16 to generate capfile
 #==========================================================#
@@ -945,25 +945,25 @@ WARNING (PAXSXTN-221204): Re-run capgen -S_rcxfs_off will make it current.
 
 WARNING (PAXSXTN-221205): RCX is now running in compatibility mode.
 
-3d sip took  0.06 user, 0.09 sys, 0.00 elapsed, 18516.0 kbytes
-3d sip took  0.06 user, 0.10 sys, 0.00 elapsed, 18716.0 kbytes
-3d sip took  0.08 user, 0.08 sys, 0.00 elapsed, 18756.0 kbytes
-3d sip took  0.07 user, 0.09 sys, 1.00 elapsed, 18772.0 kbytes
-3d sip took  0.06 user, 0.09 sys, 0.00 elapsed, 18852.0 kbytes
-3d sip took  0.06 user, 0.10 sys, 0.00 elapsed, 18660.0 kbytes
-3d sip took  0.01 user, 0.01 sys, 0.00 elapsed, 18732.0 kbytes
-3d sip took  0.00 user, 0.00 sys, 0.00 elapsed, 18204.0 kbytes
-3d sip took  0.01 user, 0.00 sys, 0.00 elapsed, 17932.0 kbytes
-3d sip took  0.01 user, 0.00 sys, 0.00 elapsed, 17996.0 kbytes
-3d sip took  0.00 user, 0.00 sys, 0.00 elapsed, 17960.0 kbytes
-3d sip took  0.01 user, 0.00 sys, 0.00 elapsed, 17956.0 kbytes
-3d sip took  0.01 user, 0.00 sys, 0.00 elapsed, 18080.0 kbytes
+3d sip took  0.08 user, 0.09 sys, 0.00 elapsed, 18572.0 kbytes
+3d sip took  0.07 user, 0.09 sys, 1.00 elapsed, 18720.0 kbytes
+3d sip took  0.07 user, 0.09 sys, 0.00 elapsed, 18748.0 kbytes
+3d sip took  0.06 user, 0.10 sys, 0.00 elapsed, 18508.0 kbytes
+3d sip took  0.07 user, 0.09 sys, 0.00 elapsed, 18616.0 kbytes
+3d sip took  0.07 user, 0.10 sys, 1.00 elapsed, 18812.0 kbytes
+3d sip took  0.00 user, 0.01 sys, 0.00 elapsed, 18540.0 kbytes
+3d sip took  0.00 user, 0.00 sys, 0.00 elapsed, 17904.0 kbytes
+3d sip took  0.00 user, 0.00 sys, 0.00 elapsed, 17800.0 kbytes
+3d sip took  0.00 user, 0.00 sys, 0.00 elapsed, 18132.0 kbytes
+3d sip took  0.00 user, 0.00 sys, 0.00 elapsed, 17992.0 kbytes
+3d sip took  0.00 user, 0.01 sys, 0.00 elapsed, 17856.0 kbytes
+3d sip took  0.00 user, 0.00 sys, 0.00 elapsed, 18012.0 kbytes
 3d sip took  0.00 user, 0.00 sys, 0.00 elapsed, 18216.0 kbytes
-3d sip took  0.01 user, 0.00 sys, 0.00 elapsed, 18020.0 kbytes
-3d sip took  0.00 user, 0.00 sys, 0.00 elapsed, 18188.0 kbytes
-3d sip took  0.01 user, 0.00 sys, 0.00 elapsed, 18212.0 kbytes
-3d sip took  0.01 user, 0.00 sys, 0.00 elapsed, 18104.0 kbytes
-pax16 took  0.63 user, 0.77 sys, 2.00 elapsed, 23248.0 kbytes
+3d sip took  0.01 user, 0.00 sys, 0.00 elapsed, 18016.0 kbytes
+3d sip took  0.01 user, 0.00 sys, 0.00 elapsed, 17984.0 kbytes
+3d sip took  0.00 user, 0.01 sys, 0.00 elapsed, 17940.0 kbytes
+3d sip took  0.01 user, 0.00 sys, 0.00 elapsed, 18136.0 kbytes
+pax16 took  0.65 user, 0.80 sys, 2.00 elapsed, 23592.0 kbytes
 #==========================================================#
 # Generate netlister data files
 #==========================================================#
@@ -982,19 +982,19 @@ xreduce -V -mergecap -n NET -tech \
 	np_rPOLYterm.res,np_rM1term.res,np_rM2term.res,np_rM3term.res,np_rM4term.res,np_rM5term.res,np_rM6term.res,mwires.res \
 	-cap capfile L1T0 NMOS_MOS_21.transr PMOS_MOS_27.transr
 
-INFO (XREDUCE-199107): Total number of resistors is 767
+INFO (XREDUCE-199107): Total number of resistors is 807
 
 INFO (XREDUCE-199108): d1 option renamed 0 nets
 
-INFO (XREDUCE-199108): d1 option renamed 4 nets
+INFO (XREDUCE-199108): d1 option renamed 11 nets
 
-INFO (XREDUCE-199109): minR option removed 6 resistors (1%)
+INFO (XREDUCE-199109): minR option removed 39 resistors (5%)
 
-INFO (XREDUCE-199054): Total number of capacitors in capfile is 404
+INFO (XREDUCE-199054): Total number of capacitors in capfile is 515
 
-INFO (XREDUCE-199052): mergecap required for 17 (2%) of 1054 nets
+INFO (XREDUCE-199052): mergecap required for 60 (4%) of 1599 nets
 
-xreduce took 0.14 user, 0.41 sys, 1.00 elapsed, 16668.0 kbytes
+xreduce took 0.12 user, 0.43 sys, 1.00 elapsed, 16728.0 kbytes
 #==========================================================#
 # Generate HSPICE file
 #==========================================================#
@@ -1013,7 +1013,7 @@ advgen -V -g0 -li -f -n -o HSPICE -TL L1T0 -cgnd ${CAP_GROUND},1.0 -sc \
 	lvsmos.mod,PMOS_MOS_27.net PMOS_MOS_27.transr - NET - \
 	/home/u24ev057/VD_lab/layout_run/rc_extraction_u24ev057/extview.tmp
 
-advgen took:  0.55 user, 0.83 sys, 1.00 elapsed, 21568.0 kbytes
+advgen took:  0.57 user, 0.81 sys, 2.00 elapsed, 21432.0 kbytes
 #==========================================================#
 # Create _save_layers file for Assura extracted view
 #==========================================================#
@@ -1072,137 +1072,17 @@ INFO (LBRCXM-610): Extraction finished.
 INFO (LBRCXU-108): Starting
 
  /tools/cadence/ASSURA41/tools.lnx86/assura/bin/rcxToDfII /home/u24ev057/VD_lab/layout_run/rc_extraction_u24ev057/__qrc.rcx_cmd -f /home/u24ev057/VD_lab/layout_run/rc_extraction_u24ev057/extview.tmp -w /home/u24ev057/VD_lab/layout_run/rc_extraction_u24ev057 -cdslib /home/u24ev057/cds.lib
-Virtuoso Framework License (111) was checked out successfully. Total checkout time was 1.42s.
-*WARNING* envSetVal: Can't set the value of variable 'copyGroupArrayLockXY',
-	in tool[.partition] 'layout' - it has not been registered.
-*WARNING* envSetVal: Can't set the value of variable 'copyCreateGroupArray',
-	in tool[.partition] 'layout' - it has not been registered.
-*WARNING* envSetVal: Can't set the value of variable 'snapPatternIndexSnappingLayers',
-	in tool[.partition] 'layout' - it has not been registered.
-*WARNING* envSetVal: Can't set the value of variable 'reuseExistingFrozenMaster',
-	in tool[.partition] 'layout' - it has not been registered.
-@(#)$CDS: rcxToDfII_64 version av4.1:Production:dfII20.1-64b:ICADVM20.1-64b.500.25 11/04/2022 00:37 (sjfhw885) $
-sub-version 4.1_USR6_EHF13, integ signature 2022-11-04-0002
+Virtuoso Framework License (111) was checked out successfully. Total checkout time was 1.12s.
+ERROR (LMF-02015): License call failed for feature Virtuoso_Adv_Node_Framework, version 20.100 and quantity 1. The license server search path is defined as 5280@14.139.1.126:1717@14.139.1.126. The FLEXnet error message is as follows,     FLEXnet ERROR(-15, 0, 0): Cannot connect to license server system.  Run 'lic_error LMF-02015' for more information..
+ERROR (ELI-00111) Failed to check out license 'Virtuoso_Adv_Node_Framework'.
+ERROR (ELI-00133) Failed to launch the application because the required license is not available. Ensure that the environment variables are set correctly and that the license server is up and has the required licenses available.
+INFO (LBRCXU-111): Warning /tools/cadence/ASSURA41/tools.lnx86/assura/bin/rcxToDfII exit with bad status
 
-run on vlsilab-client43.eced.svnit.ac.in from /tools/cadence/ASSURA41/tools.lnx86/assura/bin/64bit/rcxToDfII on Sat Dec  5 18:21:22 2026
+INFO (LBRCXU-112): Warning Status 8960
+
+INFO (LBRCXU-113): Warning Quantus execution terminated
 
 
-Loading tech rule set file : /tools/cadence/FOUNDRY/analog/180nm/pv/assura/techRuleSets
-Loading gpdk180/libInit.il ...
-	Loading gpdk180/loadCxt.ile ... done!
-	Loading context 'gpdk180' from library 'gpdk180' ... done!
-	Loading context 'pdkUtils' from library 'gpdk180' ... done!
-	Loading gpdk180/.cdsenv ... *WARNING* Master env file /tools/cadence/ASSURA41/tools.lnx86/dfII/etc/tools/spectre/.cdsenv is not readable
-done!
-	Loading gpdk180/libInitCustomExit.il ... 
-  *************************************************************           
-  *              Cadence Design Systems, Inc.                 *           
-  *                                                           *           
-  *                    Generic 180nm PDK                      *           
-  *                        (gpdk180)                          *           
-  *                                                           *           
-  *                       Version 3.2                         *           
-  *                                                           *           
-  *************************************************************           
-done!
-Loaded gpdk180/libInit.il successfully!
-*WARNING* Cannot find /tools/cadence/ASSURA41/tools.lnx86/dfII/etc/tools/hspiceD directory to load environment variables
 
-Creating extracted view for lab10_decoder_dyna dyna_nor_decoder_3x8 layout
-
-Schematic cell -  dyna_nor_decoder_3x8 schematic lab10_decoder_dyna
-Copying layer Nburied
-Layer Nburied has 0 shapes.
-Copying layer ISOPWELL
-Layer ISOPWELL has 0 shapes.
-Copying layer Pwell
-Layer Pwell has 0 shapes.
-Copying layer JVARanode
-Layer JVARanode has 0 shapes.
-Copying layer POLYterm
-Layer POLYterm has 77 shapes.
-Copying layer INDterm2
-Layer INDterm2 has 0 shapes.
-Copying layer INDterm1
-Layer INDterm1 has 0 shapes.
-Copying layer CapMetal
-Layer CapMetal has 0 shapes.
-Copying layer NWELLterm
-Layer NWELLterm has 7 shapes.
-Copying layer PSDterm
-Layer PSDterm has 34 shapes.
-Copying layer NSDterm
-Layer NSDterm has 51 shapes.
-Copying layer M1term
-Layer M1term has 172 shapes.
-Copying layer M2term
-Layer M2term has 76 shapes.
-Copying layer M3term
-Layer M3term has 65 shapes.
-Copying layer M4term
-Layer M4term has 57 shapes.
-Copying layer M5term
-Layer M5term has 45 shapes.
-Copying layer M6term
-Layer M6term has 23 shapes.
-Loading techComp.cxt 
-
-
-Summary for lab10_decoder_dyna/dyna_nor_decoder_3x8/av_extracted
-
-instance count totals:
-
-    lib              cell             view                    total
-    analogLib        pcapacitor       symbol                    361
-    analogLib        presistor        symbol                    479
-    gpdk180          nmos             ivpcell                    28
-    gpdk180          pmos             ivpcell                    11
-
-extracted view creation completed
-cpu: 0.12  elap: 0  pf: 2  in: 328  out: 352  virt: 477M  phys: 888M
-INFO (LBRCXU-114): Finished /tools/cadence/ASSURA41/tools.lnx86/assura/bin/rcxToDfII
-
-INFO (LBRCXM-582): Checking in license of QTS300 21.20
-
-INFO (LBRCXM-985): Summary:
- Number of CPUs requested:		1
- Techfile(s):
- License(s) used:	QTS300 (x1)
- Design data:
-    global nets:                  0
-    LVS nets:                     18
-    signal nets:                  18
-    floating nets:                0
-    ground net name:              gnd
- Reduction statistics:
-    Dangling Rs removed:          0
-    Merged Parallel Rs:           0
-    Rs shorted by min_res option: 6
-    Merged Parallel Self Caps:    0
-    CCs filtered by minC option:  0
-    Shorted Incomplete Nets:      0
- Output statistics:
-    R: 479
-    C: 361
-    L: 0
-
-
-INFO (LBRCXM-920): Host name and peak memory report
- Host Name:                    vlsilab-client43.eced.svnit.ac.in
- Peak memory used:             605 MB (sampled at 15s intervals)
-
-INFO (LBRCXM-982): Floating net statistics in the design:
-
-   Total floating nets =  0
-     Total signal nets =  18
-         Total LVS net = 18
-
-INFO (LBRCXM-702): Run ended: Sat Dec  5 18:21:23 2026
-
-
-INFO (LBRCXM-805): Quantus run took:  12s user, 22s sys, 26s elapsed
-
-
-INFO (LBRCXM-708): *****  Quantus terminated normally  *****
-
+*****  aveng fork terminated abnormally  *****
 
