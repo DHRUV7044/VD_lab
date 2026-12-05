@@ -1,8 +1,8 @@
 vuiLVSdebugRunInfo = list( nil
    'layoutLibrary "lab10_optimized_static_decoder"
-   'layoutCell "static_nor3_4.5"
+   'layoutCell "static_nand_decoder_3x8"
    'layoutView "layout"
    'schematicLibrary "lab10_optimized_static_decoder"
-   'schematicCell "static_nor3_4.5"
+   'schematicCell "static_nand_decoder_3x8"
    'schematicView "schematic"
 )
