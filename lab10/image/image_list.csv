@@ -1,55 +1,55 @@
 name,lib,type,done,part,file,notes
-static_nand2,lab10_decoder_static,drc,NO,Part 1 (Static),p1_static_nand2_drc.png,Capture Assura DRC error viewer/summary (0 errors)
-static_nand2,lab10_decoder_static,lvs,NO,Part 1 (Static),p1_static_nand2_lvs.png,Capture Assura LVS run/match report
-static_nand2,lab10_decoder_static,quantus_run,NO,Part 1 (Static),p1_static_nand2_quantus.png,Capture Quantus RC extraction run/log summary
-static_nand3,lab10_decoder_static,drc,NO,Part 1 (Static),p1_static_nand3_drc.png,Capture Assura DRC error viewer/summary (0 errors)
-static_nand3,lab10_decoder_static,lvs,NO,Part 1 (Static),p1_static_nand3_lvs.png,Capture Assura LVS run/match report
-static_nand3,lab10_decoder_static,quantus_run,NO,Part 1 (Static),p1_static_nand3_quantus.png,Capture Quantus RC extraction run/log summary
-static_nand_decoder_3x8,lab10_decoder_static,drc,NO,Part 1 (Static),p1_static_nand_dec_drc.png,Capture Assura DRC error viewer/summary (0 errors)
-static_nand_decoder_3x8,lab10_decoder_static,lvs,NO,Part 1 (Static),p1_static_nand_dec_lvs.png,Capture Assura LVS run/match report
-static_nand_decoder_3x8,lab10_decoder_static,quantus_run,NO,Part 1 (Static),p1_static_nand_dec_quantus.png,Capture Quantus RC extraction run/log summary
-static_nand_decoder_3x8_tb,lab10_decoder_static,waveform_pre,NO,Part 1 (Static),p1_static_nand_dec_pre_wave.png,Capture ViVA waveform with all 8 outputs d0..d7 and delay markers
-static_nand_decoder_3x8_tb,lab10_decoder_static,waveform_post,NO,Part 1 (Static),p1_static_nand_dec_post_wave.png,Ensure config expand.cfg points to av_extracted and mark delay
-static_nor2,lab10_decoder_static,drc,NO,Part 1 (Static),p1_static_nor2_drc.png,Capture Assura DRC error viewer/summary (0 errors)
-static_nor2,lab10_decoder_static,lvs,NO,Part 1 (Static),p1_static_nor2_lvs.png,Capture Assura LVS run/match report
-static_nor2,lab10_decoder_static,quantus_run,NO,Part 1 (Static),p1_static_nor2_quantus.png,Capture Quantus RC extraction run/log summary
-static_nor3,lab10_decoder_static,drc,NO,Part 1 (Static),p1_static_nor3_drc.png,Capture Assura DRC error viewer/summary (0 errors)
-static_nor3,lab10_decoder_static,lvs,NO,Part 1 (Static),p1_static_nor3_lvs.png,Capture Assura LVS run/match report
-static_nor3,lab10_decoder_static,quantus_run,NO,Part 1 (Static),p1_static_nor3_quantus.png,Capture Quantus RC extraction run/log summary
-static_nor_decoder_3x8,lab10_decoder_static,drc,NO,Part 1 (Static),p1_static_nor_dec_drc.png,Capture Assura DRC error viewer/summary
-static_nor_decoder_3x8,lab10_decoder_static,lvs,NO,Part 1 (Static),p1_static_nor_dec_lvs.png,Capture Assura LVS run/match report
-static_nor_decoder_3x8,lab10_decoder_static,quantus_run,NO,Part 1 (Static),p1_static_nor_dec_quantus.png,Re-run Quantus if layout updated after Nov 10 av_extracted
-static_nor_decoder_3x8_tb,lab10_decoder_static,waveform_pre,NO,Part 1 (Static),p1_static_nor_dec_pre_wave.png,Capture ViVA waveform with all 8 outputs d0..d7 and delay markers
-static_nor_decoder_3x8_tb,lab10_decoder_static,waveform_post,NO,Part 1 (Static),p1_static_nor_dec_post_wave.png,Ensure config expand.cfg points to av_extracted and mark delay
-static_inv_11.85,lab10_optimized_static_decoder,drc,NO,Part 2 (Opt Static),p2_static_inv_11.85_drc.png,Capture Assura DRC error viewer/summary (0 errors)
-static_inv_11.85,lab10_optimized_static_decoder,lvs,NO,Part 2 (Opt Static),p2_static_inv_11.85_lvs.png,Capture Assura LVS run/match report
-static_inv_11.85,lab10_optimized_static_decoder,quantus_run,NO,Part 2 (Opt Static),p2_static_inv_11.85_quantus.png,Capture Quantus RC extraction run/log summary
-static_inv_3.33,lab10_optimized_static_decoder,drc,NO,Part 2 (Opt Static),p2_static_inv_3.33_drc.png,Capture Assura DRC error viewer/summary (0 errors)
-static_inv_3.33,lab10_optimized_static_decoder,lvs,NO,Part 2 (Opt Static),p2_static_inv_3.33_lvs.png,Capture Assura LVS run/match report
-static_inv_3.33,lab10_optimized_static_decoder,quantus_run,NO,Part 2 (Opt Static),p2_static_inv_3.33_quantus.png,Capture Quantus RC extraction run/log summary
-static_inv_5.047,lab10_optimized_static_decoder,drc,NO,Part 2 (Opt Static),p2_static_inv_5.047_drc.png,Capture Assura DRC error viewer/summary (0 errors)
-static_inv_5.047,lab10_optimized_static_decoder,lvs,NO,Part 2 (Opt Static),p2_static_inv_5.047_lvs.png,Capture Assura LVS run/match report
-static_inv_5.047,lab10_optimized_static_decoder,quantus_run,NO,Part 2 (Opt Static),p2_static_inv_5.047_quantus.png,Capture Quantus RC extraction run/log summary
-static_nand3_1.592,lab10_optimized_static_decoder,drc,NO,Part 2 (Opt Static),p2_static_nand3_1.592_drc.png,Capture Assura DRC error viewer/summary (0 errors)
-static_nand3_1.592,lab10_optimized_static_decoder,lvs,NO,Part 2 (Opt Static),p2_static_nand3_1.592_lvs.png,Capture Assura LVS run/match report
-static_nand3_1.592,lab10_optimized_static_decoder,quantus_run,NO,Part 2 (Opt Static),p2_static_nand3_1.592_quantus.png,Capture Quantus RC extraction run/log summary
-static_nand_decoder_3x8,lab10_optimized_static_decoder,drc,NO,Part 2 (Opt Static),p2_opt_nand_dec_drc.png,Capture Assura DRC clean report
-static_nand_decoder_3x8,lab10_optimized_static_decoder,lvs,NO,Part 2 (Opt Static),p2_opt_nand_dec_lvs.png,Capture Assura LVS match report
-static_nand_decoder_3x8,lab10_optimized_static_decoder,quantus_run,NO,Part 2 (Opt Static),p2_opt_nand_dec_quantus.png,Capture Quantus RC extraction run/log summary
-static_nand_decoder_3x8_tb,lab10_optimized_static_decoder,waveform_pre,NO,Part 2 (Opt Static),p2_opt_nand_dec_pre_wave.png,Capture ViVA waveform with all 8 outputs d0..d7 and delay markers
-static_nand_decoder_3x8_tb,lab10_optimized_static_decoder,waveform_post,NO,Part 2 (Opt Static),p2_opt_nand_dec_post_wave.png,Bind config expand.cfg to av_extracted and mark delay
-static_nor3_4.5,lab10_optimized_static_decoder,drc,NO,Part 2 (Opt Static),p2_static_nor3_4.5_drc.png,Capture Assura DRC error viewer/summary (0 errors)
-static_nor3_4.5,lab10_optimized_static_decoder,lvs,NO,Part 2 (Opt Static),p2_static_nor3_4.5_lvs.png,Capture Assura LVS run/match report
-static_nor3_4.5,lab10_optimized_static_decoder,quantus_run,NO,Part 2 (Opt Static),p2_static_nor3_4.5_quantus.png,Capture Quantus RC extraction run/log summary
-static_nor_decoder_3x8,lab10_optimized_static_decoder,drc,NO,Part 2 (Opt Static),p2_opt_nor_dec_drc.png,Capture Assura DRC clean report (drc_u24ev057.err in layout_run/)
-static_nor_decoder_3x8,lab10_optimized_static_decoder,lvs,NO,Part 2 (Opt Static),p2_opt_nor_dec_lvs.png,Capture Assura LVS match report (lvs_u24ev057.cls in layout_run/)
-static_nor_decoder_3x8,lab10_optimized_static_decoder,quantus_run,NO,Part 2 (Opt Static),p2_opt_nor_dec_quantus.png,Capture Quantus RC extraction run/log summary (qrc.rc_extraction_u24ev057.log)
-static_nor_decoder_3x8_tb,lab10_optimized_static_decoder,waveform_pre,NO,Part 2 (Opt Static),p2_opt_nor_dec_pre_wave.png,Capture ViVA waveform with all 8 outputs d0..d7 and delay markers
-static_nor_decoder_3x8_tb,lab10_optimized_static_decoder,waveform_post,NO,Part 2 (Opt Static),p2_opt_nor_dec_post_wave.png,Bind config expand.cfg to av_extracted and mark delay
-dyna_nand_decoder_3x8_tb,lab10_decoder_dyna,waveform_pre,NO,Part 3 (Dynamic),p3_dyna_nand_dec_pre_wave.png,Capture ViVA waveform showing precharge/evaluate and delay markers
-dyna_nand_decoder_3x8_tb,lab10_decoder_dyna,waveform_post,NO,Part 3 (Dynamic),p3_dyna_nand_dec_post_wave.png,Capture ViVA waveform from nand_decoder_waveform_post_layout
-dyna_nor_decoder_3x8_tb,lab10_decoder_dyna,waveform_pre,NO,Part 3 (Dynamic),p3_dyna_nor_dec_pre_wave.png,Capture ViVA waveform showing precharge/evaluate and delay markers
-dyna_nor_decoder_3x8_tb,lab10_decoder_dyna,waveform_post,NO,Part 3 (Dynamic),p3_dyna_nor_dec_post_wave.png,Ensure config expand.cfg points to av_extracted and mark delay
+static_nand2,lab10_decoder_static,drc,NO,Part 1 (Static),lab10_decoder_static_static_nand2_drc.png,Capture Assura DRC error viewer/summary (0 errors)
+static_nand2,lab10_decoder_static,lvs,NO,Part 1 (Static),lab10_decoder_static_static_nand2_lvs.png,Capture Assura LVS run/match report
+static_nand2,lab10_decoder_static,quantus,NO,Part 1 (Static),lab10_decoder_static_static_nand2_quantus.png,Capture Quantus RC extraction run/log summary
+static_nand3,lab10_decoder_static,drc,NO,Part 1 (Static),lab10_decoder_static_static_nand3_drc.png,Capture Assura DRC error viewer/summary (0 errors)
+static_nand3,lab10_decoder_static,lvs,NO,Part 1 (Static),lab10_decoder_static_static_nand3_lvs.png,Capture Assura LVS run/match report
+static_nand3,lab10_decoder_static,quantus,NO,Part 1 (Static),lab10_decoder_static_static_nand3_quantus.png,Capture Quantus RC extraction run/log summary
+static_nand_decoder_3x8,lab10_decoder_static,drc,NO,Part 1 (Static),lab10_decoder_static_static_nand_decoder_3x8_drc.png,Capture Assura DRC error viewer/summary (0 errors)
+static_nand_decoder_3x8,lab10_decoder_static,lvs,NO,Part 1 (Static),lab10_decoder_static_static_nand_decoder_3x8_lvs.png,Capture Assura LVS run/match report
+static_nand_decoder_3x8,lab10_decoder_static,quantus,NO,Part 1 (Static),lab10_decoder_static_static_nand_decoder_3x8_quantus.png,Capture Quantus RC extraction run/log summary
+static_nand_decoder_3x8_tb,lab10_decoder_static,waveform_pre,NO,Part 1 (Static),lab10_decoder_static_static_nand_decoder_3x8_tb_waveform_pre.png,Capture ViVA waveform with all 8 outputs d0..d7 and delay markers
+static_nand_decoder_3x8_tb,lab10_decoder_static,waveform_post,NO,Part 1 (Static),lab10_decoder_static_static_nand_decoder_3x8_tb_waveform_post.png,Ensure config expand.cfg points to av_extracted and mark delay
+static_nor2,lab10_decoder_static,drc,NO,Part 1 (Static),lab10_decoder_static_static_nor2_drc.png,Capture Assura DRC error viewer/summary (0 errors)
+static_nor2,lab10_decoder_static,lvs,NO,Part 1 (Static),lab10_decoder_static_static_nor2_lvs.png,Capture Assura LVS run/match report
+static_nor2,lab10_decoder_static,quantus,NO,Part 1 (Static),lab10_decoder_static_static_nor2_quantus.png,Capture Quantus RC extraction run/log summary
+static_nor3,lab10_decoder_static,drc,NO,Part 1 (Static),lab10_decoder_static_static_nor3_drc.png,Capture Assura DRC error viewer/summary (0 errors)
+static_nor3,lab10_decoder_static,lvs,NO,Part 1 (Static),lab10_decoder_static_static_nor3_lvs.png,Capture Assura LVS run/match report
+static_nor3,lab10_decoder_static,quantus,NO,Part 1 (Static),lab10_decoder_static_static_nor3_quantus.png,Capture Quantus RC extraction run/log summary
+static_nor_decoder_3x8,lab10_decoder_static,drc,NO,Part 1 (Static),lab10_decoder_static_static_nor_decoder_3x8_drc.png,Capture Assura DRC error viewer/summary
+static_nor_decoder_3x8,lab10_decoder_static,lvs,NO,Part 1 (Static),lab10_decoder_static_static_nor_decoder_3x8_lvs.png,Capture Assura LVS run/match report
+static_nor_decoder_3x8,lab10_decoder_static,quantus,NO,Part 1 (Static),lab10_decoder_static_static_nor_decoder_3x8_quantus.png,Re-run Quantus if layout updated after Nov 10 av_extracted
+static_nor_decoder_3x8_tb,lab10_decoder_static,waveform_pre,NO,Part 1 (Static),lab10_decoder_static_static_nor_decoder_3x8_tb_waveform_pre.png,Capture ViVA waveform with all 8 outputs d0..d7 and delay markers
+static_nor_decoder_3x8_tb,lab10_decoder_static,waveform_post,NO,Part 1 (Static),lab10_decoder_static_static_nor_decoder_3x8_tb_waveform_post.png,Ensure config expand.cfg points to av_extracted and mark delay
+static_inv_11.85,lab10_optimized_static_decoder,drc,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_inv_11.85_drc.png,Capture Assura DRC error viewer/summary (0 errors)
+static_inv_11.85,lab10_optimized_static_decoder,lvs,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_inv_11.85_lvs.png,Capture Assura LVS run/match report
+static_inv_11.85,lab10_optimized_static_decoder,quantus,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_inv_11.85_quantus.png,Capture Quantus RC extraction run/log summary
+static_inv_3.33,lab10_optimized_static_decoder,drc,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_inv_3.33_drc.png,Capture Assura DRC error viewer/summary (0 errors)
+static_inv_3.33,lab10_optimized_static_decoder,lvs,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_inv_3.33_lvs.png,Capture Assura LVS run/match report
+static_inv_3.33,lab10_optimized_static_decoder,quantus,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_inv_3.33_quantus.png,Capture Quantus RC extraction run/log summary
+static_inv_5.047,lab10_optimized_static_decoder,drc,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_inv_5.047_drc.png,Capture Assura DRC error viewer/summary (0 errors)
+static_inv_5.047,lab10_optimized_static_decoder,lvs,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_inv_5.047_lvs.png,Capture Assura LVS run/match report
+static_inv_5.047,lab10_optimized_static_decoder,quantus,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_inv_5.047_quantus.png,Capture Quantus RC extraction run/log summary
+static_nand3_1.592,lab10_optimized_static_decoder,drc,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand3_1.592_drc.png,Capture Assura DRC error viewer/summary (0 errors)
+static_nand3_1.592,lab10_optimized_static_decoder,lvs,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand3_1.592_lvs.png,Capture Assura LVS run/match report
+static_nand3_1.592,lab10_optimized_static_decoder,quantus,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand3_1.592_quantus.png,Capture Quantus RC extraction run/log summary
+static_nand_decoder_3x8,lab10_optimized_static_decoder,drc,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand_decoder_3x8_drc.png,Capture Assura DRC clean report
+static_nand_decoder_3x8,lab10_optimized_static_decoder,lvs,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand_decoder_3x8_lvs.png,Capture Assura LVS match report
+static_nand_decoder_3x8,lab10_optimized_static_decoder,quantus,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand_decoder_3x8_quantus.png,Capture Quantus RC extraction run/log summary
+static_nand_decoder_3x8_tb,lab10_optimized_static_decoder,waveform_pre,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand_decoder_3x8_tb_waveform_pre.png,Capture ViVA waveform with all 8 outputs d0..d7 and delay markers
+static_nand_decoder_3x8_tb,lab10_optimized_static_decoder,waveform_post,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nand_decoder_3x8_tb_waveform_post.png,Bind config expand.cfg to av_extracted and mark delay
+static_nor3_4.5,lab10_optimized_static_decoder,drc,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor3_4.5_drc.png,Capture Assura DRC error viewer/summary (0 errors)
+static_nor3_4.5,lab10_optimized_static_decoder,lvs,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor3_4.5_lvs.png,Capture Assura LVS run/match report
+static_nor3_4.5,lab10_optimized_static_decoder,quantus,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor3_4.5_quantus.png,Capture Quantus RC extraction run/log summary
+static_nor_decoder_3x8,lab10_optimized_static_decoder,drc,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor_decoder_3x8_drc.png,Capture Assura DRC clean report (drc_u24ev057.err in layout_run/)
+static_nor_decoder_3x8,lab10_optimized_static_decoder,lvs,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor_decoder_3x8_lvs.png,Capture Assura LVS match report (lvs_u24ev057.cls in layout_run/)
+static_nor_decoder_3x8,lab10_optimized_static_decoder,quantus,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor_decoder_3x8_quantus.png,Capture Quantus RC extraction run/log summary (qrc.rc_extraction_u24ev057.log)
+static_nor_decoder_3x8_tb,lab10_optimized_static_decoder,waveform_pre,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor_decoder_3x8_tb_waveform_pre.png,Capture ViVA waveform with all 8 outputs d0..d7 and delay markers
+static_nor_decoder_3x8_tb,lab10_optimized_static_decoder,waveform_post,NO,Part 2 (Opt Static),lab10_optimized_static_decoder_static_nor_decoder_3x8_tb_waveform_post.png,Bind config expand.cfg to av_extracted and mark delay
+dyna_nand_decoder_3x8_tb,lab10_decoder_dyna,waveform_pre,NO,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nand_decoder_3x8_tb_waveform_pre.png,Capture ViVA waveform showing precharge/evaluate and delay markers
+dyna_nand_decoder_3x8_tb,lab10_decoder_dyna,waveform_post,NO,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nand_decoder_3x8_tb_waveform_post.png,Capture ViVA waveform from nand_decoder_waveform_post_layout
+dyna_nor_decoder_3x8_tb,lab10_decoder_dyna,waveform_pre,NO,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nor_decoder_3x8_tb_waveform_pre.png,Capture ViVA waveform showing precharge/evaluate and delay markers
+dyna_nor_decoder_3x8_tb,lab10_decoder_dyna,waveform_post,NO,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nor_decoder_3x8_tb_waveform_post.png,Ensure config expand.cfg points to av_extracted and mark delay
 static_inv,lab10_optimized_static_decoder,schematic,YES,Ref Inv,test_images/static_inv_schematic.png,"Unit 2:1 Static Inverter schematic (Wn=400nm, Wp=800nm)"
 static_inv,lab10_optimized_static_decoder,symbol,YES,Ref Inv,test_images/static_inv_symbol.png,Unit 2:1 Static Inverter symbol
 test_inv,lab10_optimized_static_decoder,waveform_pre,YES,Ref Inv,test_images/test_inv_waveform.png,Unit 2:1 Static Inverter transient waveform with delay marked
@@ -101,16 +101,16 @@ static_nor_decoder_3x8,lab10_optimized_static_decoder,schematic,YES,Part 2 (Opt 
 static_nor_decoder_3x8,lab10_optimized_static_decoder,symbol,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nor_decoder_3x8_symbol.png,LE-Optimized Static NOR 3-to-8 Decoder symbol
 static_nor_decoder_3x8,lab10_optimized_static_decoder,layout,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nor_decoder_3x8_layout.png,LE-Optimized Static NOR 3-to-8 Decoder layout
 static_nor_decoder_3x8_tb,lab10_optimized_static_decoder,schematic,YES,Part 2 (Opt Static),test/lab10_optimized_static_decoder_static_nor_decoder_3x8_tb_schematic.png,LE-Optimized Static NOR 3-to-8 Decoder testbench schematic
-dyna_nand_decoder_3x8,lab10_decoder_dyna,drc,YES,Part 3 (Dynamic),p3_dyna_nand_dec_drc.png,Assura DRC clean (No DRC errors found)
-dyna_nand_decoder_3x8,lab10_decoder_dyna,lvs,YES,Part 3 (Dynamic),p3_dyna_nand_dec_lvs.png,Assura LVS match (0 mismatches)
-dyna_nand_decoder_3x8,lab10_decoder_dyna,quantus_run,YES,Part 3 (Dynamic),p3_dyna_nand_dec_quantus.png,Quantus QRC extraction completed (av_extracted)
+dyna_nand_decoder_3x8,lab10_decoder_dyna,drc,YES,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nand_decoder_3x8_drc.png,Assura DRC clean (No DRC errors found)
+dyna_nand_decoder_3x8,lab10_decoder_dyna,lvs,YES,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nand_decoder_3x8_lvs.png,Assura LVS match (0 mismatches)
+dyna_nand_decoder_3x8,lab10_decoder_dyna,quantus,YES,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nand_decoder_3x8_quantus.png,Quantus QRC extraction completed (av_extracted)
 dyna_nand_decoder_3x8,lab10_decoder_dyna,schematic,YES,Part 3 (Dynamic),test/lab10_decoder_dyna_dyna_nand_decoder_3x8_schematic.png,Dynamic NAND 3-to-8 Decoder schematic (400nm MOS + 2:1 static inv)
 dyna_nand_decoder_3x8,lab10_decoder_dyna,symbol,YES,Part 3 (Dynamic),test/lab10_decoder_dyna_dyna_nand_decoder_3x8_symbol.png,Dynamic NAND 3-to-8 Decoder symbol
 dyna_nand_decoder_3x8,lab10_decoder_dyna,layout,YES,Part 3 (Dynamic),test/lab10_decoder_dyna_dyna_nand_decoder_3x8_layout.png,Dynamic NAND 3-to-8 Decoder layout
 dyna_nand_decoder_3x8_tb,lab10_decoder_dyna,schematic,YES,Part 3 (Dynamic),test/lab10_decoder_dyna_dyna_nand_decoder_3x8_tb_schematic.png,Dynamic NAND 3-to-8 Decoder testbench schematic
-dyna_nor_decoder_3x8,lab10_decoder_dyna,drc,YES,Part 3 (Dynamic),p3_dyna_nor_dec_drc.png,Assura DRC clean (No DRC errors found)
-dyna_nor_decoder_3x8,lab10_decoder_dyna,lvs,YES,Part 3 (Dynamic),p3_dyna_nor_dec_lvs.png,Assura LVS match (0 mismatches)
-dyna_nor_decoder_3x8,lab10_decoder_dyna,quantus_run,YES,Part 3 (Dynamic),p3_dyna_nor_dec_quantus.png,Quantus QRC extraction completed (av_extracted)
+dyna_nor_decoder_3x8,lab10_decoder_dyna,drc,YES,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nor_decoder_3x8_drc.png,Assura DRC clean (No DRC errors found)
+dyna_nor_decoder_3x8,lab10_decoder_dyna,lvs,YES,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nor_decoder_3x8_lvs.png,Assura LVS match (0 mismatches)
+dyna_nor_decoder_3x8,lab10_decoder_dyna,quantus,YES,Part 3 (Dynamic),lab10_decoder_dyna_dyna_nor_decoder_3x8_quantus.png,Quantus QRC extraction completed (av_extracted)
 dyna_nor_decoder_3x8,lab10_decoder_dyna,schematic,YES,Part 3 (Dynamic),test/lab10_decoder_dyna_dyna_nor_decoder_3x8_schematic.png,"Dynamic NOR 3-to-8 Decoder schematic (400nm MOS, 1.2um eval NMOS, 2:1 static inv)"
 dyna_nor_decoder_3x8,lab10_decoder_dyna,symbol,YES,Part 3 (Dynamic),test/lab10_decoder_dyna_dyna_nor_decoder_3x8_symbol.png,Dynamic NOR 3-to-8 Decoder symbol
 dyna_nor_decoder_3x8,lab10_decoder_dyna,layout,YES,Part 3 (Dynamic),test/lab10_decoder_dyna_dyna_nor_decoder_3x8_layout.png,Dynamic NOR 3-to-8 Decoder layout
